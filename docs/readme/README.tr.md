@@ -93,7 +93,7 @@ Rapor, hatasız başarılı doğrulamayı ve bakış geçişleri ile saydamlığ
 
 ## Geliştirme ve doğrulama
 
-Python 3 ile depo kökünde aşağıdaki salt okunur kontrolleri çalıştırın. Yayımlanan PNG'yi, sağlama toplamını, alfa piksellerini, yerleşim meta verilerini ve yedi arşivin çıkarılmış kopyalarıyla eşleşmesini doğrularlar. Geçmiş görsel kalite kontrolünü tekrarlamaz veya gerçek kurulumu test etmezler.
+Python 3 ile depo kökünde aşağıdaki salt okunur kontrolleri çalıştırın. Yayımlanan PNG'yi, sağlama toplamını, alfa piksellerini, yerleşim meta verilerini ve korunan kaynak dosyalarının kayıtlı Git nesne kimlikleriyle eşleşmesini doğrularlar. Geçmiş görsel kalite kontrolünü tekrarlamaz veya gerçek kurulumu test etmezler.
 
 ```sh
 python3 -m unittest discover -s tests -v

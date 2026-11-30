@@ -93,7 +93,7 @@ Laporan mencatat validasi berhasil tanpa kesalahan, dengan peringatan mengenai t
 
 ## Pengembangan dan validasi
 
-Jalankan pemeriksaan hanya-baca berikut dari akar repositori menggunakan Python 3. Pemeriksaan memverifikasi PNG yang diterbitkan, checksum, piksel alfa, metadata tata letak, dan kecocokan tujuh arsip dengan salinan yang diekstrak. Pemeriksaan ini tidak mengulangi QA visual historis atau menguji pemasangan langsung.
+Jalankan pemeriksaan hanya-baca berikut dari akar repositori menggunakan Python 3. Pemeriksaan memverifikasi PNG yang diterbitkan, checksum, piksel alfa, metadata tata letak, dan kecocokan berkas sumber yang dipertahankan dengan ID objek Git yang tercatat. Pemeriksaan ini tidak mengulangi QA visual historis atau menguji pemasangan langsung.
 
 ```sh
 python3 -m unittest discover -s tests -v
