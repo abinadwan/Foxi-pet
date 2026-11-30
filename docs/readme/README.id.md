@@ -49,7 +49,7 @@ Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah
 
 Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Foxi di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
 
-Nama Foxi sebelumnya adalah Mudaqqiq. Nama berkas dan ID peliharaan lokal dipertahankan demi kompatibilitas. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
+Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; ID peliharaan lokal dipertahankan demi kompatibilitas. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
 
 - [Penginstal Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Penginstal macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

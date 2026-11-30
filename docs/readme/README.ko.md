@@ -49,7 +49,7 @@ Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입
 
 데스크톱에서는 로컬 설치를 권장합니다. 유지 관리자가 Windows에서 로컬 로딩 성공을 확인했으며 새 설치 스크립트는 같은 방식을 사용합니다. macOS 앱 로딩은 아직 테스트하지 않았습니다. 운영 체제에 맞는 스크립트를 다운로드하고 검토한 뒤 다운로드 폴더에서 PowerShell 또는 Terminal을 열어 해당 명령을 실행합니다. 앱을 다시 시작하고 Settings → Pets를 사용할 수 있으면 Foxi를 선택한 뒤 /pet을 사용합니다. 기존 펫은 덮어쓰지 않습니다. 웹과 데스크톱 설치는 동기화되지 않을 수 있습니다.
 
-Foxi의 이전 이름은 Mudaqqiq입니다. 호환성을 위해 파일 이름과 로컬 펫 ID를 유지합니다. 기존 설치는 덮어쓰지 않으며 이전 표시 이름이 남을 수 있습니다.
+Foxi의 이전 이름은 Mudaqqiq입니다. 기본 스프라이트 이름은 `foxi-v2.png`로 변경했으며 호환성을 위해 로컬 펫 ID를 유지합니다. 기존 설치는 덮어쓰지 않으며 이전 표시 이름이 남을 수 있습니다.
 
 - [Windows 설치 스크립트](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS 설치 스크립트](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

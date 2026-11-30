@@ -49,7 +49,7 @@ Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 
 Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Foxi'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
 
-Foxi'nin eski adı Mudaqqiq idi. Uyumluluk için dosya adları ve yerel pet kimliği korunur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
+Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır; uyumluluk için yerel pet kimliği korunur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
 
 - [Windows kurucusu](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS kurucusu](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
