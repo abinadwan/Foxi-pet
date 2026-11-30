@@ -4,10 +4,10 @@ Foxi is an animated asset package for ChatGPT Work, not an application or plugin
 
 ## Canonical layout
 
-- Root: `mudaqqiq-v2.png` is the user-facing V2 sprite. Keep existing download paths stable. Root GIFs and PNG previews are derived distribution assets; the root quality report is a portable record of historical visual QA.
+- Root: `foxi-v2.png` is the user-facing V2 sprite. The V2 sprite was renamed from its original filename; historical archives and other distribution paths are preserved. Root GIFs and PNG previews are derived distribution assets; the root quality report is a portable record of historical visual QA.
 - `mudaqqiq-project-01.zip` through `-07.zip`: preserved original production archives, containing mixed artwork, prompts, frames, source and QA.
 - `extracted/mudaqqiq-project-*/`: browsable archival copies; files in these folders must match their corresponding ZIP entries. These are not separate canonical releases. Do not delete or edit individual archived copies without an approved migration.
-- `scripts/` and `tests/`: dependency-free, read-only structural validation and synthetic regression tests.
+- `scripts/` and `tests/`: read-only structural validation, local installers, and regression/smoke tests. Installer tests use temporary directories.
 - `.github/`: contribution templates and read-only validation CI.
 
 The V2 grid is 8 columns by 11 rows of 192 × 208 pixels, giving 1536 × 2288. Rows 0–8 represent nine animation states; rows 9–10 contain sixteen look directions in 22.5° increments. See the [extended manifest](extracted/mudaqqiq-project-06/work/pets/mudaqqiq/qa/extended-manifest.json).
