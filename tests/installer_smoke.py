@@ -35,8 +35,8 @@ class InstallerSmoke(unittest.TestCase):
             manifest = pet / "pet.json"
             self.assertEqual(hashlib.sha256(sprite.read_bytes()).hexdigest(), SHA256)
             self.assertEqual(json.loads(manifest.read_text(encoding="ascii")), {
-                "id": "mudaqqiq", "displayName": "Mudaqqiq",
-                "description": "Animated AI companion by ABINADWAN",
+                "id": "mudaqqiq", "displayName": "Foxi",
+                "description": "Curious little fox companion for ChatGPT Work by ABINADWAN",
                 "spriteVersionNumber": 2, "spritesheetPath": "spritesheet.png"})
             manifest.write_text("preserve existing manifest", encoding="ascii")
             repeated = install(home, SPRITE)

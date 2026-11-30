@@ -27,6 +27,6 @@ mkdir -p -- "$pets"
 mkdir -- "$dest"
 cp -- "$tmp/spritesheet.png" "$dest/spritesheet.png"
 cat > "$dest/pet.json" <<'JSON'
-{"id":"mudaqqiq","displayName":"Mudaqqiq","description":"Animated AI companion by ABINADWAN","spriteVersionNumber":2,"spritesheetPath":"spritesheet.png"}
+{"id":"mudaqqiq","displayName":"Foxi","description":"Curious little fox companion for ChatGPT Work by ABINADWAN","spriteVersionNumber":2,"spritesheetPath":"spritesheet.png"}
 JSON
-printf 'Installed files in %s. Restart ChatGPT and select Mudaqqiq under Settings > Pets if supported.\n' "$dest"
+printf 'Installed files in %s. Restart ChatGPT and select Foxi under Settings > Pets if supported.\n' "$dest"

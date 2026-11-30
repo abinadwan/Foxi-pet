@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **ChatGPT Work 的动态 AI 伙伴**
 
@@ -14,7 +14,7 @@
 
 ## 简介
 
-Mudaqqiq 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精准、好奇心和对细节的关注。它是视觉伙伴，并非独立的 AI 模型、插件或任务执行引擎。
+Foxi 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精准、好奇心和对细节的关注。它是视觉伙伴，并非独立的 AI 模型、插件或任务执行引擎。
 
 | 规格 | 数值 |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
 2. [ChatGPT](https://chatgpt.com/) — 打开 ChatGPT 并登录。
 3. 进入下方所示的设置。 **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. 在上传窗口中填写名称 Mudaqqiq、下方的可选描述，并选择精灵图文件。
+4. 在上传窗口中填写名称 Foxi、下方的可选描述，并选择精灵图文件。
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq 是一个以精准、好奇心和细节为灵感的动态 AI 伙伴，由 ABINADWAN 为 ChatGPT Work 设计，包含九种动画状态和十六个视线方向。
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi 是一个以精准、好奇心和细节为灵感的动态 AI 伙伴，由 ABINADWAN 为 ChatGPT Work 设计，包含九种动画状态和十六个视线方向。
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. 点击 Upload，然后在宠物选择器中选中 Mudaqqiq。
+5. 点击 Upload，然后在宠物选择器中选中 Foxi。
 6. 打开支持宠物的 Work 对话即可查看。
 
 > 兼容性：本项目观察到的上传窗口支持透明 PNG 或 WebP，尺寸为 1536 × 1872（V1）或 1536 × 2288（V2），最大 20 MiB。部分官方网页文档版本仅列出 V1。请确认你的上传窗口明确支持 V2，否则可能拒绝此文件；不要随意缩放。可用性取决于账户、工作区和界面。此处尚未独立验证安装成功。
@@ -47,7 +47,7 @@ Mudaqqiq 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精
 
 ### ChatGPT 桌面应用
 
-本项目推荐桌面端使用本地安装。维护者已确认 Windows 本地加载成功；新安装脚本采用相同方式。尚未测试 macOS 应用中的加载。下载并审查对应脚本，在下载目录打开 PowerShell 或终端，执行相应命令。重启应用，在 Settings → Pets（如可用）中选择 Mudaqqiq，然后使用 /pet。不会覆盖现有宠物。网页版与桌面端可能不同步。
+本项目推荐桌面端使用本地安装。维护者已确认 Windows 本地加载成功；新安装脚本采用相同方式。尚未测试 macOS 应用中的加载。下载并审查对应脚本，在下载目录打开 PowerShell 或终端，执行相应命令。重启应用，在 Settings → Pets（如可用）中选择 Foxi，然后使用 /pet。不会覆盖现有宠物。网页版与桌面端可能不同步。
 
 - [Windows 安装脚本](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS 安装脚本](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

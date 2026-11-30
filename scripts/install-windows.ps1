@@ -20,12 +20,12 @@ try {
     Copy-Item -LiteralPath $temp -Destination (Join-Path $dest 'spritesheet.png')
     @{
         id = 'mudaqqiq'
-        displayName = 'Mudaqqiq'
-        description = 'Animated AI companion by ABINADWAN'
+        displayName = 'Foxi'
+        description = 'Curious little fox companion for ChatGPT Work by ABINADWAN'
         spriteVersionNumber = 2
         spritesheetPath = 'spritesheet.png'
     } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $dest 'pet.json') -Encoding ASCII
-    Write-Host "Installed files in $dest. Restart ChatGPT and select Mudaqqiq under Settings > Pets if supported."
+    Write-Host "Installed files in $dest. Restart ChatGPT and select Foxi under Settings > Pets if supported."
 } finally {
     Remove-Item -LiteralPath $temp -ErrorAction SilentlyContinue
 }

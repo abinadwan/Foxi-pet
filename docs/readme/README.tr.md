@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **ChatGPT Work için animasyonlu bir yapay zekâ yoldaşı**
 
@@ -14,7 +14,7 @@
 
 ## Hakkında
 
-Mudaqqiq, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan, ChatGPT Work için özel tasarlanmış animasyonlu bir evcil dosttur. Görsel bir yoldaştır; ayrı bir yapay zekâ modeli, eklenti veya görev yürütme motoru değildir.
+Foxi, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan, ChatGPT Work için özel tasarlanmış animasyonlu bir evcil dosttur. Görsel bir yoldaştır; ayrı bir yapay zekâ modeli, eklenti veya görev yürütme motoru değildir.
 
 | Özellik | Değer |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan, Ch
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT'yi açıp oturum açın.
 3. Aşağıdaki ayarlara gidin. **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. Yükleme penceresinde Mudaqqiq adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
+4. Yükleme penceresinde Foxi adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan animasyonlu bir yapay zekâ yoldaşıdır. ABINADWAN tarafından ChatGPT Work için tasarlanmıştır; dokuz animasyon durumu ve on altı bakış yönü içerir.
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan animasyonlu bir yapay zekâ yoldaşıdır. ABINADWAN tarafından ChatGPT Work için tasarlanmıştır; dokuz animasyon durumu ve on altı bakış yönü içerir.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. Upload düğmesine basın ve evcil dost seçicisinde Mudaqqiq'yi seçin.
+5. Upload düğmesine basın ve evcil dost seçicisinde Foxi'yi seçin.
 6. Dostu görmek için desteklenen bir Work sohbeti açın.
 
 > Uyumluluk: Proje sırasında gözlemlenen yükleme penceresi 1536 × 1872 (V1) veya 1536 × 2288 (V2) boyutlarında, 20 MiB'ye kadar saydam PNG ya da WebP kabul eder. Resmî web belgelerinin bazı sürümlerinde yalnızca V1 belirtilir. Kendi pencerenizin V2'yi açıkça desteklediğini doğrulayın; aksi hâlde dosya reddedilebilir. Boyutunu keyfî olarak değiştirmeyin. Kullanılabilirlik hesabınıza, çalışma alanınıza ve arayüzünüze bağlıdır. Başarılı kurulum burada bağımsız olarak test edilmemiştir.
@@ -47,7 +47,7 @@ Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 
 ### ChatGPT masaüstü uygulaması
 
-Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Mudaqqiq'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
+Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Foxi'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
 
 - [Windows kurucusu](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS kurucusu](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

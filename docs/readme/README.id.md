@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **Pendamping AI animasi untuk ChatGPT Work**
 
@@ -14,7 +14,7 @@
 
 ## Tentang
 
-Mudaqqiq adalah peliharaan animasi khusus untuk ChatGPT Work yang terinspirasi oleh ketelitian, rasa ingin tahu, dan perhatian pada detail. Ini adalah pendamping visual, bukan model AI terpisah, plugin, atau mesin pelaksana tugas.
+Foxi adalah peliharaan animasi khusus untuk ChatGPT Work yang terinspirasi oleh ketelitian, rasa ingin tahu, dan perhatian pada detail. Ini adalah pendamping visual, bukan model AI terpisah, plugin, atau mesin pelaksana tugas.
 
 | Spesifikasi | Nilai |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq adalah peliharaan animasi khusus untuk ChatGPT Work yang terinspirasi o
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
 2. [ChatGPT](https://chatgpt.com/) — Buka ChatGPT dan masuk ke akun.
 3. Buka pengaturan yang ditunjukkan di bawah. **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. Pada dialog unggah, isi nama Mudaqqiq, deskripsi opsional di bawah, dan pilih berkas sprite.
+4. Pada dialog unggah, isi nama Foxi, deskripsi opsional di bawah, dan pilih berkas sprite.
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq adalah pendamping AI animasi yang terinspirasi oleh ketelitian, rasa ingin tahu, dan perhatian pada detail. Dirancang oleh ABINADWAN untuk ChatGPT Work, dengan sembilan status animasi dan enam belas arah pandangan.
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi adalah pendamping AI animasi yang terinspirasi oleh ketelitian, rasa ingin tahu, dan perhatian pada detail. Dirancang oleh ABINADWAN untuk ChatGPT Work, dengan sembilan status animasi dan enam belas arah pandangan.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. Klik Upload lalu pilih Mudaqqiq di pemilih peliharaan.
+5. Klik Upload lalu pilih Foxi di pemilih peliharaan.
 6. Buka percakapan Work yang didukung untuk melihat peliharaan.
 
 > Kompatibilitas: dialog unggah yang diamati selama proyek menerima PNG atau WebP transparan berukuran 1536 × 1872 (V1) atau 1536 × 2288 (V2), hingga 20 MiB. Beberapa versi dokumentasi web resmi hanya mencantumkan V1. Pastikan dialog Anda secara eksplisit mendukung V2; jika tidak, berkas dapat ditolak. Jangan mengubah ukurannya sembarangan. Ketersediaan bergantung pada akun, ruang kerja, dan antarmuka. Keberhasilan pemasangan belum diuji secara independen di sini.
@@ -47,7 +47,7 @@ Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah
 
 ### Aplikasi desktop ChatGPT
 
-Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Mudaqqiq di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
+Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Foxi di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
 
 - [Penginstal Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Penginstal macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

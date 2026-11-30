@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **ChatGPT Work のためのアニメーション AI コンパニオン**
 
@@ -14,7 +14,7 @@
 
 ## 概要
 
-Mudaqqiq は正確さ、好奇心、細部への配慮をテーマにした ChatGPT Work 用のカスタムアニメーションペットです。視覚的なコンパニオンであり、独立した AI モデル、プラグイン、タスク実行エンジンではありません。
+Foxi は正確さ、好奇心、細部への配慮をテーマにした ChatGPT Work 用のカスタムアニメーションペットです。視覚的なコンパニオンであり、独立した AI モデル、プラグイン、タスク実行エンジンではありません。
 
 | 仕様 | 値 |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq は正確さ、好奇心、細部への配慮をテーマにした Chat
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — 元の PNG をサイズ変更や形式変換せずダウンロードします。
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT を開き、サインインします。
 3. 下記の設定に移動します。 **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. アップロード画面で名前に Mudaqqiq、任意の説明に下記の文章を入力し、スプライトファイルを選択します。
+4. アップロード画面で名前に Foxi、任意の説明に下記の文章を入力し、スプライトファイルを選択します。
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq は正確さ、好奇心、細部への配慮をテーマにしたアニメーション AI コンパニオンです。ABINADWAN が ChatGPT Work 向けに制作し、9 種類のアニメーション状態と 16 方向の視線を備えています。
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi は正確さ、好奇心、細部への配慮をテーマにしたアニメーション AI コンパニオンです。ABINADWAN が ChatGPT Work 向けに制作し、9 種類のアニメーション状態と 16 方向の視線を備えています。
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. Upload を押し、ペット選択画面で Mudaqqiq を選びます。
+5. Upload を押し、ペット選択画面で Foxi を選びます。
 6. 対応する Work チャットを開いてペットを確認します。
 
 > 互換性：本プロジェクトで確認されたアップロード画面では、1536 × 1872（V1）または 1536 × 2288（V2）の透過 PNG または WebP（最大 20 MiB）を受け付けます。公式ウェブ文書には V1 のみを記載している版もあります。お使いの画面が V2 に明示的に対応していることを確認してください。非対応の場合は拒否されることがあります。任意にリサイズしないでください。利用可否はアカウント、ワークスペース、インターフェースによります。インストール成功の独立した検証は行っていません。
@@ -47,7 +47,7 @@ Mudaqqiq は正確さ、好奇心、細部への配慮をテーマにした Chat
 
 ### ChatGPT デスクトップアプリ
 
-デスクトップではローカルインストールを推奨します。メンテナーは Windows でのローカル読み込み成功を確認しており、新しいインストーラーは同じ方法を使用します。macOS アプリでの読み込みは未検証です。OS に合ったスクリプトをダウンロードして内容を確認し、ダウンロード先で PowerShell または Terminal を開き、対応するコマンドを実行します。アプリを再起動し、Settings → Pets が利用可能なら Mudaqqiq を選択して /pet を使用します。既存のペットは上書きされません。Web とデスクトップは同期されない場合があります。
+デスクトップではローカルインストールを推奨します。メンテナーは Windows でのローカル読み込み成功を確認しており、新しいインストーラーは同じ方法を使用します。macOS アプリでの読み込みは未検証です。OS に合ったスクリプトをダウンロードして内容を確認し、ダウンロード先で PowerShell または Terminal を開き、対応するコマンドを実行します。アプリを再起動し、Settings → Pets が利用可能なら Foxi を選択して /pet を使用します。既存のペットは上書きされません。Web とデスクトップは同期されない場合があります。
 
 - [Windows インストーラー](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS インストーラー](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
