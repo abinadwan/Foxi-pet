@@ -6,7 +6,7 @@ Reviewed baseline: `67f27754313d582003d4de33c5cfa43cd307c8de`. Published sprite 
 
 ## Decision
 
-Maintainer approved option B: **conditional acceptance of existing V2 artwork**. Preserve the sprite, archives and all recorded warnings. No regeneration or pixel edits are authorized by this decision. Final release acceptance still requires the live-client installation and motion checks below.
+Maintainer approved option B: **conditional acceptance of existing V2 artwork**. Preserve the sprite, archives and all recorded warnings. No regeneration or pixel edits are authorized by this decision. The maintainer subsequently accepted live motion in normal use on 2026-11-30; see the scoped acceptance below.
 
 ## Evidence and findings
 
@@ -21,11 +21,10 @@ Maintainer approved option B: **conditional acceptance of existing V2 artwork**.
 
 On 2026-11-30 the maintainer reported successful local loading of the approved V2 sprite on Windows using the PowerShell test procedure using the former local ID. Earlier screenshots show a previously installed pet sitting and running. Fresh web upload, macOS live loading, all live animation states and both flagged transitions were not independently verified. See [installation](installation.md).
 
-## Remaining acceptance checks
+## Maintainer live-motion acceptance — 2026-11-30
 
-- Record selection, display and transparency for the tested local V2 client; test web upload separately if claiming web acceptance.
-- Observe the transitions above and the animation states available during normal use; record actual observed behavior and any unavailable states.
-- If clipping, unexpected holes, or disruptive movement is observed, reopen only the affected finding. Otherwise record maintainer acceptance of the remaining warnings. Do not mark unobserved states as tested.
-- Record client/platform, tested asset identity, and outcome; desktop compatibility requires separate evidence if claimed.
+The maintainer explicitly approved the actual motion of the installed pet, reporting that it works without observed issues. Together with the earlier reported Windows local loading, this closes the live-motion acceptance gate for the maintainer's normal use of the existing V2 artwork. Retain all 16 historical warnings; no artwork changes are requested.
 
-The review does not establish a new pixel-level or dynamic QA pass, or authorize a release.
+**Outcome:** PASS — maintainer-reported normal-use acceptance. This is not independent dynamic QA, exhaustive verification of all nine states or sixteen directions, or a separate test of the two flagged transitions. The exact app version was not recorded. Fresh web upload, macOS live loading and a fresh live installation using the renamed local ID remain unverified. Reopen affected findings if defects are subsequently reported.
+
+This acceptance does not authorize a tag or release.
