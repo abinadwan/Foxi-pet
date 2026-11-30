@@ -69,17 +69,17 @@ Foxi hieß früher Mudaqqiq. Der Hauptsprite heißt jetzt `foxi-v2.png`; die lok
 
 ## Projektdateien
 
-Die sieben Originalarchive wurden in durchsuchbare Ordner entpackt; die ZIP-Dateien bleiben zum Download verfügbar. Sie enthalten fertige Assets, Quellgrafiken, Generierungsanweisungen, Einzelbilder, Vorschauen und Validierungsberichte.
+Die 231 erhaltenen Produktionsdateien sind in sieben durchsuchbaren Ordnern verfügbar. Redundante ZIP-Dateien wurden entfernt und bleiben im Git-Verlauf wiederherstellbar.
 
-| Teil | Extrahierte Dateien | Originalarchiv |
-| --- | --- | --- |
-| 1 | [Ansehen](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [Ansehen](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [Ansehen](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [Ansehen](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [Ansehen](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [Ansehen](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [Ansehen](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| Teil | Extrahierte Dateien |
+| --- | --- |
+| 1 | [Ansehen](../../extracted/mudaqqiq-project-01/) |
+| 2 | [Ansehen](../../extracted/mudaqqiq-project-02/) |
+| 3 | [Ansehen](../../extracted/mudaqqiq-project-03/) |
+| 4 | [Ansehen](../../extracted/mudaqqiq-project-04/) |
+| 5 | [Ansehen](../../extracted/mudaqqiq-project-05/) |
+| 6 | [Ansehen](../../extracted/mudaqqiq-project-06/) |
+| 7 | [Ansehen](../../extracted/mudaqqiq-project-07/) |
 
 ## Qualität und Validierung
 
@@ -93,7 +93,7 @@ Der Bericht dokumentiert eine erfolgreiche Validierung ohne Fehler und mit Warnu
 
 ## Entwicklung und Validierung
 
-Führe die folgenden schreibgeschützten Prüfungen mit Python 3 im Repository-Stammverzeichnis aus. Sie prüfen das veröffentlichte PNG, Prüfsumme, Alpha-Pixel, Layout-Metadaten und die Übereinstimmung der sieben Archive mit den extrahierten Kopien. Sie wiederholen weder die historische visuelle Qualitätsprüfung noch testen sie die tatsächliche Installation.
+Führe die folgenden schreibgeschützten Prüfungen mit Python 3 im Repository-Stammverzeichnis aus. Sie prüfen das veröffentlichte PNG, Prüfsumme, Alpha-Pixel, Layout-Metadaten und die Übereinstimmung der erhaltenen Produktionsdateien mit ihren erfassten Prüfsummen. Sie wiederholen weder die historische visuelle Qualitätsprüfung noch testen sie die tatsächliche Installation.
 
 ```sh
 python3 -m unittest discover -s tests -v

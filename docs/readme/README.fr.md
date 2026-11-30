@@ -69,17 +69,17 @@ Foxi s’appelait auparavant Mudaqqiq. Le sprite principal s’appelle désormai
 
 ## Fichiers du projet
 
-Les sept archives originales ont été extraites dans des dossiers consultables ; les ZIP restent téléchargeables. Elles contiennent les ressources finales, les illustrations sources, les instructions de génération, les images, les aperçus et les rapports de validation.
+Les 231 fichiers de production conservés sont accessibles dans sept dossiers. Les ZIP redondants ont été supprimés et restent récupérables dans l’historique Git.
 
-| Partie | Fichiers extraits | Archive originale |
-| --- | --- | --- |
-| 1 | [Parcourir](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [Parcourir](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [Parcourir](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [Parcourir](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [Parcourir](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [Parcourir](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [Parcourir](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| Partie | Fichiers extraits |
+| --- | --- |
+| 1 | [Parcourir](../../extracted/mudaqqiq-project-01/) |
+| 2 | [Parcourir](../../extracted/mudaqqiq-project-02/) |
+| 3 | [Parcourir](../../extracted/mudaqqiq-project-03/) |
+| 4 | [Parcourir](../../extracted/mudaqqiq-project-04/) |
+| 5 | [Parcourir](../../extracted/mudaqqiq-project-05/) |
+| 6 | [Parcourir](../../extracted/mudaqqiq-project-06/) |
+| 7 | [Parcourir](../../extracted/mudaqqiq-project-07/) |
 
 ## Qualité et validation
 
@@ -93,7 +93,7 @@ Le rapport indique une validation réussie, sans erreur, avec des avertissements
 
 ## Développement et validation
 
-Exécutez ces contrôles en lecture seule depuis la racine du dépôt avec Python 3. Ils vérifient le PNG publié, son empreinte, les pixels alpha, les métadonnées de disposition et la correspondance des sept archives avec les copies extraites. Ils ne reproduisent pas le contrôle visuel historique et ne testent pas l’installation réelle.
+Exécutez ces contrôles en lecture seule depuis la racine du dépôt avec Python 3. Ils vérifient le PNG publié, son empreinte, les pixels alpha, les métadonnées de disposition et la correspondance des fichiers de production avec leurs identifiants enregistrés. Ils ne reproduisent pas le contrôle visuel historique et ne testent pas l’installation réelle.
 
 ```sh
 python3 -m unittest discover -s tests -v

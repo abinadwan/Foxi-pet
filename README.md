@@ -95,17 +95,17 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 Foxi was originally called Mudaqqiq. The repository is now Foxi-pet; the canonical sprite is now `foxi-v2.png`; other asset filenames and local pet IDs remain unchanged for compatibility. Existing installations may retain the former display name.
 
-The seven original archives have been extracted into browsable folders. The original ZIP files remain available for download.
+The 231 preserved production source files are available in seven browsable folders. The redundant ZIPs were removed; original compressed files remain recoverable from [the historical commit](https://github.com/abinadwan/Foxi-pet/tree/16ea53107b59c912054abdcf43a7b221c6ce96ce).
 
-| Part | Browse extracted files | Original archive |
-| --- | --- | --- |
-| 1 | [Browse](./extracted/mudaqqiq-project-01/) | [ZIP](./mudaqqiq-project-01.zip) |
-| 2 | [Browse](./extracted/mudaqqiq-project-02/) | [ZIP](./mudaqqiq-project-02.zip) |
-| 3 | [Browse](./extracted/mudaqqiq-project-03/) | [ZIP](./mudaqqiq-project-03.zip) |
-| 4 | [Browse](./extracted/mudaqqiq-project-04/) | [ZIP](./mudaqqiq-project-04.zip) |
-| 5 | [Browse](./extracted/mudaqqiq-project-05/) | [ZIP](./mudaqqiq-project-05.zip) |
-| 6 | [Browse](./extracted/mudaqqiq-project-06/) | [ZIP](./mudaqqiq-project-06.zip) |
-| 7 | [Browse](./extracted/mudaqqiq-project-07/) | [ZIP](./mudaqqiq-project-07.zip) |
+| Part | Browse extracted files |
+| --- | --- |
+| 1 | [Browse](./extracted/mudaqqiq-project-01/) |
+| 2 | [Browse](./extracted/mudaqqiq-project-02/) |
+| 3 | [Browse](./extracted/mudaqqiq-project-03/) |
+| 4 | [Browse](./extracted/mudaqqiq-project-04/) |
+| 5 | [Browse](./extracted/mudaqqiq-project-05/) |
+| 6 | [Browse](./extracted/mudaqqiq-project-06/) |
+| 7 | [Browse](./extracted/mudaqqiq-project-07/) |
 
 The project archive includes final assets, source artwork, generation prompts, extracted frames, previews, and validation reports.
 
@@ -128,7 +128,7 @@ python3 -m unittest discover -s tests -v
 python3 scripts/validate_project.py
 ```
 
-The checks validate the published PNG, recorded checksum, alpha pixels, layout metadata, and the seven original archives against the browsable copies. They do not reproduce historical visual QA or test live installation.
+The checks validate the published PNG, recorded checksum, alpha pixels, layout metadata, and the preserved source inventory against recorded Git blob identities. They do not reproduce historical visual QA or test live installation.
 
 See [architecture](ARCHITECTURE.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md), [accessibility](ACCESSIBILITY.md), [security](SECURITY.md), and [release checklist](docs/release-checklist.md).
 

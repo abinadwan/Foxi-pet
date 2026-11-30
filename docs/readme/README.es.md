@@ -69,17 +69,17 @@ Foxi se llamaba antes Mudaqqiq. El sprite principal ahora se llama `foxi-v2.png`
 
 ## Archivos del proyecto
 
-Los siete archivos originales se han extraído a carpetas navegables; los ZIP siguen disponibles para descargar. Incluyen recursos finales, arte fuente, instrucciones de generación, fotogramas, vistas previas e informes de validación.
+Los 231 archivos de producción conservados están disponibles en siete carpetas. Se eliminaron los ZIP redundantes, que siguen siendo recuperables desde el historial de Git.
 
-| Parte | Archivos extraídos | Archivo original |
-| --- | --- | --- |
-| 1 | [Explorar](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [Explorar](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [Explorar](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [Explorar](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [Explorar](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [Explorar](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [Explorar](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| Parte | Archivos extraídos |
+| --- | --- |
+| 1 | [Explorar](../../extracted/mudaqqiq-project-01/) |
+| 2 | [Explorar](../../extracted/mudaqqiq-project-02/) |
+| 3 | [Explorar](../../extracted/mudaqqiq-project-03/) |
+| 4 | [Explorar](../../extracted/mudaqqiq-project-04/) |
+| 5 | [Explorar](../../extracted/mudaqqiq-project-05/) |
+| 6 | [Explorar](../../extracted/mudaqqiq-project-06/) |
+| 7 | [Explorar](../../extracted/mudaqqiq-project-07/) |
 
 ## Calidad y validación
 
@@ -93,7 +93,7 @@ El informe registra una validación correcta, sin errores y con advertencias sob
 
 ## Desarrollo y validación
 
-Ejecuta estas comprobaciones de solo lectura desde la raíz del repositorio con Python 3. Verifican el PNG publicado, la suma de comprobación, los píxeles alfa, los metadatos de diseño y la correspondencia de los siete archivos con sus copias extraídas. No reproducen el control visual histórico ni prueban la instalación real.
+Ejecuta estas comprobaciones de solo lectura desde la raíz del repositorio con Python 3. Verifican el PNG publicado, la suma de comprobación, los píxeles alfa, los metadatos de diseño y la correspondencia de los archivos de producción con sus identificadores registrados. No reproducen el control visual histórico ni prueban la instalación real.
 
 ```sh
 python3 -m unittest discover -s tests -v
