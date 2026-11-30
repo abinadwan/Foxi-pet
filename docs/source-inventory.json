@@ -1,0 +1,1161 @@
+{
+  "baseline": "16ea53107b59c912054abdcf43a7b221c6ce96ce",
+  "format": "git-blob-sha1",
+  "files": [
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-contact-sheet.png",
+      "size": 891473,
+      "sha": "ee3e2c248edce4308abb1bf6fdcb76f193d669e3"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-directions.png",
+      "size": 884745,
+      "sha": "1af609ddfbfd2e844bb45cc7c30fc05c4dbe49bc"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-idle-preview.gif",
+      "size": 65690,
+      "sha": "fd82b67eff3219c1736f3c2819b57e6f1fd46b3a"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-motion.gif",
+      "size": 2380926,
+      "sha": "31aead3ad1aaa3fb0c64a3f1254ad1197a2b9cf8"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/failed.gif",
+      "size": 128668,
+      "sha": "cdc0a00c7fe596d24fb24bdc3fe91c7b80199043"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/idle-jump-idle.gif",
+      "size": 314680,
+      "sha": "faf331441bdf28ff04bb52f7a4ba06224ba4ed10"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/idle.gif",
+      "size": 119010,
+      "sha": "5bcc28c1e4d4336aa93847369347cd0e6caa38c9"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/jumping.gif",
+      "size": 76726,
+      "sha": "f6441d4b7b2d8be3f8df753b0550fcace973cde3"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/look.gif",
+      "size": 286375,
+      "sha": "95b6d9027b47b6da3a35bc5d8668de7f271b07d7"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/review.gif",
+      "size": 108935,
+      "sha": "dec7f01f594f218c648b1e5cddb724cb9fcec521"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/running-left.gif",
+      "size": 149831,
+      "sha": "4a76cfbbd5edf0f8149e5f6772a62d6f4c288c60"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/running-right.gif",
+      "size": 149602,
+      "sha": "23ed83841392263df24482b06876c1961a99dde1"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/running.gif",
+      "size": 118985,
+      "sha": "0200ef6ab1a618d7483e25772e2ba773ffb9c2b2"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/waiting.gif",
+      "size": 104596,
+      "sha": "8a0534decdd40f8a44ed6e4384d3ccdd2f5d7d47"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-previews/waving.gif",
+      "size": 77897,
+      "sha": "fa593105bb693360c016405d0ac8e5850a2fa50b"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-quality.json",
+      "size": 2366,
+      "sha": "59d7e03f738f0f03ec7c24dbb926b2c1f2d6b231"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-stills.png",
+      "size": 137405,
+      "sha": "06368dd3e17cc3401a962dea1a2811ba7968cfa7"
+    },
+    {
+      "path": "extracted/foxi-project-01/outputs/foxi-v2.png",
+      "size": 3117916,
+      "sha": "374912ab574bd8e11388dd46cec8b220b99eab9e"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/base.png",
+      "size": 2224810,
+      "sha": "1f68a4f617195d47959f411cac969b220331c818"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/failed.png",
+      "size": 1648066,
+      "sha": "ef5a18e83599d0cb66bda6348d1a02b5dc207021"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/idle.png",
+      "size": 1847525,
+      "sha": "3f483cec1b315a3f90f97f862244245425366091"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/jumping.png",
+      "size": 1858137,
+      "sha": "b13f64138a126f393b26376d3ef0f771aa16ef97"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/look-anchors-approved.png",
+      "size": 186130,
+      "sha": "09c6c4877507aebbf1cb2f73d99f897b4d09e0fc"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/look-anchors/000.png",
+      "size": 50105,
+      "sha": "09c9456dbbfc1224a7d8e967c6f657334b4e9350"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/look-anchors/090.png",
+      "size": 44310,
+      "sha": "6a6ff22a2c02786ce7a31fde1341e8e8a91b6d8e"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/look-anchors/180.png",
+      "size": 50638,
+      "sha": "10f59b988790c9d946cdf835bf5f24ecfc0d7fbb"
+    },
+    {
+      "path": "extracted/foxi-project-02/work/pets/foxi/decoded/look-anchors/270.png",
+      "size": 43423,
+      "sha": "2912bda49dd2ce53e3d5badc2bc825a4d8531b76"
+    },
+    {
+      "path": "extracted/foxi-project-03/work/pets/foxi/decoded/look-cardinals.png",
+      "size": 2067074,
+      "sha": "e32b8bd2357df8a0c3d46e3e3f2f8b1c0c4632a7"
+    },
+    {
+      "path": "extracted/foxi-project-03/work/pets/foxi/decoded/look-row-10.png",
+      "size": 1878169,
+      "sha": "7bb1e302841ca137ed0887c72173bc774774e87d"
+    },
+    {
+      "path": "extracted/foxi-project-03/work/pets/foxi/decoded/look-row-9.png",
+      "size": 1896928,
+      "sha": "1dc9bc2b3798b2f2baa1a3f9949b8524e23d542d"
+    },
+    {
+      "path": "extracted/foxi-project-03/work/pets/foxi/decoded/review.png",
+      "size": 1981531,
+      "sha": "c4aaa9f5354a86dbf722069e0f3e6f34db65277b"
+    },
+    {
+      "path": "extracted/foxi-project-03/work/pets/foxi/decoded/running-left.png",
+      "size": 1642501,
+      "sha": "347ead8ba6a6126e4d3bb8aa57f8157e2cd7c039"
+    },
+    {
+      "path": "extracted/foxi-project-04/work/pets/foxi/decoded/running-right.png",
+      "size": 1624017,
+      "sha": "8a361c46b93972871998d5015689d1789d6c46f1"
+    },
+    {
+      "path": "extracted/foxi-project-04/work/pets/foxi/decoded/running.png",
+      "size": 1983095,
+      "sha": "eaaa8c32292ef9e40fe67365151aa2f5eeb22ad8"
+    },
+    {
+      "path": "extracted/foxi-project-04/work/pets/foxi/decoded/waiting.png",
+      "size": 1949187,
+      "sha": "4e10d3044d250ee6b1eb7c531fec470f361488fb"
+    },
+    {
+      "path": "extracted/foxi-project-04/work/pets/foxi/decoded/waving.png",
+      "size": 2047960,
+      "sha": "3d0c5aff3c19c67b72d39087ec91cd7c55724a11"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/final/extended-raw.png",
+      "size": 3083506,
+      "sha": "58e6c93b3b62ad2f3460c6a12709ba84621c8ca5"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/final/spritesheet-extended.png",
+      "size": 3117916,
+      "sha": "374912ab574bd8e11388dd46cec8b220b99eab9e"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/final/standard.png",
+      "size": 2435866,
+      "sha": "d3d8cd29c3fe0a536aec0cae7c32cb10453aef14"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/final/validation-extended.json",
+      "size": 19161,
+      "sha": "4971f1e8e78be2d9a7515d4186d9d3447c41d6ec"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/00.png",
+      "size": 44162,
+      "sha": "6c24a2cbd985ff271f79e4de3ff7e861b9f95969"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/01.png",
+      "size": 40938,
+      "sha": "8c7b8b6107318196e730648549c3862384af3a5c"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/02.png",
+      "size": 36691,
+      "sha": "585e06202d90e7a11f59b8d8560fc966f3219639"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/03.png",
+      "size": 32213,
+      "sha": "13ee8e534a55d624e0b66976cfaa364343ea4e64"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/04.png",
+      "size": 32206,
+      "sha": "23a46349b42e0608059424ea33fd91b1cac42d6f"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/05.png",
+      "size": 34287,
+      "sha": "9aad8c51ba1914e70a2ac87c2c7899bb210718ef"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/06.png",
+      "size": 38747,
+      "sha": "728d2150cfa845a31d90fc11d489d78c3484de44"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/failed/07.png",
+      "size": 43482,
+      "sha": "3d5de0be0ed4861bddf5993a7b12290bf9e3654e"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/frames-manifest.json",
+      "size": 1128,
+      "sha": "d7ff8b2defdee3b98b918ad82b56bdd357258327"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/idle/00.png",
+      "size": 45509,
+      "sha": "80734d2bf67b4355513e5312e41f5b274792bc6f"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/idle/01.png",
+      "size": 45855,
+      "sha": "b2dd1a011c578210875302dfdfe0a73de18d92ad"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/idle/02.png",
+      "size": 45564,
+      "sha": "cd71828b49fd592e757be4ba0db0eec75bf32a7d"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/idle/03.png",
+      "size": 45151,
+      "sha": "f42634ea10e7fccf6e77cdddd90db313842f136e"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/idle/04.png",
+      "size": 45413,
+      "sha": "c048a44eb1405946f0121b836d96ed3e320d07f0"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/idle/05.png",
+      "size": 45741,
+      "sha": "2e84af414477e5284ea1b3e55ca6abc7b073c559"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/jumping/00.png",
+      "size": 35633,
+      "sha": "5b03d070afd52ef41d4c09564c10e7039cdf2bc7"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/jumping/01.png",
+      "size": 35776,
+      "sha": "68f0d3df8caacd91abe50562455622afcf7c9124"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/jumping/02.png",
+      "size": 34752,
+      "sha": "ad8e5d784a4ca2580ce30b7c497a09455ae7a721"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/jumping/03.png",
+      "size": 34983,
+      "sha": "f8dbd101929acadc7e1800622bbd59390e73d15c"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/jumping/04.png",
+      "size": 35544,
+      "sha": "c3456941788ea9c87ebe65e8abaf56fda77f3bfc"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/review/00.png",
+      "size": 42455,
+      "sha": "199f217213aac70d6565ad46db9bb4ac17dd80d7"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/review/01.png",
+      "size": 41996,
+      "sha": "443ed7149ab5b4fb6e0f3290b5f8e23be0f8a266"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/review/02.png",
+      "size": 41076,
+      "sha": "6c42672b9e5eae6d194b68a9d7cdc967417f4a38"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/review/03.png",
+      "size": 42588,
+      "sha": "1a2776270ec22e6f29b225a5dc054eaebf3e7ca2"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/review/04.png",
+      "size": 42234,
+      "sha": "6dc10e50359897a5e314201c7d527e66b89fc279"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/review/05.png",
+      "size": 42516,
+      "sha": "bf15755f461caa022000d682662be287a2bc5cb1"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running-left/00.png",
+      "size": 49728,
+      "sha": "6ab6fa781d789eb29a9958b67cdfa21ea45e22db"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running/00.png",
+      "size": 46724,
+      "sha": "4a8394e9c71244d468bbfc928b5a515cbbaf6d71"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running/01.png",
+      "size": 46087,
+      "sha": "b4052132fb398b32d7be23a1ebce7642697c61f4"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running/02.png",
+      "size": 46605,
+      "sha": "dd5cf13c8ba1963c08921e63ddef8b7a473ca7a2"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running/03.png",
+      "size": 46222,
+      "sha": "88c46be590ee9d16ec2d4e93c9582a27af6654b0"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running/04.png",
+      "size": 46384,
+      "sha": "bb5c78fc5ef15a3279fb88f9b3791b58d1918cae"
+    },
+    {
+      "path": "extracted/foxi-project-05/work/pets/foxi/frames/running/05.png",
+      "size": 46217,
+      "sha": "9aef61f10ed1471afa47572517571c8057b94f77"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/01.png",
+      "size": 46748,
+      "sha": "3e8ecb38caddcdf4dff38a43d591ad27aa77eaf9"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/02.png",
+      "size": 43093,
+      "sha": "851ba07710b7ed86693cc60dab2abe62846e8f2a"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/03.png",
+      "size": 46475,
+      "sha": "7f893f9c3ff2f445eab25c3d95ec2a4630a07c09"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/04.png",
+      "size": 47046,
+      "sha": "45ad1ff59e44b17b61940e39cb16e7c872a2586c"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/05.png",
+      "size": 46495,
+      "sha": "1c5d5bbf29e915c76d7f7838fbf467b0b209700f"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/06.png",
+      "size": 46232,
+      "sha": "a79997f2b38a4c7b74237d8162aee4fca43bf6e1"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-left/07.png",
+      "size": 43337,
+      "sha": "87b52e2982a336d6ac342aa4163ebf01cb2c1fac"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/00.png",
+      "size": 49903,
+      "sha": "87f095a9559af1ece7f2f8055b7c66aaccb2ddf6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/01.png",
+      "size": 46899,
+      "sha": "f2a40a653e064ca4a304aae90296d4e0d19552c6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/02.png",
+      "size": 43309,
+      "sha": "f0d591f3524c7decd7a21530d93603454fb1e80b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/03.png",
+      "size": 46565,
+      "sha": "232187f38425090d3bea4427b33d3d9c451e6dba"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/04.png",
+      "size": 47162,
+      "sha": "58c51beca52e9ce9aa98bd5ccd48d207c2b1161b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/05.png",
+      "size": 46650,
+      "sha": "e797359a1fc12329974d7323f7033caa46f4ac9d"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/06.png",
+      "size": 46440,
+      "sha": "a363080fcb1f0569933c86780d7ebc9574502b52"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/running-right/07.png",
+      "size": 43496,
+      "sha": "4088db8593541b4cb96596fd92f0b3023e8645a7"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waiting/00.png",
+      "size": 41133,
+      "sha": "bbac64f11606313f38c0aec4c8614a44a035b1c6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waiting/01.png",
+      "size": 41155,
+      "sha": "548e93daa5630a6a05bb5e7bebe4d0d70b0360fc"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waiting/02.png",
+      "size": 40986,
+      "sha": "a85a4e109f67f722f7fa32e69b3efa1eaafd58b0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waiting/03.png",
+      "size": 41064,
+      "sha": "8d17082754950dc568841d6969dde9580fb2f079"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waiting/04.png",
+      "size": 41086,
+      "sha": "ace9cdfc3dddd34c424e586f27e126bd7203a140"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waiting/05.png",
+      "size": 40419,
+      "sha": "6b8cd69edb7ed2751caebd32814cb19a7169b4ca"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waving/00.png",
+      "size": 45526,
+      "sha": "4f50069a25e2f0391840a0e2521494773e2fc479"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waving/01.png",
+      "size": 45502,
+      "sha": "dc0de8525f6db2780d7d87487325ee47062a0a4a"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waving/02.png",
+      "size": 46887,
+      "sha": "0b01b99a1e1a877eabc8fe521863cf951e697d13"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/frames/waving/03.png",
+      "size": 45539,
+      "sha": "6f6731f3a65f7abd25723f27ad2b7890a69eb722"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/imagegen-jobs.json",
+      "size": 17805,
+      "sha": "90fca83e23370fd0fbd76c6ad18e82ba57e632ca"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/pet_request.json",
+      "size": 8194,
+      "sha": "6fad744e77004e87c1aa11ca89676c2d8f5176aa"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/base-pet.md",
+      "size": 1047,
+      "sha": "85d242626d29624454f39d4ae87fb1492ea1969b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/look-anchor-repairs/000.md",
+      "size": 855,
+      "sha": "c02c0142b5b4a2d8a473446d6a1da5bb20a7ea24"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/look-anchor-repairs/090.md",
+      "size": 872,
+      "sha": "8536d1a9c8cb5855215253acf0b1a1c6bd136b08"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/look-anchor-repairs/180.md",
+      "size": 860,
+      "sha": "81362b937616b82d75254e98f88473244c9558fe"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/look-anchor-repairs/270.md",
+      "size": 870,
+      "sha": "479581e8e258a26072424ecc375eaf780c96a99c"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/look-cardinals.md",
+      "size": 1443,
+      "sha": "74f1b4236567e06daf080702fdbe89bb33e56446"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/failed.md",
+      "size": 1397,
+      "sha": "4442a550469891943fb2062e89793b9f1f8d312e"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/idle.md",
+      "size": 1937,
+      "sha": "ac1673c0da4eb053b933c38b6517e2a323927e07"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/jumping.md",
+      "size": 1395,
+      "sha": "a153d9d166a85bcbc43e1c5478001a5485d2538d"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/look-row-10.md",
+      "size": 3683,
+      "sha": "9c1a15db19fd5d49e6260b7b6afe458a2fbac805"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/look-row-9.md",
+      "size": 3599,
+      "sha": "1b77bda764a23fd76620d924ef6acbc51ccb6604"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/review.md",
+      "size": 1280,
+      "sha": "105e3403eb48c98e2ed866fa43348af12213dda3"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/running-left.md",
+      "size": 1388,
+      "sha": "c63118e24d3c317c097f56f1cce2754aa5bda00a"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/running-right.md",
+      "size": 1393,
+      "sha": "5c9dc77f842e935835e892cdb9605e9a7c7dda20"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/running.md",
+      "size": 1625,
+      "sha": "6f7da08c8236299a976faf37164760606537502f"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/waiting.md",
+      "size": 1193,
+      "sha": "c64faacc9ceb8f94beefd15ad4c57e316b393ddd"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/row-retries/waving.md",
+      "size": 1203,
+      "sha": "7feb08a73db303a68baf4baa819453de9fe6057e"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/failed.md",
+      "size": 2149,
+      "sha": "47e3c3f347f352d4605bd00cc0bebfd2fb618b30"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/idle.md",
+      "size": 2689,
+      "sha": "3781f4338b90a47fd00131520dd1f4dc4d34b1b4"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/jumping.md",
+      "size": 2147,
+      "sha": "b146bf2f4f663b204361a2e18bfd65324f509128"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/look-row-10.md",
+      "size": 4799,
+      "sha": "bc368d66e826756494079016f72a2e76ace50226"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/look-row-9.md",
+      "size": 4729,
+      "sha": "09d35b7c079fc6946ca81dc45c5bb2e3ebca57c3"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/review.md",
+      "size": 2032,
+      "sha": "13587f5504811c80a4f2afebabb38fb0b1e5f966"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/running-left.md",
+      "size": 2140,
+      "sha": "12275a63b0ca58190628580f28e203453d5e770f"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/running-right.md",
+      "size": 2145,
+      "sha": "2103cf34e66a0b7107c20b956ca74f2b17578ca0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/running.md",
+      "size": 2377,
+      "sha": "346600ced719a67d6b372aabfd9c36502dd24f96"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/waiting.md",
+      "size": 1945,
+      "sha": "f9df42d637d02d3c8511c2ae842cb6d415f64da1"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/prompts/rows/waving.md",
+      "size": 1955,
+      "sha": "78bd915f768806104d29171d3ea3fbc46cff1d68"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/build_previews.py",
+      "size": 2409,
+      "sha": "583bb2443e9d66bb1899d39ccd4c209ae9d52f9b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/cardinals.json",
+      "size": 1648,
+      "sha": "214e1a38566c44406bd5b1cddafda7805706b0e5"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/chroma-despill-extended.json",
+      "size": 2083,
+      "sha": "54e7795909e9a7ea0f92e5fc62136a6370c12401"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/contact-sheet-extended.png",
+      "size": 891473,
+      "sha": "ee3e2c248edce4308abb1bf6fdcb76f193d669e3"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/contact-sheet.png",
+      "size": 707622,
+      "sha": "09e67567392fac4efab2dd4dc363284418886d77"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/direction-semantics.json",
+      "size": 3447,
+      "sha": "ccacdf54c5ca2f010750104feeee43a64cebbeb0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/directions.png",
+      "size": 884745,
+      "sha": "1af609ddfbfd2e844bb45cc7c30fc05c4dbe49bc"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/early.png",
+      "size": 486668,
+      "sha": "bfef1210c3a2fafeb34e285e1ea96f274b11e3fc"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/extended-manifest.json",
+      "size": 1679,
+      "sha": "0ed4d7457f898c6bc2e0031beac261c893044b55"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/look-continuity.json",
+      "size": 20700,
+      "sha": "18cab9eef65bcbb789994c0d936064e919a3d1d3"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/look-mechanics.md",
+      "size": 290,
+      "sha": "c23b68fda17b9d56af9be5c941cce4f21c40ac78"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/look-rows.png",
+      "size": 647609,
+      "sha": "55211328b289d60cc23fe52c8d30ecec82d91229"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/failed.gif",
+      "size": 75884,
+      "sha": "ee10bc47c6bb907b45b6295cd9396d43daf39470"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/idle.gif",
+      "size": 65690,
+      "sha": "4bb10cd2d96b43807157b2de84301583fb23a6ed"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/jumping.gif",
+      "size": 45618,
+      "sha": "c042cbd9f873fe665ad8e3cdcc58bb46e00a125e"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/review.gif",
+      "size": 61828,
+      "sha": "25b27d7df993d0646ab2df99e7d2db826cfb81e6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/running-left.gif",
+      "size": 89897,
+      "sha": "df900104425675cd23f40ef4f4b74af7dc3b2a5c"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/running-right.gif",
+      "size": 89820,
+      "sha": "ffe86a1ca756ed7042d829850366caf939148a5b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/running.gif",
+      "size": 67482,
+      "sha": "003591ecd4289e7a5af88a2d4fb04abc19f3eb63"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/waiting.gif",
+      "size": 61098,
+      "sha": "9c939ee90b930d07ed1e104e155d8994baf82df7"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/motion/waving.gif",
+      "size": 45100,
+      "sha": "52f1df61a5dbe17e02b11feb258ce9da23058906"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/pet-quality.json",
+      "size": 2366,
+      "sha": "59d7e03f738f0f03ec7c24dbb926b2c1f2d6b231"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/registered-row-9.png",
+      "size": 333124,
+      "sha": "73c3c90a12b7ec91433962d679be6020dc8dc19b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/review.json",
+      "size": 29079,
+      "sha": "53396e81db68450a8ce41c48954d4572ee8f8635"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/row-9-registration.json",
+      "size": 38,
+      "sha": "4964bb86d2d3751b535964026b7d85be7c0fa9e8"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/00.png",
+      "size": 44162,
+      "sha": "6c24a2cbd985ff271f79e4de3ff7e861b9f95969"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/01.png",
+      "size": 40938,
+      "sha": "8c7b8b6107318196e730648549c3862384af3a5c"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/02.png",
+      "size": 36691,
+      "sha": "585e06202d90e7a11f59b8d8560fc966f3219639"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/03.png",
+      "size": 32213,
+      "sha": "13ee8e534a55d624e0b66976cfaa364343ea4e64"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/04.png",
+      "size": 32206,
+      "sha": "23a46349b42e0608059424ea33fd91b1cac42d6f"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/05.png",
+      "size": 34287,
+      "sha": "9aad8c51ba1914e70a2ac87c2c7899bb210718ef"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/06.png",
+      "size": 38747,
+      "sha": "728d2150cfa845a31d90fc11d489d78c3484de44"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/failed/07.png",
+      "size": 43482,
+      "sha": "3d5de0be0ed4861bddf5993a7b12290bf9e3654e"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/frames/frames-manifest.json",
+      "size": 1551,
+      "sha": "ad976798f71fcc714eeb714b96d9dfcfd40779ac"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/failed/review.json",
+      "size": 4370,
+      "sha": "3b57d4060d60b01ca72b5a4aa0ff7c86728cba27"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/frames-manifest.json",
+      "size": 1203,
+      "sha": "fe77121b872bbdade0b38c43d01cb357dc5302d0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/idle/00.png",
+      "size": 45509,
+      "sha": "80734d2bf67b4355513e5312e41f5b274792bc6f"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/idle/01.png",
+      "size": 45855,
+      "sha": "b2dd1a011c578210875302dfdfe0a73de18d92ad"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/idle/02.png",
+      "size": 45564,
+      "sha": "cd71828b49fd592e757be4ba0db0eec75bf32a7d"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/idle/03.png",
+      "size": 45151,
+      "sha": "f42634ea10e7fccf6e77cdddd90db313842f136e"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/idle/04.png",
+      "size": 45413,
+      "sha": "c048a44eb1405946f0121b836d96ed3e320d07f0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/frames/idle/05.png",
+      "size": 45741,
+      "sha": "2e84af414477e5284ea1b3e55ca6abc7b073c559"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/idle/review.json",
+      "size": 3366,
+      "sha": "84b7ea8726790a58f2e8b6a747f0498331ec6756"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/frames/frames-manifest.json",
+      "size": 1079,
+      "sha": "dd34c09b3f2c782adc801a932269b9494971bfee"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/frames/jumping/00.png",
+      "size": 35633,
+      "sha": "5b03d070afd52ef41d4c09564c10e7039cdf2bc7"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/frames/jumping/01.png",
+      "size": 35776,
+      "sha": "68f0d3df8caacd91abe50562455622afcf7c9124"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/frames/jumping/02.png",
+      "size": 34752,
+      "sha": "ad8e5d784a4ca2580ce30b7c497a09455ae7a721"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/frames/jumping/03.png",
+      "size": 34983,
+      "sha": "f8dbd101929acadc7e1800622bbd59390e73d15c"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/frames/jumping/04.png",
+      "size": 35544,
+      "sha": "c3456941788ea9c87ebe65e8abaf56fda77f3bfc"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/jumping/review.json",
+      "size": 2928,
+      "sha": "65f6c4b9444d84cd008c3922fb9823933a09757a"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/frames-manifest.json",
+      "size": 1229,
+      "sha": "dc7c41b20626cb836cfca4c322a9472a8163e357"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/review/00.png",
+      "size": 42455,
+      "sha": "199f217213aac70d6565ad46db9bb4ac17dd80d7"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/review/01.png",
+      "size": 41996,
+      "sha": "443ed7149ab5b4fb6e0f3290b5f8e23be0f8a266"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/review/02.png",
+      "size": 41076,
+      "sha": "6c42672b9e5eae6d194b68a9d7cdc967417f4a38"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/review/03.png",
+      "size": 42588,
+      "sha": "1a2776270ec22e6f29b225a5dc054eaebf3e7ca2"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/review/04.png",
+      "size": 42234,
+      "sha": "6dc10e50359897a5e314201c7d527e66b89fc279"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/frames/review/05.png",
+      "size": 42516,
+      "sha": "bf15755f461caa022000d682662be287a2bc5cb1"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/review/review.json",
+      "size": 3400,
+      "sha": "adf825770444fa77f305fd14630f179b48d795cd"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/frames-manifest.json",
+      "size": 1670,
+      "sha": "2ee55eb28a988761413d00534e80444b006aa255"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/00.png",
+      "size": 49903,
+      "sha": "87f095a9559af1ece7f2f8055b7c66aaccb2ddf6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/01.png",
+      "size": 46899,
+      "sha": "f2a40a653e064ca4a304aae90296d4e0d19552c6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/02.png",
+      "size": 43309,
+      "sha": "f0d591f3524c7decd7a21530d93603454fb1e80b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/03.png",
+      "size": 46565,
+      "sha": "232187f38425090d3bea4427b33d3d9c451e6dba"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/04.png",
+      "size": 47162,
+      "sha": "58c51beca52e9ce9aa98bd5ccd48d207c2b1161b"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/05.png",
+      "size": 46650,
+      "sha": "e797359a1fc12329974d7323f7033caa46f4ac9d"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/06.png",
+      "size": 46440,
+      "sha": "a363080fcb1f0569933c86780d7ebc9574502b52"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/frames/running-right/07.png",
+      "size": 43496,
+      "sha": "4088db8593541b4cb96596fd92f0b3023e8645a7"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running-right/review.json",
+      "size": 4498,
+      "sha": "f8da9f4ad2ef2bdf6fd0753ff28bb8695ee16457"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/frames-manifest.json",
+      "size": 1242,
+      "sha": "bcb59b8a76694c3db3c1382100472cc797c6d012"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/running/00.png",
+      "size": 46724,
+      "sha": "4a8394e9c71244d468bbfc928b5a515cbbaf6d71"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/running/01.png",
+      "size": 46087,
+      "sha": "b4052132fb398b32d7be23a1ebce7642697c61f4"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/running/02.png",
+      "size": 46605,
+      "sha": "dd5cf13c8ba1963c08921e63ddef8b7a473ca7a2"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/running/03.png",
+      "size": 46222,
+      "sha": "88c46be590ee9d16ec2d4e93c9582a27af6654b0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/running/04.png",
+      "size": 46384,
+      "sha": "bb5c78fc5ef15a3279fb88f9b3791b58d1918cae"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/frames/running/05.png",
+      "size": 46217,
+      "sha": "9aef61f10ed1471afa47572517571c8057b94f77"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/running/review.json",
+      "size": 3411,
+      "sha": "2c9e3272c902f0c1a96204cbbb2638de6daeb0d8"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/frames-manifest.json",
+      "size": 1242,
+      "sha": "2376517a04071856575eb913228226457992df89"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/waiting/00.png",
+      "size": 41133,
+      "sha": "bbac64f11606313f38c0aec4c8614a44a035b1c6"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/waiting/01.png",
+      "size": 41155,
+      "sha": "548e93daa5630a6a05bb5e7bebe4d0d70b0360fc"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/waiting/02.png",
+      "size": 40986,
+      "sha": "a85a4e109f67f722f7fa32e69b3efa1eaafd58b0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/waiting/03.png",
+      "size": 41064,
+      "sha": "8d17082754950dc568841d6969dde9580fb2f079"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/waiting/04.png",
+      "size": 41086,
+      "sha": "ace9cdfc3dddd34c424e586f27e126bd7203a140"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/frames/waiting/05.png",
+      "size": 40419,
+      "sha": "6b8cd69edb7ed2751caebd32814cb19a7169b4ca"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waiting/review.json",
+      "size": 3414,
+      "sha": "a210b7e57883aba51f910052f55ae850459606b9"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waving/frames/frames-manifest.json",
+      "size": 907,
+      "sha": "5e8ed6452430680ee61cf5b755fefb3346a678f0"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waving/frames/waving/00.png",
+      "size": 45526,
+      "sha": "4f50069a25e2f0391840a0e2521494773e2fc479"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waving/frames/waving/01.png",
+      "size": 45502,
+      "sha": "dc0de8525f6db2780d7d87487325ee47062a0a4a"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waving/frames/waving/02.png",
+      "size": 46887,
+      "sha": "0b01b99a1e1a877eabc8fe521863cf951e697d13"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waving/frames/waving/03.png",
+      "size": 45539,
+      "sha": "6f6731f3a65f7abd25723f27ad2b7890a69eb722"
+    },
+    {
+      "path": "extracted/foxi-project-06/work/pets/foxi/qa/rows/waving/review.json",
+      "size": 2428,
+      "sha": "08606570cbf23f0587c3c7d887118f906263dd51"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/canonical-base.png",
+      "size": 2224810,
+      "sha": "1f68a4f617195d47959f411cac969b220331c818"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/failed.png",
+      "size": 2416,
+      "sha": "b54b8fa4bc248de67eaebad669127fc1de2ad1b7"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/idle.png",
+      "size": 2007,
+      "sha": "ce7d8e872c9ecc50517fc84d319ba411691a7779"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/jumping.png",
+      "size": 1789,
+      "sha": "8bc3b765c60319e8669898f9ba9f019a2690be6d"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/look-cardinals.png",
+      "size": 1536,
+      "sha": "fc74aa86b37f3a27e394e64509c8a378f1019c97"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/look-row-10.png",
+      "size": 2416,
+      "sha": "b54b8fa4bc248de67eaebad669127fc1de2ad1b7"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/look-row-9.png",
+      "size": 2416,
+      "sha": "b54b8fa4bc248de67eaebad669127fc1de2ad1b7"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/review.png",
+      "size": 2007,
+      "sha": "ce7d8e872c9ecc50517fc84d319ba411691a7779"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/running-left.png",
+      "size": 2416,
+      "sha": "b54b8fa4bc248de67eaebad669127fc1de2ad1b7"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/running-right.png",
+      "size": 2416,
+      "sha": "b54b8fa4bc248de67eaebad669127fc1de2ad1b7"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/running.png",
+      "size": 2007,
+      "sha": "ce7d8e872c9ecc50517fc84d319ba411691a7779"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/waiting.png",
+      "size": 2007,
+      "sha": "ce7d8e872c9ecc50517fc84d319ba411691a7779"
+    },
+    {
+      "path": "extracted/foxi-project-07/work/pets/foxi/references/layout-guides/waving.png",
+      "size": 1536,
+      "sha": "fc74aa86b37f3a27e394e64509c8a378f1019c97"
+    }
+  ]
+}
