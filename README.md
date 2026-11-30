@@ -10,6 +10,8 @@
 
 [![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
 
+**English** · [العربية](./docs/readme/README.ar.md) · [简体中文](./docs/readme/README.zh-CN.md) · [Español](./docs/readme/README.es.md) · [Français](./docs/readme/README.fr.md) · [Deutsch](./docs/readme/README.de.md) · [Português](./docs/readme/README.pt.md) · [Русский](./docs/readme/README.ru.md) · [日本語](./docs/readme/README.ja.md) · [한국어](./docs/readme/README.ko.md) · [हिन्दी](./docs/readme/README.hi.md) · [Türkçe](./docs/readme/README.tr.md) · [Bahasa Indonesia](./docs/readme/README.id.md)
+
 [English installation](#installation) · [طريقة التثبيت بالعربي](#arabic-installation) · [Project files](#project-files)
 
 </div>
