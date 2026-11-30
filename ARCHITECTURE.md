@@ -12,6 +12,8 @@ Mudaqqiq is an animated asset package for ChatGPT Work, not an application or pl
 
 The V2 grid is 8 columns by 11 rows of 192 × 208 pixels, giving 1536 × 2288. Rows 0–8 represent nine animation states; rows 9–10 contain sixteen look directions in 22.5° increments. See the [extended manifest](extracted/mudaqqiq-project-06/work/pets/mudaqqiq/qa/extended-manifest.json).
 
+The desktop installers in `scripts/` package the unchanged canonical V2 asset and manifest; they refuse overwrites and verify a pinned SHA-256. See [installation](docs/installation.md).
+
 ## Reproducibility and duplication
 
 The original preview builder in part 06 uses paths spanning the split archive contents and requires Pillow. It is historical production tooling, not the supported installation path. A complete regeneration workflow has not been established; preserve the source archives and avoid declaring a clean-room rebuild successful.

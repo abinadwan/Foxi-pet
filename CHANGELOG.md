@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add local Windows and macOS installers and native-runner smoke tests. Windows local loading was confirmed by the maintainer; macOS live loading remains untested.
+
 - Add community standards and separate software/artwork licenses.
 - Document canonical assets, archive preservation and validation boundaries.
 - Replace one-time archive extraction automation with read-only validation and tests.

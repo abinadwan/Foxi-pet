@@ -9,11 +9,32 @@ permissions:
   contents: read
 
 jobs:
+  installer-smoke:
+    name: Installer smoke (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test local installer in temporary home
+        run: python tests/installer_smoke.py -v
+
   validate:
+    needs: installer-smoke
+    if: ${{ always() }}
     name: Validate assets and archives
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Require installer smoke success
+        env:
+          INSTALLER_RESULT: ${{ needs.installer-smoke.result }}
+        run: test "$INSTALLER_RESULT" = success
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
