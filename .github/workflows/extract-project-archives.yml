@@ -18,7 +18,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Test local installer in temporary home
@@ -35,7 +35,7 @@ jobs:
         env:
           INSTALLER_RESULT: ${{ needs.installer-smoke.result }}
         run: test "$INSTALLER_RESULT" = success
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Test validator
