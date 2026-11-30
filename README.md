@@ -53,7 +53,12 @@ No ZIP extraction, coding, or plugin installation is required to upload the pet.
 
 ### ChatGPT desktop app
 
-The desktop app has a separate pet picker under **Settings → Pets**. If your version supports installing a custom V2 pet, follow its import flow, choose Mudaqqiq, and enter `/pet` to show or hide the floating companion. Web uploads and locally installed desktop pets may not sync. See the [official Pets guide](https://learn.chatgpt.com/docs/pets) for current desktop options.
+Local installation is recommended for desktop. The maintainer confirmed Windows local loading; the new installers use the same approach. macOS app loading is not yet tested. Download and review your system's script, open PowerShell or Terminal in the download folder and run the appropriate command. Restart the app, select Mudaqqiq under Settings → Pets if available, then use /pet. Existing pets are not overwritten. Web and desktop installations may not sync.
+
+- [Windows installer](./scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [macOS installer](./scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Detailed installation and troubleshooting](./docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 <a id="arabic-installation"></a>
 
@@ -71,7 +76,7 @@ The desktop app has a separate pet picker under **Settings → Pets**. If your v
 
 **ملاحظة التوافق:** تأكد من أن نافذة الرفع تدعم V2 بأبعاد 1536 × 2288 بكسل. الحد الأقصى الظاهر في نافذة الرفع هو 20 MiB. بعض الواجهات قد تدعم V1 فقط. لا تحتاج إلى تحميل الأرشيفات أو فك ضغطها لتثبيت الشخصية.
 
-في تطبيق سطح المكتب، توجد إعدادات مستقلة للشخصيات ضمن Settings → Pets. راجع خيارات الاستيراد المتاحة في إصدارك، واستخدم الأمر `/pet` لإظهار الشخصية العائمة أو إخفائها بعد تثبيتها.
+التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Mudaqqiq من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب. [تفاصيل التثبيت واستكشاف الأخطاء](./docs/readme/README.ar.md).
 
 </div>
 

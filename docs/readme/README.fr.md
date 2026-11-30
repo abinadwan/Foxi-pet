@@ -47,7 +47,12 @@ Aucune extraction ZIP, programmation ni installation d’extension n’est néce
 
 ### Application ChatGPT pour ordinateur
 
-L’application de bureau dispose d’un sélecteur distinct dans Settings → Pets. Si votre version prend en charge les mascottes V2 personnalisées, suivez la procédure d’importation, choisissez Mudaqqiq et utilisez /pet pour afficher ou masquer le compagnon flottant. Les imports web et les installations locales peuvent ne pas être synchronisés. Consultez le guide officiel pour les options actuelles. [Guide officiel des mascottes](https://learn.chatgpt.com/docs/pets).
+L’installation locale est recommandée sur ordinateur. Le mainteneur a confirmé le chargement local sous Windows ; les nouveaux scripts reprennent cette méthode. Le chargement dans l’application macOS n’a pas encore été testé. Téléchargez et vérifiez le script de votre système, ouvrez PowerShell ou Terminal dans le dossier de téléchargement et exécutez la commande correspondante. Redémarrez l’application, sélectionnez Mudaqqiq dans Settings → Pets si disponible, puis utilisez /pet. Aucune mascotte existante n’est écrasée. Les installations web et locales peuvent ne pas être synchronisées.
+
+- [Installateur Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [Installateur macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Installation détaillée et dépannage](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## Aperçus
 

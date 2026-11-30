@@ -47,7 +47,12 @@ Mudaqqiq 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精
 
 ### ChatGPT 桌面应用
 
-桌面应用在 Settings → Pets 中有独立的宠物选择器。如果你的版本支持自定义 V2 宠物，请按导入流程选择 Mudaqqiq，并使用 /pet 显示或隐藏浮动伙伴。网页上传与桌面本地安装的宠物可能不会同步。请参阅官方指南了解当前选项。 [官方宠物指南](https://learn.chatgpt.com/docs/pets).
+本项目推荐桌面端使用本地安装。维护者已确认 Windows 本地加载成功；新安装脚本采用相同方式。尚未测试 macOS 应用中的加载。下载并审查对应脚本，在下载目录打开 PowerShell 或终端，执行相应命令。重启应用，在 Settings → Pets（如可用）中选择 Mudaqqiq，然后使用 /pet。不会覆盖现有宠物。网页版与桌面端可能不同步。
+
+- [Windows 安装脚本](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [macOS 安装脚本](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[详细安装与故障排查](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## 预览
 

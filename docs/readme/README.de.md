@@ -47,7 +47,12 @@ Zum Hochladen sind weder ZIP-Entpacken noch Programmierung oder Plug-in-Installa
 
 ### ChatGPT-Desktop-App
 
-Die Desktop-App hat eine separate Haustierauswahl unter Settings → Pets. Wenn deine Version benutzerdefinierte V2-Haustiere unterstützt, folge dem Importablauf, wähle Mudaqqiq und nutze /pet zum Ein- oder Ausblenden des schwebenden Begleiters. Web-Uploads und lokale Installationen werden möglicherweise nicht synchronisiert. Die aktuellen Optionen stehen im offiziellen Leitfaden. [Offizieller Haustier-Leitfaden](https://learn.chatgpt.com/docs/pets).
+Für den Desktop wird die lokale Installation empfohlen. Der Maintainer hat das lokale Laden unter Windows bestätigt; die neuen Installer verwenden dieses Verfahren. Das Laden in der macOS-App wurde noch nicht getestet. Lade das Skript für dein System herunter, prüfe es, öffne PowerShell oder Terminal im Downloadordner und führe den passenden Befehl aus. Starte die App neu, wähle Mudaqqiq unter Settings → Pets (falls verfügbar) und nutze /pet. Bestehende Haustiere werden nicht überschrieben. Web- und Desktop-Installationen werden möglicherweise nicht synchronisiert.
+
+- [Windows-Installer](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [macOS-Installer](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Detaillierte Installation und Fehlerbehebung](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## Vorschau
 

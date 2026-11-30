@@ -47,7 +47,12 @@ No necesitas descomprimir ZIP, programar ni instalar complementos para cargar la
 
 ### Aplicación de escritorio de ChatGPT
 
-La aplicación de escritorio tiene un selector independiente en Settings → Pets. Si tu versión admite mascotas V2 personalizadas, sigue el proceso de importación, selecciona Mudaqqiq y usa /pet para mostrar u ocultar el compañero flotante. Las cargas web y las instalaciones locales pueden no sincronizarse. Consulta la guía oficial para conocer las opciones actuales. [Guía oficial de mascotas](https://learn.chatgpt.com/docs/pets).
+Se recomienda la instalación local en escritorio. El mantenedor confirmó la carga local en Windows; los nuevos instaladores usan ese método. La carga en macOS aún no se ha probado. Descarga y revisa el script de tu sistema, abre PowerShell o Terminal en la carpeta de descarga y ejecuta el comando correspondiente. Reinicia la aplicación, selecciona Mudaqqiq en Settings → Pets si está disponible y usa /pet. No se sobrescriben mascotas existentes. Las instalaciones web y de escritorio pueden no sincronizarse.
+
+- [Instalador de Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [Instalador de macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Instalación detallada y solución de problemas](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## Vistas previas
 

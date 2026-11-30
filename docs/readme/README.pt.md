@@ -47,7 +47,12 @@ Não é necessário extrair ZIP, programar ou instalar plugins para enviar o mas
 
 ### Aplicativo ChatGPT para desktop
 
-O aplicativo desktop possui um seletor separado em Settings → Pets. Se sua versão aceita mascotes V2 personalizados, siga o fluxo de importação, escolha Mudaqqiq e use /pet para mostrar ou ocultar o companheiro flutuante. Envios pela web e instalações locais podem não sincronizar. Consulte o guia oficial para conhecer as opções atuais. [Guia oficial de mascotes](https://learn.chatgpt.com/docs/pets).
+A instalação local é recomendada no desktop. O mantenedor confirmou o carregamento local no Windows; os novos instaladores usam esse método. O carregamento no aplicativo macOS ainda não foi testado. Baixe e revise o script do seu sistema, abra PowerShell ou Terminal na pasta de download e execute o comando correspondente. Reinicie o aplicativo, escolha Mudaqqiq em Settings → Pets, se disponível, e use /pet. Mascotes existentes não são sobrescritos. As instalações web e desktop podem não sincronizar.
+
+- [Instalador para Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [Instalador para macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Instalação detalhada e solução de problemas](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## Prévia
 
