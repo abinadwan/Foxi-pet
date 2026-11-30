@@ -4,7 +4,7 @@
 
 **ChatGPT Work के लिए एक एनिमेटेड AI साथी**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="विश्राम" width="240">
+<img src="../../foxi-idle-preview.gif" alt="विश्राम" width="240">
 
 [V2 स्प्राइट डाउनलोड करें](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ Foxi, ChatGPT Work के लिए एक जिज्ञासु छोटी
 
 डेस्कटॉप के लिए स्थानीय इंस्टॉलेशन अनुशंसित है। अनुरक्षक ने Windows पर स्थानीय लोडिंग सफल होने की पुष्टि की है; नए इंस्टॉलर उसी तरीके का उपयोग करते हैं। macOS ऐप में लोडिंग का अभी परीक्षण नहीं हुआ है। अपने सिस्टम की स्क्रिप्ट डाउनलोड और जाँचें, डाउनलोड फ़ोल्डर में PowerShell या Terminal खोलें और संबंधित कमांड चलाएँ। ऐप फिर शुरू करें, उपलब्ध होने पर Settings → Pets में Foxi चुनें और /pet का उपयोग करें। मौजूदा पेट ओवरराइट नहीं होते। वेब और डेस्कटॉप इंस्टॉलेशन सिंक न भी हों।
 
-Foxi का पिछला नाम Mudaqqiq था। मुख्य स्प्राइट का नाम अब `foxi-v2.png` है; संगतता के लिए स्थानीय पेट ID वही रखा गया है। मौजूदा इंस्टॉलेशन ओवरराइट नहीं होते और उनमें पुराना प्रदर्शन नाम रह सकता है।
+Foxi का पिछला नाम Mudaqqiq था। मुख्य स्प्राइट का नाम अब `foxi-v2.png` है; नया स्थानीय पेट ID `foxi` है। मौजूदा इंस्टॉलेशन ओवरराइट नहीं होते और उनमें पुराना प्रदर्शन नाम रह सकता है।
 
 - [Windows इंस्टॉलर](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS इंस्टॉलर](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Foxi का पिछला नाम Mudaqqiq था। मुख्य स्�
 
 | गति | विश्राम |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="गति" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="विश्राम" width="160"> |
+| <img src="../../foxi-motion.gif" alt="गति" width="320"> | <img src="../../foxi-idle-preview.gif" alt="विश्राम" width="160"> |
 
-- [एनिमेशन फ़्रेमों का संग्रह](../../mudaqqiq-contact-sheet.png)
-- [देखने की सोलह दिशाएँ](../../mudaqqiq-directions.png)
-- [स्थिर फ़्रेम](../../mudaqqiq-stills.png)
+- [एनिमेशन फ़्रेमों का संग्रह](../../foxi-contact-sheet.png)
+- [देखने की सोलह दिशाएँ](../../foxi-directions.png)
+- [स्थिर फ़्रेम](../../foxi-stills.png)
 - [पूरी V2 स्प्राइट शीट](../../foxi-v2.png)
 
 ## परियोजना फ़ाइलें
@@ -73,17 +73,17 @@ Foxi का पिछला नाम Mudaqqiq था। मुख्य स्�
 
 | भाग | निकाली गई फ़ाइलें |
 | --- | --- |
-| 1 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-01/) |
-| 2 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-02/) |
-| 3 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-03/) |
-| 4 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-04/) |
-| 5 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-05/) |
-| 6 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-06/) |
-| 7 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-07/) |
+| 1 | [ब्राउज़ करें](../../extracted/foxi-project-01/) |
+| 2 | [ब्राउज़ करें](../../extracted/foxi-project-02/) |
+| 3 | [ब्राउज़ करें](../../extracted/foxi-project-03/) |
+| 4 | [ब्राउज़ करें](../../extracted/foxi-project-04/) |
+| 5 | [ब्राउज़ करें](../../extracted/foxi-project-05/) |
+| 6 | [ब्राउज़ करें](../../extracted/foxi-project-06/) |
+| 7 | [ब्राउज़ करें](../../extracted/foxi-project-07/) |
 
 ## गुणवत्ता और सत्यापन
 
-[स्थानीय गुणवत्ता रिपोर्ट](../../mudaqqiq-quality.json)
+[स्थानीय गुणवत्ता रिपोर्ट](../../foxi-quality.json)
 
 रिपोर्ट सफल सत्यापन, कोई त्रुटि नहीं और दृष्टि परिवर्तन व पारदर्शिता संबंधी चेतावनियाँ दर्ज करती है। सत्यापित स्प्राइट का SHA-256 नीचे है। रिपोर्ट सभी ChatGPT क्लाइंट पर स्वीकार्यता की गारंटी नहीं देती।
 

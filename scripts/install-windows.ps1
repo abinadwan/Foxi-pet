@@ -3,7 +3,7 @@ param([string]$SpritePath)
 $ErrorActionPreference = 'Stop'
 $root = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $env:USERPROFILE '.codex' }
 $pets = Join-Path $root 'pets'
-$dest = Join-Path $pets 'mudaqqiq'
+$dest = Join-Path $pets 'foxi'
 if (Test-Path -LiteralPath $dest) { throw "Already exists: $dest. No files overwritten." }
 $temp = [System.IO.Path]::GetTempFileName()
 try {
@@ -27,7 +27,7 @@ try {
     New-Item -ItemType Directory -Path $pets -Force | Out-Null
     New-Item -ItemType Directory -Path $dest -ErrorAction Stop | Out-Null
     Copy-Item -LiteralPath $temp -Destination (Join-Path $dest 'spritesheet.png')
-    $manifest = '{"id":"mudaqqiq","displayName":"Foxi","description":"Curious little fox companion for ChatGPT Work by ABINADWAN","spriteVersionNumber":2,"spritesheetPath":"spritesheet.png"}'
+    $manifest = '{"id":"foxi","displayName":"Foxi","description":"Curious little fox companion for ChatGPT Work by ABINADWAN","spriteVersionNumber":2,"spritesheetPath":"spritesheet.png"}'
     [System.IO.File]::WriteAllText((Join-Path $dest 'pet.json'), $manifest, [System.Text.Encoding]::ASCII)
     Write-Host "Installed files in $dest. Restart ChatGPT and select Foxi under Settings > Pets if supported."
 } finally {

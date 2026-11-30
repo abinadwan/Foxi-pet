@@ -6,4 +6,4 @@ Animations may loop or cause discomfort for motion-sensitive users. Use the stil
 
 Known limitations: the animation files are not a substitute for textual instructions; reduced-motion behavior and assistive technology compatibility have not been independently tested. No accessibility compliance certification is claimed.
 
-Report barriers in [Issues](https://github.com/abinadwan/mudaqqiq-pet/issues) with the affected asset, client version, expected behavior and optional redacted screenshots.
+Report barriers in [Issues](https://github.com/abinadwan/foxi-pet/issues) with the affected asset, client version, expected behavior and optional redacted screenshots.

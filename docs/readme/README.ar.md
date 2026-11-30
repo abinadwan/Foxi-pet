@@ -4,7 +4,7 @@
 
 **رفيق ذكاء اصطناعي متحرك لـ ChatGPT Work**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="السكون" width="240">
+<img src="../../foxi-idle-preview.gif" alt="السكون" width="240">
 
 [تنزيل Sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -51,7 +51,7 @@
 
 التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Foxi من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب.
 
-كان اسم فوكسي سابقًا Mudaqqiq؛ أصبح اسم ملف الرسومات الرئيسي `foxi-v2.png`، وبقي معرّف التثبيت المحلي القديم لضمان التوافق. لا تستبدل المثبتات الشخصيات الموجودة، وقد تحتفظ التثبيتات القديمة باسم العرض السابق.
+كان اسم فوكسي سابقًا Mudaqqiq؛ أصبح اسم ملف الرسومات الرئيسي `foxi-v2.png`، ومعرّف التثبيت الجديد `foxi`. لا تستبدل المثبتات الشخصيات الموجودة، وقد تحتفظ التثبيتات القديمة باسم العرض السابق.
 
 - [مثبت Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [مثبت macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -62,11 +62,11 @@
 
 | الحركة | السكون |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="الحركة" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="السكون" width="160"> |
+| <img src="../../foxi-motion.gif" alt="الحركة" width="320"> | <img src="../../foxi-idle-preview.gif" alt="السكون" width="160"> |
 
-- [لوحة إطارات الحركة](../../mudaqqiq-contact-sheet.png)
-- [اتجاهات النظر الستة عشر](../../mudaqqiq-directions.png)
-- [إطارات ثابتة](../../mudaqqiq-stills.png)
+- [لوحة إطارات الحركة](../../foxi-contact-sheet.png)
+- [اتجاهات النظر الستة عشر](../../foxi-directions.png)
+- [إطارات ثابتة](../../foxi-stills.png)
 - [ملف V2 الكامل](../../foxi-v2.png)
 
 ## ملفات المشروع
@@ -75,17 +75,17 @@
 
 | الجزء | تصفح الملفات المستخرجة |
 | --- | --- |
-| 1 | [تصفح](../../extracted/mudaqqiq-project-01/) |
-| 2 | [تصفح](../../extracted/mudaqqiq-project-02/) |
-| 3 | [تصفح](../../extracted/mudaqqiq-project-03/) |
-| 4 | [تصفح](../../extracted/mudaqqiq-project-04/) |
-| 5 | [تصفح](../../extracted/mudaqqiq-project-05/) |
-| 6 | [تصفح](../../extracted/mudaqqiq-project-06/) |
-| 7 | [تصفح](../../extracted/mudaqqiq-project-07/) |
+| 1 | [تصفح](../../extracted/foxi-project-01/) |
+| 2 | [تصفح](../../extracted/foxi-project-02/) |
+| 3 | [تصفح](../../extracted/foxi-project-03/) |
+| 4 | [تصفح](../../extracted/foxi-project-04/) |
+| 5 | [تصفح](../../extracted/foxi-project-05/) |
+| 6 | [تصفح](../../extracted/foxi-project-06/) |
+| 7 | [تصفح](../../extracted/foxi-project-07/) |
 
 ## الجودة والتحقق
 
-[تقرير الجودة المحلي](../../mudaqqiq-quality.json)
+[تقرير الجودة المحلي](../../foxi-quality.json)
 
 يسجل التقرير نجاح التحقق دون أخطاء مع تحذيرات تتعلق بانتقالات النظر والشفافية. بصمة SHA-256 للملف المتحقق منه أدناه. لا يضمن التقرير قبول جميع عملاء ChatGPT.
 

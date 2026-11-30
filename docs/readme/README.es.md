@@ -4,7 +4,7 @@
 
 **Un compañero de IA animado para ChatGPT Work**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="Reposo" width="240">
+<img src="../../foxi-idle-preview.gif" alt="Reposo" width="240">
 
 [Descargar sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ No necesitas descomprimir ZIP, programar ni instalar complementos para cargar la
 
 Se recomienda la instalación local en escritorio. El mantenedor confirmó la carga local en Windows; los nuevos instaladores usan ese método. La carga en macOS aún no se ha probado. Descarga y revisa el script de tu sistema, abre PowerShell o Terminal en la carpeta de descarga y ejecuta el comando correspondiente. Reinicia la aplicación, selecciona Foxi en Settings → Pets si está disponible y usa /pet. No se sobrescriben mascotas existentes. Las instalaciones web y de escritorio pueden no sincronizarse.
 
-Foxi se llamaba antes Mudaqqiq. El sprite principal ahora se llama `foxi-v2.png`; el ID local se conserva por compatibilidad. No se sobrescriben instalaciones existentes, que pueden mantener el nombre anterior.
+Foxi se llamaba antes Mudaqqiq. El sprite principal ahora se llama `foxi-v2.png`; el nuevo ID local es `foxi`. No se sobrescriben instalaciones existentes, que pueden mantener el nombre anterior.
 
 - [Instalador de Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Instalador de macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Foxi se llamaba antes Mudaqqiq. El sprite principal ahora se llama `foxi-v2.png`
 
 | Movimiento | Reposo |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="Movimiento" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="Reposo" width="160"> |
+| <img src="../../foxi-motion.gif" alt="Movimiento" width="320"> | <img src="../../foxi-idle-preview.gif" alt="Reposo" width="160"> |
 
-- [Hoja de fotogramas](../../mudaqqiq-contact-sheet.png)
-- [Dieciséis direcciones de mirada](../../mudaqqiq-directions.png)
-- [Fotogramas estáticos](../../mudaqqiq-stills.png)
+- [Hoja de fotogramas](../../foxi-contact-sheet.png)
+- [Dieciséis direcciones de mirada](../../foxi-directions.png)
+- [Fotogramas estáticos](../../foxi-stills.png)
 - [Hoja de sprites V2 completa](../../foxi-v2.png)
 
 ## Archivos del proyecto
@@ -73,17 +73,17 @@ Los 231 archivos de producción conservados están disponibles en siete carpetas
 
 | Parte | Archivos extraídos |
 | --- | --- |
-| 1 | [Explorar](../../extracted/mudaqqiq-project-01/) |
-| 2 | [Explorar](../../extracted/mudaqqiq-project-02/) |
-| 3 | [Explorar](../../extracted/mudaqqiq-project-03/) |
-| 4 | [Explorar](../../extracted/mudaqqiq-project-04/) |
-| 5 | [Explorar](../../extracted/mudaqqiq-project-05/) |
-| 6 | [Explorar](../../extracted/mudaqqiq-project-06/) |
-| 7 | [Explorar](../../extracted/mudaqqiq-project-07/) |
+| 1 | [Explorar](../../extracted/foxi-project-01/) |
+| 2 | [Explorar](../../extracted/foxi-project-02/) |
+| 3 | [Explorar](../../extracted/foxi-project-03/) |
+| 4 | [Explorar](../../extracted/foxi-project-04/) |
+| 5 | [Explorar](../../extracted/foxi-project-05/) |
+| 6 | [Explorar](../../extracted/foxi-project-06/) |
+| 7 | [Explorar](../../extracted/foxi-project-07/) |
 
 ## Calidad y validación
 
-[Informe local de calidad](../../mudaqqiq-quality.json)
+[Informe local de calidad](../../foxi-quality.json)
 
 El informe registra una validación correcta, sin errores y con advertencias sobre transiciones de mirada y transparencia. Abajo figura el SHA-256 del sprite validado. El informe no garantiza la aceptación por todos los clientes de ChatGPT.
 

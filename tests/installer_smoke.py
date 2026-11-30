@@ -30,12 +30,12 @@ class InstallerSmoke(unittest.TestCase):
             home = Path(directory) / "codex home"
             result = install(home, SPRITE)
             self.assertEqual(result.returncode, 0, result.stderr)
-            pet = home / "pets/mudaqqiq"
+            pet = home / "pets/foxi"
             sprite = pet / "spritesheet.png"
             manifest = pet / "pet.json"
             self.assertEqual(hashlib.sha256(sprite.read_bytes()).hexdigest(), SHA256)
             self.assertEqual(json.loads(manifest.read_text(encoding="ascii")), {
-                "id": "mudaqqiq", "displayName": "Foxi",
+                "id": "foxi", "displayName": "Foxi",
                 "description": "Curious little fox companion for ChatGPT Work by ABINADWAN",
                 "spriteVersionNumber": 2, "spritesheetPath": "spritesheet.png"})
             manifest.write_text("preserve existing manifest", encoding="ascii")
@@ -53,7 +53,7 @@ class InstallerSmoke(unittest.TestCase):
             rejected = install(home, bad)
             self.assertNotEqual(rejected.returncode, 0)
             self.assertIn("Sprite checksum mismatch", rejected.stderr)
-            self.assertFalse((home / "pets/mudaqqiq").exists())
+            self.assertFalse((home / "pets/foxi").exists())
 
 if __name__ == "__main__":
     unittest.main()

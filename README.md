@@ -6,7 +6,7 @@
 
 ثعلبك الصغير الفضولي ورفيقك المتحرك في ChatGPT Work
 
-<img src="./mudaqqiq-idle-preview.gif" alt="Foxi idle animation" width="240">
+<img src="./foxi-idle-preview.gif" alt="Foxi idle animation" width="240">
 
 [![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -84,34 +84,34 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 | Motion | Idle |
 | --- | --- |
-| <img src="./mudaqqiq-motion.gif" alt="Motion preview" width="320"> | <img src="./mudaqqiq-idle-preview.gif" alt="Idle preview" width="160"> |
+| <img src="./foxi-motion.gif" alt="Motion preview" width="320"> | <img src="./foxi-idle-preview.gif" alt="Idle preview" width="160"> |
 
-- [Animation contact sheet](./mudaqqiq-contact-sheet.png)
-- [Sixteen look directions](./mudaqqiq-directions.png)
-- [Still frames](./mudaqqiq-stills.png)
+- [Animation contact sheet](./foxi-contact-sheet.png)
+- [Sixteen look directions](./foxi-directions.png)
+- [Still frames](./foxi-stills.png)
 - [Full V2 sprite sheet](./foxi-v2.png)
 
 ## Project files
 
-Foxi was originally called Mudaqqiq. The repository is now Foxi-pet; the canonical sprite is now `foxi-v2.png`; other asset filenames and local pet IDs remain unchanged for compatibility. Existing installations may retain the former display name.
+Foxi was originally called Mudaqqiq. The repository is now Foxi-pet; the canonical sprite is now `foxi-v2.png`; all current asset paths and the new local pet ID now use Foxi. Older installed pets are not automatically migrated. Existing installations may retain the former display name.
 
 The 231 preserved production source files are available in seven browsable folders. The redundant ZIPs were removed; original compressed files remain recoverable from [the historical commit](https://github.com/abinadwan/Foxi-pet/tree/16ea53107b59c912054abdcf43a7b221c6ce96ce).
 
 | Part | Browse extracted files |
 | --- | --- |
-| 1 | [Browse](./extracted/mudaqqiq-project-01/) |
-| 2 | [Browse](./extracted/mudaqqiq-project-02/) |
-| 3 | [Browse](./extracted/mudaqqiq-project-03/) |
-| 4 | [Browse](./extracted/mudaqqiq-project-04/) |
-| 5 | [Browse](./extracted/mudaqqiq-project-05/) |
-| 6 | [Browse](./extracted/mudaqqiq-project-06/) |
-| 7 | [Browse](./extracted/mudaqqiq-project-07/) |
+| 1 | [Browse](./extracted/foxi-project-01/) |
+| 2 | [Browse](./extracted/foxi-project-02/) |
+| 3 | [Browse](./extracted/foxi-project-03/) |
+| 4 | [Browse](./extracted/foxi-project-04/) |
+| 5 | [Browse](./extracted/foxi-project-05/) |
+| 6 | [Browse](./extracted/foxi-project-06/) |
+| 7 | [Browse](./extracted/foxi-project-07/) |
 
 The project archive includes final assets, source artwork, generation prompts, extracted frames, previews, and validation reports.
 
 ## Quality and validation
 
-The [local quality report](./mudaqqiq-quality.json) records a successful validation (`ok: true`) with no errors and several warnings related to look-direction transitions and transparency. It records the following SHA-256 for the validated sprite:
+The [local quality report](./foxi-quality.json) records a successful validation (`ok: true`) with no errors and several warnings related to look-direction transitions and transparency. It records the following SHA-256 for the validated sprite:
 
 ```text
 88d37e41fc4d77cc957d77679b05da3fc44a14b9fc2f02c3c338b454b3ff7aee

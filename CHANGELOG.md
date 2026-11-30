@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Rename all remaining legacy-named asset and production-source paths to `foxi`, and use `foxi` as the local ID for new installations. Preserve the original production source bytes; legacy installations are not modified.
+
 - Remove seven redundant distribution ZIP archives; retain all 231 extracted source files and verify their original blob identities with a source inventory.
 
 - Rename the canonical V2 PNG to `foxi-v2.png`; its byte content and SHA-256 remain unchanged. Update active references; preserve historical archives and the local pet ID.

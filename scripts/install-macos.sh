@@ -2,7 +2,7 @@
 set -euo pipefail
 root="${CODEX_HOME:-$HOME/.codex}"
 pets="$root/pets"
-dest="$pets/mudaqqiq"
+dest="$pets/foxi"
 if [[ -e "$dest" || -L "$dest" ]]; then
   echo "Already exists: $dest. No files overwritten." >&2
   exit 1
@@ -27,6 +27,6 @@ mkdir -p -- "$pets"
 mkdir -- "$dest"
 cp -- "$tmp/spritesheet.png" "$dest/spritesheet.png"
 cat > "$dest/pet.json" <<'JSON'
-{"id":"mudaqqiq","displayName":"Foxi","description":"Curious little fox companion for ChatGPT Work by ABINADWAN","spriteVersionNumber":2,"spritesheetPath":"spritesheet.png"}
+{"id":"foxi","displayName":"Foxi","description":"Curious little fox companion for ChatGPT Work by ABINADWAN","spriteVersionNumber":2,"spritesheetPath":"spritesheet.png"}
 JSON
 printf 'Installed files in %s. Restart ChatGPT and select Foxi under Settings > Pets if supported.\n' "$dest"

@@ -4,7 +4,7 @@
 
 **ChatGPT Work のためのアニメーション AI コンパニオン**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="待機" width="240">
+<img src="../../foxi-idle-preview.gif" alt="待機" width="240">
 
 [V2 スプライトをダウンロード](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ Foxi は ChatGPT Work のための好奇心旺盛な小さなアニメーショ�
 
 デスクトップではローカルインストールを推奨します。メンテナーは Windows でのローカル読み込み成功を確認しており、新しいインストーラーは同じ方法を使用します。macOS アプリでの読み込みは未検証です。OS に合ったスクリプトをダウンロードして内容を確認し、ダウンロード先で PowerShell または Terminal を開き、対応するコマンドを実行します。アプリを再起動し、Settings → Pets が利用可能なら Foxi を選択して /pet を使用します。既存のペットは上書きされません。Web とデスクトップは同期されない場合があります。
 
-Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.png` に改名し、互換性のためローカルペット ID は変更していません。既存のインストールは上書きされず、以前の表示名が残る場合があります。
+Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.png` に改名し、新しいローカルペット ID は `foxi` です。既存のインストールは上書きされず、以前の表示名が残る場合があります。
 
 - [Windows インストーラー](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS インストーラー](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.p
 
 | 動作 | 待機 |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="動作" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="待機" width="160"> |
+| <img src="../../foxi-motion.gif" alt="動作" width="320"> | <img src="../../foxi-idle-preview.gif" alt="待機" width="160"> |
 
-- [アニメーションフレーム一覧](../../mudaqqiq-contact-sheet.png)
-- [16 方向の視線](../../mudaqqiq-directions.png)
-- [静止フレーム](../../mudaqqiq-stills.png)
+- [アニメーションフレーム一覧](../../foxi-contact-sheet.png)
+- [16 方向の視線](../../foxi-directions.png)
+- [静止フレーム](../../foxi-stills.png)
 - [完全な V2 スプライトシート](../../foxi-v2.png)
 
 ## プロジェクトファイル
@@ -73,17 +73,17 @@ Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.p
 
 | パート | 展開済みファイル |
 | --- | --- |
-| 1 | [閲覧](../../extracted/mudaqqiq-project-01/) |
-| 2 | [閲覧](../../extracted/mudaqqiq-project-02/) |
-| 3 | [閲覧](../../extracted/mudaqqiq-project-03/) |
-| 4 | [閲覧](../../extracted/mudaqqiq-project-04/) |
-| 5 | [閲覧](../../extracted/mudaqqiq-project-05/) |
-| 6 | [閲覧](../../extracted/mudaqqiq-project-06/) |
-| 7 | [閲覧](../../extracted/mudaqqiq-project-07/) |
+| 1 | [閲覧](../../extracted/foxi-project-01/) |
+| 2 | [閲覧](../../extracted/foxi-project-02/) |
+| 3 | [閲覧](../../extracted/foxi-project-03/) |
+| 4 | [閲覧](../../extracted/foxi-project-04/) |
+| 5 | [閲覧](../../extracted/foxi-project-05/) |
+| 6 | [閲覧](../../extracted/foxi-project-06/) |
+| 7 | [閲覧](../../extracted/foxi-project-07/) |
 
 ## 品質と検証
 
-[ローカル品質レポート](../../mudaqqiq-quality.json)
+[ローカル品質レポート](../../foxi-quality.json)
 
 レポートには検証成功、エラーなし、視線遷移および透明度に関する警告が記録されています。検証済みスプライトの SHA-256 は下記のとおりです。すべての ChatGPT クライアントでの受理を保証するものではありません。
 

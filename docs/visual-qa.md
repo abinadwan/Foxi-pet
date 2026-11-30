@@ -11,15 +11,15 @@ Maintainer approved option B: **conditional acceptance of existing V2 artwork**.
 ## Evidence and findings
 
 - [Structural CI](https://github.com/abinadwan/Foxi-pet/actions/runs/46491512478) passed on the reviewed baseline.
-- [Quality report](../mudaqqiq-quality.json) records zero errors and 16 warnings; the historical [extended validation](../extracted/mudaqqiq-project-05/work/pets/mudaqqiq/final/validation-extended.json) reports 73 used and 15 empty cells and zero chroma-key/fringe pixels.
-- The [contact sheet](../mudaqqiq-contact-sheet.png) and [direction sheet](../mudaqqiq-directions.png) were inspected as static images. No clear visual defect requiring regeneration was established.
+- [Quality report](../foxi-quality.json) records zero errors and 16 warnings; the historical [extended validation](../extracted/foxi-project-05/work/pets/foxi/final/validation-extended.json) reports 73 used and 15 empty cells and zero chroma-key/fringe pixels.
+- The [contact sheet](../foxi-contact-sheet.png) and [direction sheet](../foxi-directions.png) were inspected as static images. No clear visual defect requiring regeneration was established.
 - Twelve alpha warnings occur near the top of look frames (0, 22.5, 45, 67.5, 90, 135, 157.5, 180, 202.5, 225, 247.5 and 270 degrees). The open space between ears is a plausible explanation, not a confirmed false positive. Full-resolution pixel connectivity analysis was blocked because the original binary could not be retrieved through the review connector.
-- [Direction semantics](../extracted/mudaqqiq-project-06/work/pets/mudaqqiq/qa/direction-semantics.json) records 14 passes and two warnings (157.5 and 337.5 degrees); both warned poses retain their intended direction.
-- [Continuity report](../extracted/mudaqqiq-project-06/work/pets/mudaqqiq/qa/look-continuity.json) records two outlying transitions: 157.5 to 180 degrees (3,993 differing pixels) and 337.5 to 0 degrees (3,465); median 1,629. Motion smoothness has not been independently tested in the live client.
+- [Direction semantics](../extracted/foxi-project-06/work/pets/foxi/qa/direction-semantics.json) records 14 passes and two warnings (157.5 and 337.5 degrees); both warned poses retain their intended direction.
+- [Continuity report](../extracted/foxi-project-06/work/pets/foxi/qa/look-continuity.json) records two outlying transitions: 157.5 to 180 degrees (3,993 differing pixels) and 337.5 to 0 degrees (3,465); median 1,629. Motion smoothness has not been independently tested in the live client.
 
 ## Live installation evidence
 
-On 2026-11-30 the maintainer reported successful local loading of the approved V2 sprite on Windows using the PowerShell test procedure. Earlier screenshots show a previously installed pet sitting and running. Fresh web upload, macOS live loading, all live animation states and both flagged transitions were not independently verified. See [installation](installation.md).
+On 2026-11-30 the maintainer reported successful local loading of the approved V2 sprite on Windows using the PowerShell test procedure using the former local ID. Earlier screenshots show a previously installed pet sitting and running. Fresh web upload, macOS live loading, all live animation states and both flagged transitions were not independently verified. See [installation](installation.md).
 
 ## Remaining acceptance checks
 

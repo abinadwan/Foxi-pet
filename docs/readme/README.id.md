@@ -4,7 +4,7 @@
 
 **Pendamping AI animasi untuk ChatGPT Work**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="Diam" width="240">
+<img src="../../foxi-idle-preview.gif" alt="Diam" width="240">
 
 [Unduh sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah
 
 Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Foxi di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
 
-Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; ID peliharaan lokal dipertahankan demi kompatibilitas. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
+Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; ID peliharaan lokal yang baru adalah `foxi`. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
 
 - [Penginstal Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Penginstal macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; I
 
 | Gerakan | Diam |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="Gerakan" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="Diam" width="160"> |
+| <img src="../../foxi-motion.gif" alt="Gerakan" width="320"> | <img src="../../foxi-idle-preview.gif" alt="Diam" width="160"> |
 
-- [Lembar bingkai animasi](../../mudaqqiq-contact-sheet.png)
-- [Enam belas arah pandangan](../../mudaqqiq-directions.png)
-- [Bingkai diam](../../mudaqqiq-stills.png)
+- [Lembar bingkai animasi](../../foxi-contact-sheet.png)
+- [Enam belas arah pandangan](../../foxi-directions.png)
+- [Bingkai diam](../../foxi-stills.png)
 - [Lembar sprite V2 lengkap](../../foxi-v2.png)
 
 ## Berkas proyek
@@ -73,17 +73,17 @@ Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; I
 
 | Bagian | Berkas hasil ekstraksi |
 | --- | --- |
-| 1 | [Jelajahi](../../extracted/mudaqqiq-project-01/) |
-| 2 | [Jelajahi](../../extracted/mudaqqiq-project-02/) |
-| 3 | [Jelajahi](../../extracted/mudaqqiq-project-03/) |
-| 4 | [Jelajahi](../../extracted/mudaqqiq-project-04/) |
-| 5 | [Jelajahi](../../extracted/mudaqqiq-project-05/) |
-| 6 | [Jelajahi](../../extracted/mudaqqiq-project-06/) |
-| 7 | [Jelajahi](../../extracted/mudaqqiq-project-07/) |
+| 1 | [Jelajahi](../../extracted/foxi-project-01/) |
+| 2 | [Jelajahi](../../extracted/foxi-project-02/) |
+| 3 | [Jelajahi](../../extracted/foxi-project-03/) |
+| 4 | [Jelajahi](../../extracted/foxi-project-04/) |
+| 5 | [Jelajahi](../../extracted/foxi-project-05/) |
+| 6 | [Jelajahi](../../extracted/foxi-project-06/) |
+| 7 | [Jelajahi](../../extracted/foxi-project-07/) |
 
 ## Kualitas dan validasi
 
-[Laporan kualitas lokal](../../mudaqqiq-quality.json)
+[Laporan kualitas lokal](../../foxi-quality.json)
 
 Laporan mencatat validasi berhasil tanpa kesalahan, dengan peringatan mengenai transisi arah pandangan dan transparansi. SHA-256 sprite yang divalidasi tercantum di bawah. Laporan tidak menjamin penerimaan oleh semua klien ChatGPT.
 

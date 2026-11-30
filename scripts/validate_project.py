@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 EXPECTED_SIZE = (1536, 2288)
 EXPECTED_HASH = "88d37e41fc4d77cc957d77679b05da3fc44a14b9fc2f02c3c338b454b3ff7aee"
-MANIFEST = "extracted/mudaqqiq-project-06/work/pets/mudaqqiq/qa/extended-manifest.json"
+MANIFEST = "extracted/foxi-project-06/work/pets/foxi/qa/extended-manifest.json"
 
 
 def require(condition, message):
@@ -87,7 +87,7 @@ def validate_sprite(root):
     require(len(data) <= 20 * 1024 * 1024, "Sprite exceeds documented upload limit")
     validate_png(data)
     digest = hashlib.sha256(data).hexdigest()
-    report = json.loads((root / "mudaqqiq-quality.json").read_text(encoding="utf-8"))
+    report = json.loads((root / "foxi-quality.json").read_text(encoding="utf-8"))
     require(digest == EXPECTED_HASH == report["sha256"], "Sprite checksum mismatch")
     require(report["encoded_bytes"] == len(data), "Report size mismatch")
     require(report["ok"] is True and report["errors"] == [], "Quality report records failure")

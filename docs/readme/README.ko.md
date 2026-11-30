@@ -4,7 +4,7 @@
 
 **ChatGPT Work를 위한 애니메이션 AI 동반자**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="대기" width="240">
+<img src="../../foxi-idle-preview.gif" alt="대기" width="240">
 
 [V2 스프라이트 다운로드](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입
 
 데스크톱에서는 로컬 설치를 권장합니다. 유지 관리자가 Windows에서 로컬 로딩 성공을 확인했으며 새 설치 스크립트는 같은 방식을 사용합니다. macOS 앱 로딩은 아직 테스트하지 않았습니다. 운영 체제에 맞는 스크립트를 다운로드하고 검토한 뒤 다운로드 폴더에서 PowerShell 또는 Terminal을 열어 해당 명령을 실행합니다. 앱을 다시 시작하고 Settings → Pets를 사용할 수 있으면 Foxi를 선택한 뒤 /pet을 사용합니다. 기존 펫은 덮어쓰지 않습니다. 웹과 데스크톱 설치는 동기화되지 않을 수 있습니다.
 
-Foxi의 이전 이름은 Mudaqqiq입니다. 기본 스프라이트 이름은 `foxi-v2.png`로 변경했으며 호환성을 위해 로컬 펫 ID를 유지합니다. 기존 설치는 덮어쓰지 않으며 이전 표시 이름이 남을 수 있습니다.
+Foxi의 이전 이름은 Mudaqqiq입니다. 기본 스프라이트 이름은 `foxi-v2.png`로 변경했으며 새 로컬 펫 ID는 `foxi`입니다. 기존 설치는 덮어쓰지 않으며 이전 표시 이름이 남을 수 있습니다.
 
 - [Windows 설치 스크립트](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS 설치 스크립트](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Foxi의 이전 이름은 Mudaqqiq입니다. 기본 스프라이트 이름은 `fo
 
 | 움직임 | 대기 |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="움직임" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="대기" width="160"> |
+| <img src="../../foxi-motion.gif" alt="움직임" width="320"> | <img src="../../foxi-idle-preview.gif" alt="대기" width="160"> |
 
-- [애니메이션 프레임 모음](../../mudaqqiq-contact-sheet.png)
-- [16개 시선 방향](../../mudaqqiq-directions.png)
-- [정지 프레임](../../mudaqqiq-stills.png)
+- [애니메이션 프레임 모음](../../foxi-contact-sheet.png)
+- [16개 시선 방향](../../foxi-directions.png)
+- [정지 프레임](../../foxi-stills.png)
 - [전체 V2 스프라이트 시트](../../foxi-v2.png)
 
 ## 프로젝트 파일
@@ -73,17 +73,17 @@ Foxi의 이전 이름은 Mudaqqiq입니다. 기본 스프라이트 이름은 `fo
 
 | 파트 | 압축 해제 파일 |
 | --- | --- |
-| 1 | [둘러보기](../../extracted/mudaqqiq-project-01/) |
-| 2 | [둘러보기](../../extracted/mudaqqiq-project-02/) |
-| 3 | [둘러보기](../../extracted/mudaqqiq-project-03/) |
-| 4 | [둘러보기](../../extracted/mudaqqiq-project-04/) |
-| 5 | [둘러보기](../../extracted/mudaqqiq-project-05/) |
-| 6 | [둘러보기](../../extracted/mudaqqiq-project-06/) |
-| 7 | [둘러보기](../../extracted/mudaqqiq-project-07/) |
+| 1 | [둘러보기](../../extracted/foxi-project-01/) |
+| 2 | [둘러보기](../../extracted/foxi-project-02/) |
+| 3 | [둘러보기](../../extracted/foxi-project-03/) |
+| 4 | [둘러보기](../../extracted/foxi-project-04/) |
+| 5 | [둘러보기](../../extracted/foxi-project-05/) |
+| 6 | [둘러보기](../../extracted/foxi-project-06/) |
+| 7 | [둘러보기](../../extracted/foxi-project-07/) |
 
 ## 품질 및 검증
 
-[로컬 품질 보고서](../../mudaqqiq-quality.json)
+[로컬 품질 보고서](../../foxi-quality.json)
 
 보고서는 검증 성공, 오류 없음, 시선 전환 및 투명도 관련 경고를 기록합니다. 검증된 스프라이트의 SHA-256은 아래와 같습니다. 모든 ChatGPT 클라이언트에서의 수용을 보장하지는 않습니다.
 

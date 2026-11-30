@@ -4,7 +4,7 @@
 
 **ChatGPT Work için animasyonlu bir yapay zekâ yoldaşı**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="Bekleme" width="240">
+<img src="../../foxi-idle-preview.gif" alt="Bekleme" width="240">
 
 [V2 sprite indir](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 
 Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Foxi'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
 
-Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır; uyumluluk için yerel pet kimliği korunur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
+Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır; yeni yerel pet kimliği `foxi` olur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
 
 - [Windows kurucusu](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS kurucusu](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır
 
 | Hareket | Bekleme |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="Hareket" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="Bekleme" width="160"> |
+| <img src="../../foxi-motion.gif" alt="Hareket" width="320"> | <img src="../../foxi-idle-preview.gif" alt="Bekleme" width="160"> |
 
-- [Animasyon kareleri tablosu](../../mudaqqiq-contact-sheet.png)
-- [On altı bakış yönü](../../mudaqqiq-directions.png)
-- [Sabit kareler](../../mudaqqiq-stills.png)
+- [Animasyon kareleri tablosu](../../foxi-contact-sheet.png)
+- [On altı bakış yönü](../../foxi-directions.png)
+- [Sabit kareler](../../foxi-stills.png)
 - [Tam V2 sprite sayfası](../../foxi-v2.png)
 
 ## Proje dosyaları
@@ -73,17 +73,17 @@ Korunan 231 üretim kaynak dosyası yedi klasörde bulunur. Yinelenen ZIP dosyal
 
 | Bölüm | Çıkarılmış dosyalar |
 | --- | --- |
-| 1 | [Göz at](../../extracted/mudaqqiq-project-01/) |
-| 2 | [Göz at](../../extracted/mudaqqiq-project-02/) |
-| 3 | [Göz at](../../extracted/mudaqqiq-project-03/) |
-| 4 | [Göz at](../../extracted/mudaqqiq-project-04/) |
-| 5 | [Göz at](../../extracted/mudaqqiq-project-05/) |
-| 6 | [Göz at](../../extracted/mudaqqiq-project-06/) |
-| 7 | [Göz at](../../extracted/mudaqqiq-project-07/) |
+| 1 | [Göz at](../../extracted/foxi-project-01/) |
+| 2 | [Göz at](../../extracted/foxi-project-02/) |
+| 3 | [Göz at](../../extracted/foxi-project-03/) |
+| 4 | [Göz at](../../extracted/foxi-project-04/) |
+| 5 | [Göz at](../../extracted/foxi-project-05/) |
+| 6 | [Göz at](../../extracted/foxi-project-06/) |
+| 7 | [Göz at](../../extracted/foxi-project-07/) |
 
 ## Kalite ve doğrulama
 
-[Yerel kalite raporu](../../mudaqqiq-quality.json)
+[Yerel kalite raporu](../../foxi-quality.json)
 
 Rapor, hatasız başarılı doğrulamayı ve bakış geçişleri ile saydamlığa ilişkin uyarıları kaydeder. Doğrulanan sprite'ın SHA-256 değeri aşağıdadır. Rapor tüm ChatGPT istemcilerinin dosyayı kabul edeceğini garanti etmez.
 

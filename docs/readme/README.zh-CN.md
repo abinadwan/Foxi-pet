@@ -4,7 +4,7 @@
 
 **ChatGPT Work 的动态 AI 伙伴**
 
-<img src="../../mudaqqiq-idle-preview.gif" alt="待机" width="240">
+<img src="../../foxi-idle-preview.gif" alt="待机" width="240">
 
 [下载 V2 精灵图](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
@@ -49,7 +49,7 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 
 本项目推荐桌面端使用本地安装。维护者已确认 Windows 本地加载成功；新安装脚本采用相同方式。尚未测试 macOS 应用中的加载。下载并审查对应脚本，在下载目录打开 PowerShell 或终端，执行相应命令。重启应用，在 Settings → Pets（如可用）中选择 Foxi，然后使用 /pet。不会覆盖现有宠物。网页版与桌面端可能不同步。
 
-Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，为保持兼容性，本地宠物 ID 不变。安装脚本不会覆盖已有安装，已有宠物可能仍显示旧名称。
+Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，新的本地宠物 ID 为 `foxi`。安装脚本不会覆盖已有安装，已有宠物可能仍显示旧名称。
 
 - [Windows 安装脚本](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS 安装脚本](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -60,11 +60,11 @@ Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，为保持兼容性�
 
 | 动作 | 待机 |
 | --- | --- |
-| <img src="../../mudaqqiq-motion.gif" alt="动作" width="320"> | <img src="../../mudaqqiq-idle-preview.gif" alt="待机" width="160"> |
+| <img src="../../foxi-motion.gif" alt="动作" width="320"> | <img src="../../foxi-idle-preview.gif" alt="待机" width="160"> |
 
-- [动画帧总览](../../mudaqqiq-contact-sheet.png)
-- [十六个视线方向](../../mudaqqiq-directions.png)
-- [静态帧](../../mudaqqiq-stills.png)
+- [动画帧总览](../../foxi-contact-sheet.png)
+- [十六个视线方向](../../foxi-directions.png)
+- [静态帧](../../foxi-stills.png)
 - [完整 V2 精灵图](../../foxi-v2.png)
 
 ## 项目文件
@@ -73,17 +73,17 @@ Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，为保持兼容性�
 
 | 部分 | 浏览解压文件 |
 | --- | --- |
-| 1 | [浏览](../../extracted/mudaqqiq-project-01/) |
-| 2 | [浏览](../../extracted/mudaqqiq-project-02/) |
-| 3 | [浏览](../../extracted/mudaqqiq-project-03/) |
-| 4 | [浏览](../../extracted/mudaqqiq-project-04/) |
-| 5 | [浏览](../../extracted/mudaqqiq-project-05/) |
-| 6 | [浏览](../../extracted/mudaqqiq-project-06/) |
-| 7 | [浏览](../../extracted/mudaqqiq-project-07/) |
+| 1 | [浏览](../../extracted/foxi-project-01/) |
+| 2 | [浏览](../../extracted/foxi-project-02/) |
+| 3 | [浏览](../../extracted/foxi-project-03/) |
+| 4 | [浏览](../../extracted/foxi-project-04/) |
+| 5 | [浏览](../../extracted/foxi-project-05/) |
+| 6 | [浏览](../../extracted/foxi-project-06/) |
+| 7 | [浏览](../../extracted/foxi-project-07/) |
 
 ## 质量与验证
 
-[本地质量报告](../../mudaqqiq-quality.json)
+[本地质量报告](../../foxi-quality.json)
 
 报告记录验证成功，无错误，但存在视线过渡和透明度相关警告。下方是已验证精灵图的 SHA-256。报告不保证所有 ChatGPT 客户端均能接受该文件。
 
