@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Repouso" width="240">
 
-[Baixar sprite V2](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[Baixar sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · **Português** · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,7 +29,7 @@ Foxi é um mascote animado personalizado para o ChatGPT Work, inspirado na preci
 
 ### ChatGPT Work na web
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Baixe o PNG original sem redimensionar nem converter.
+1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Baixe o PNG original sem redimensionar nem converter.
 2. [ChatGPT](https://chatgpt.com/) — Abra o ChatGPT e entre na sua conta.
 3. Acesse as configurações indicadas abaixo. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Na janela de envio, informe Foxi como nome, a descrição opcional abaixo e selecione o arquivo sprite.
@@ -119,4 +119,4 @@ Criado por [ABINADWAN](https://github.com/abinadwan).
 
 Projeto independente de mascote personalizado; não é produto oficial da OpenAI.
 
-[Guia oficial de mascotes](https://learn.chatgpt.com/docs/pets) · [Relatar problema](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[Guia oficial de mascotes](https://learn.chatgpt.com/docs/pets) · [Relatar problema](https://github.com/abinadwan/Foxi-pet/issues)

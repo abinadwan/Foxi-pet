@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Покой" width="240">
 
-[Скачать спрайт V2](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[Скачать спрайт V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · **Русский** · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,7 +29,7 @@ Foxi — пользовательский анимированный питом�
 
 ### ChatGPT Work в браузере
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Скачайте исходный PNG без изменения размера и формата.
+1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Скачайте исходный PNG без изменения размера и формата.
 2. [ChatGPT](https://chatgpt.com/) — Откройте ChatGPT и войдите в аккаунт.
 3. Перейдите в указанные ниже настройки. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. В окне загрузки укажите имя Foxi, необязательное описание ниже и выберите файл спрайта.
@@ -119,4 +119,4 @@ python3 scripts/validate_project.py
 
 Независимый проект пользовательского питомца, не официальный продукт OpenAI.
 
-[Официальное руководство по питомцам](https://learn.chatgpt.com/docs/pets) · [Сообщить о проблеме](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[Официальное руководство по питомцам](https://learn.chatgpt.com/docs/pets) · [Сообщить о проблеме](https://github.com/abinadwan/Foxi-pet/issues)
