@@ -6,6 +6,8 @@
 
 ثعلبك الصغير الفضولي ورفيقك المتحرك في ChatGPT Work
 
+<img src="./Foxi-pet-social-preview.jpg" alt="Foxi-pet project banner" width="100%">
+
 <img src="./foxi-idle-preview.gif" alt="Foxi idle animation" width="240">
 
 [![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)

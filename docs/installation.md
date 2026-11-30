@@ -2,7 +2,7 @@
 
 ## Desktop: local installation (V2)
 
-The maintainer reported successful Windows local loading on 2026-11-30 using PowerShell and the SHA-256-verified V2 sprite in a separate `mudaqqiq-test` directory. The earlier deep link did not work on that device. The successful test used the former display name Mudaqqiq; the new Foxi installers preserve the asset bytes but use the new local ID `foxi`. Existing installations keep their stored display name unless updated separately. The exact app version was not recorded.
+The maintainer reported successful Windows local loading on 2026-11-30 using PowerShell and the SHA-256-verified V2 sprite in a separate `mudaqqiq-test` directory. The earlier deep link did not work on that device. The successful test used the former display name Mudaqqiq; the new Foxi installers preserve the asset bytes but use the new local ID `foxi`. Existing installations keep their stored display name unless updated separately. The exact app version was not recorded. On 2026-11-30 the maintainer also approved actual motion in normal use without observed issues; see [visual QA](visual-qa.md). This does not establish a fresh live installation with the renamed local ID.
 
 Do not remove a working pet. The new scripts install under `foxi` and refuse to overwrite an existing Foxi directory. Older installations are left untouched; select the new Foxi entry if both exist.
 
