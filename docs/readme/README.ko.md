@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="대기" width="240">
 
-[V2 스프라이트 다운로드](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[V2 스프라이트 다운로드](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · **한국어** · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입
 
 ### 웹 ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — 원본 PNG를 크기 변경이나 형식 변환 없이 다운로드합니다.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — 원본 PNG를 크기 변경이나 형식 변환 없이 다운로드합니다.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT를 열고 로그인합니다.
 3. 아래 설정으로 이동합니다. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. 업로드 창에서 이름 Foxi, 아래의 선택적 설명을 입력하고 스프라이트 파일을 선택합니다.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi는 ABINADWAN이 ChatGPT Work용으로 제작한 장난기 많은 애니메이션 여우이며, 9개의 애니메이션 상태와 16개의 시선 방향을 갖추고 있습니다.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Upload를 누르고 펫 선택기에서 Foxi를 선택합니다.
 6. 지원되는 Work 채팅을 열어 펫을 확인합니다.
@@ -65,7 +65,7 @@ Foxi의 이전 이름은 Mudaqqiq입니다. 호환성을 위해 파일 이름과
 - [애니메이션 프레임 모음](../../mudaqqiq-contact-sheet.png)
 - [16개 시선 방향](../../mudaqqiq-directions.png)
 - [정지 프레임](../../mudaqqiq-stills.png)
-- [전체 V2 스프라이트 시트](../../mudaqqiq-v2.png)
+- [전체 V2 스프라이트 시트](../../foxi-v2.png)
 
 ## 프로젝트 파일
 

@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Bekleme" width="240">
 
-[V2 sprite indir](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[V2 sprite indir](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · **Türkçe** · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 
 ### Web üzerinde ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT'yi açıp oturum açın.
 3. Aşağıdaki ayarlara gidin. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Yükleme penceresinde Foxi adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi, ABINADWAN tarafından ChatGPT Work için oluşturulan, dokuz animasyon durumu ve on altı bakış yönü olan oyuncu bir animasyonlu tilkidir.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Upload düğmesine basın ve evcil dost seçicisinde Foxi'yi seçin.
 6. Dostu görmek için desteklenen bir Work sohbeti açın.
@@ -65,7 +65,7 @@ Foxi'nin eski adı Mudaqqiq idi. Uyumluluk için dosya adları ve yerel pet kiml
 - [Animasyon kareleri tablosu](../../mudaqqiq-contact-sheet.png)
 - [On altı bakış yönü](../../mudaqqiq-directions.png)
 - [Sabit kareler](../../mudaqqiq-stills.png)
-- [Tam V2 sprite sayfası](../../mudaqqiq-v2.png)
+- [Tam V2 sprite sayfası](../../foxi-v2.png)
 
 ## Proje dosyaları
 

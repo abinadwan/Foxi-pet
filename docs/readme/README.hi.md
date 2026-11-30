@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="विश्राम" width="240">
 
-[V2 स्प्राइट डाउनलोड करें](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[V2 स्प्राइट डाउनलोड करें](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · **हिन्दी** · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi, ChatGPT Work के लिए एक जिज्ञासु छोटी
 
 ### वेब पर ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — मूल PNG का आकार या फ़ॉर्मेट बदले बिना डाउनलोड करें।
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — मूल PNG का आकार या फ़ॉर्मेट बदले बिना डाउनलोड करें।
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT खोलें और साइन इन करें।
 3. नीचे बताए गए सेटिंग विकल्प पर जाएँ। **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. अपलोड विंडो में नाम Foxi, नीचे दिया वैकल्पिक विवरण और स्प्राइट फ़ाइल चुनें।
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi, ABINADWAN द्वारा ChatGPT Work के लिए बनाई गई एक चंचल एनिमेटेड लोमड़ी है, जिसमें नौ एनिमेशन अवस्थाएँ और देखने की सोलह दिशाएँ हैं।
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Upload दबाएँ और पेट चयन सूची में Foxi चुनें।
 6. पेट देखने के लिए समर्थित Work चैट खोलें।
@@ -65,7 +65,7 @@ Foxi का पिछला नाम Mudaqqiq था। संगतता क�
 - [एनिमेशन फ़्रेमों का संग्रह](../../mudaqqiq-contact-sheet.png)
 - [देखने की सोलह दिशाएँ](../../mudaqqiq-directions.png)
 - [स्थिर फ़्रेम](../../mudaqqiq-stills.png)
-- [पूरी V2 स्प्राइट शीट](../../mudaqqiq-v2.png)
+- [पूरी V2 स्प्राइट शीट](../../foxi-v2.png)
 
 ## परियोजना फ़ाइलें
 

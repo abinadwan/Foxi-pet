@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="待机" width="240">
 
-[下载 V2 精灵图](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[下载 V2 精灵图](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · **简体中文** · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 
 ### 网页版 ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
 2. [ChatGPT](https://chatgpt.com/) — 打开 ChatGPT 并登录。
 3. 进入下方所示的设置。 **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. 在上传窗口中填写名称 Foxi、下方的可选描述，并选择精灵图文件。
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi 是 ABINADWAN 为 ChatGPT Work 创作的活泼动画狐狸，包含九种动画状态和十六个视线方向。
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. 点击 Upload，然后在宠物选择器中选中 Foxi。
 6. 打开支持宠物的 Work 对话即可查看。
@@ -65,7 +65,7 @@ Foxi 原名 Mudaqqiq。为保持兼容性，现有文件名和本地宠物 ID �
 - [动画帧总览](../../mudaqqiq-contact-sheet.png)
 - [十六个视线方向](../../mudaqqiq-directions.png)
 - [静态帧](../../mudaqqiq-stills.png)
-- [完整 V2 精灵图](../../mudaqqiq-v2.png)
+- [完整 V2 精灵图](../../foxi-v2.png)
 
 ## 项目文件
 

@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Diam" width="240">
 
-[Unduh sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[Unduh sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · **Bahasa Indonesia**
 
@@ -29,14 +29,14 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 
 ### ChatGPT Work di web
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
 2. [ChatGPT](https://chatgpt.com/) — Buka ChatGPT dan masuk ke akun.
 3. Buka pengaturan yang ditunjukkan di bawah. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Pada dialog unggah, isi nama Foxi, deskripsi opsional di bawah, dan pilih berkas sprite.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi adalah rubah animasi ceria untuk ChatGPT Work karya ABINADWAN, dengan sembilan status animasi dan enam belas arah pandangan.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Klik Upload lalu pilih Foxi di pemilih peliharaan.
 6. Buka percakapan Work yang didukung untuk melihat peliharaan.
@@ -65,7 +65,7 @@ Nama Foxi sebelumnya adalah Mudaqqiq. Nama berkas dan ID peliharaan lokal dipert
 - [Lembar bingkai animasi](../../mudaqqiq-contact-sheet.png)
 - [Enam belas arah pandangan](../../mudaqqiq-directions.png)
 - [Bingkai diam](../../mudaqqiq-stills.png)
-- [Lembar sprite V2 lengkap](../../mudaqqiq-v2.png)
+- [Lembar sprite V2 lengkap](../../foxi-v2.png)
 
 ## Berkas proyek
 
