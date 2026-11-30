@@ -10,7 +10,7 @@
 
 - Rename the public pet identity to Foxi (فوكسي), retaining existing asset paths and local pet ID for compatibility; the repository was renamed to Foxi-pet.
 
-- Add local Windows and macOS installers and native-runner smoke tests. Windows local loading was confirmed by the maintainer; macOS live loading remains untested.
+- Add local Windows and macOS installers and installer smoke tests. Required CI now runs the Windows installer smoke test and structural validation only, by maintainer decision. Windows local loading was confirmed; macOS live loading remains untested.
 
 - Add community standards and separate software/artwork licenses.
 - Document canonical assets, archive preservation and validation boundaries.

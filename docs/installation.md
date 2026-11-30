@@ -28,4 +28,4 @@ Restart the desktop app, select Foxi under Settings → Pets if supported, and u
 
 ## Web
 
-The web upload flow is separate. Follow [README](../README.md) only if your account explicitly supports V2 upload. Fresh web upload and macOS live loading remain unverified; web and desktop pets may not sync. CI checks installer file behavior, not the live application.
+The web upload flow is separate. Follow [README](../README.md) only if your account explicitly supports V2 upload. Fresh web upload and macOS live loading remain unverified; web and desktop pets may not sync. Required CI checks Windows installer file behavior and structural asset validation, not the live application. The macOS runner was removed from required CI by maintainer decision; the macOS installer remains available without an ongoing native macOS CI guarantee.
