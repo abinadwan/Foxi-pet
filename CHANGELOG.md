@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Remove seven redundant distribution ZIP archives; retain all 231 extracted source files and verify their original blob identities with a source inventory.
+
 - Rename the canonical V2 PNG to `foxi-v2.png`; its byte content and SHA-256 remain unchanged. Update active references; preserve historical archives and the local pet ID.
 
 - Rename the public pet identity to Foxi (فوكسي), retaining existing asset paths and local pet ID for compatibility; the repository was renamed to Foxi-pet.

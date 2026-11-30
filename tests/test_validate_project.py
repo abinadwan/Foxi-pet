@@ -1,11 +1,12 @@
 import struct
 import tempfile
 import unittest
-import zipfile
+import hashlib
+import json
 import zlib
 from pathlib import Path
 
-from scripts.validate_project import PNG_SIGNATURE, archive_entries, validate_png
+from scripts.validate_project import PNG_SIGNATURE, validate_sources, validate_png
 
 
 def chunk(kind, payload):
@@ -41,27 +42,34 @@ class ValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "CRC"):
             validate_png(bytes(data), (2, 1))
 
-    def test_unsafe_archive(self):
-        with tempfile.TemporaryDirectory() as temp:
-            archive = Path(temp) / "test.zip"
-            with zipfile.ZipFile(archive, "w") as z:
-                z.writestr("../escape", b"bad")
-            with self.assertRaisesRegex(ValueError, "Unsafe"):
-                archive_entries(archive)
-
-    def test_archive_matches_extracted(self):
+    def test_source_inventory(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            archive = root / "test.zip"
-            with zipfile.ZipFile(archive, "w") as z:
-                z.writestr("asset.txt", b"abc")
-            target = root / "extracted" / "test" / "asset.txt"
+            target = root / "extracted/test/asset.txt"
             target.parent.mkdir(parents=True)
             target.write_bytes(b"abc")
-            self.assertEqual(archive_entries(archive), (3, 1))
+            (root / "docs").mkdir()
+            inventory = {"format": "git-blob-sha1", "files": [{
+                "path": "extracted/test/asset.txt", "size": 3,
+                "sha": hashlib.sha1(b"blob 3" + bytes([0]) + b"abc").hexdigest()}]}
+            (root / "docs/source-inventory.json").write_text(json.dumps(inventory))
+            validate_sources(root)
             target.write_bytes(b"xyz")
             with self.assertRaisesRegex(ValueError, "content mismatch"):
-                archive_entries(archive)
+                validate_sources(root)
+            target.unlink()
+            with self.assertRaisesRegex(ValueError, "Missing source"):
+                validate_sources(root)
+
+    def test_unsafe_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "docs").mkdir()
+            inventory = {"format": "git-blob-sha1", "files": [
+                {"path": "extracted/../escape", "size": 0, "sha": ""}]}
+            (root / "docs/source-inventory.json").write_text(json.dumps(inventory))
+            with self.assertRaisesRegex(ValueError, "Unsafe"):
+                validate_sources(root)
 
 
 if __name__ == "__main__":

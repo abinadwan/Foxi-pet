@@ -1,10 +1,8 @@
 """Read-only checks for the published V2 sprite and archived project materials."""
 import hashlib
 import json
-import stat
 import struct
 import sys
-import zipfile
 import zlib
 from pathlib import Path, PurePosixPath
 
@@ -13,7 +11,6 @@ PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 EXPECTED_SIZE = (1536, 2288)
 EXPECTED_HASH = "88d37e41fc4d77cc957d77679b05da3fc44a14b9fc2f02c3c338b454b3ff7aee"
 MANIFEST = "extracted/mudaqqiq-project-06/work/pets/mudaqqiq/qa/extended-manifest.json"
-MAX_ARCHIVE_BYTES = 500_000_000
 
 
 def require(condition, message):
@@ -114,68 +111,40 @@ def validate_manifest(root):
     require(observed == expected, "Incorrect direction mapping")
 
 
-def archive_entries(archive):
-    seen = set()
-    total = 0
-    with zipfile.ZipFile(archive) as z:
-        for info in z.infolist():
-            parts = PurePosixPath(info.filename).parts
-            require(parts and not PurePosixPath(info.filename).is_absolute()
-                    and all(p not in ("..", ".git") and ":" not in p and "\\" not in p
-                            for p in parts), "Unsafe archive path")
-            mode = stat.S_IFMT((info.external_attr >> 16) & 0xffff)
-            require(mode in (0, stat.S_IFREG, stat.S_IFDIR), "Unsupported archive entry")
-            if info.is_dir():
-                continue
-            name = "/".join(parts)
-            require(name not in seen, "Duplicate archive file")
-            seen.add(name)
-            total += info.file_size
-            require(info.file_size <= 95_000_000 and total <= MAX_ARCHIVE_BYTES
-                    and len(seen) <= 15000, "Archive size/count limit exceeded")
-        require(z.testzip() is None, "Archive CRC failure")
-        # Compare each original archive file to its corresponding browsable copy.
-        folder = archive.parent / "extracted" / archive.stem
-        for info in z.infolist():
-            if info.is_dir():
-                continue
-            path = folder.joinpath(*PurePosixPath(info.filename).parts)
-            require(path.is_file() and not path.is_symlink(), f"Missing extracted file: {path}")
-            require(path.stat().st_size == info.file_size, f"Extracted size mismatch: {path}")
-            with z.open(info) as source, path.open("rb") as target:
-                while True:
-                    chunk = source.read(1024*1024)
-                    require(chunk == target.read(1024*1024), f"Extracted content mismatch: {path}")
-                    if not chunk:
-                        break
-        actual = {p.relative_to(folder).as_posix() for p in folder.rglob("*") if p.is_file()}
-        require(actual == seen, f"Unexpected extracted files in {folder.name}")
-    return total, len(seen)
-
-
-def validate_archives(root):
-    archives = sorted(root.glob("mudaqqiq-project-*.zip"))
-    require([p.name for p in archives] ==
-            [f"mudaqqiq-project-{i:02}.zip" for i in range(1, 8)], "Expected seven archives")
-    total = count = 0
-    for archive in archives:
-        size, files = archive_entries(archive)
-        total += size
-        count += files
-        require(total <= MAX_ARCHIVE_BYTES and count <= 15000, "Total archive limit exceeded")
-        print(f"{archive.name}: {files} files verified")
+def validate_sources(root):
+    manifest = json.loads((root / "docs/source-inventory.json").read_text(encoding="utf-8"))
+    require(manifest["format"] == "git-blob-sha1", "Invalid inventory format")
+    expected = set()
+    for entry in manifest["files"]:
+        name = entry["path"]
+        parts = PurePosixPath(name).parts
+        require(parts and parts[0] == "extracted" and len(parts) > 1
+                and not PurePosixPath(name).is_absolute()
+                and all(p not in ("..", ".git") and ":" not in p and chr(92) not in p for p in parts),
+                "Unsafe source path")
+        require(name not in expected, "Duplicate source path")
+        expected.add(name)
+        path = root.joinpath(*parts)
+        require(path.is_file() and not path.is_symlink(), f"Missing source: {name}")
+        data = path.read_bytes()
+        require(len(data) == entry["size"], f"Source size mismatch: {name}")
+        digest = hashlib.sha1(f"blob {len(data)}".encode("ascii") + bytes([0]) + data).hexdigest()
+        require(digest == entry["sha"], f"Source content mismatch: {name}")
+    actual = {p.relative_to(root).as_posix() for p in (root / "extracted").rglob("*") if p.is_file() or p.is_symlink()}
+    require(actual == expected, "Unexpected source files")
+    print(f"Preserved source files verified: {len(expected)}")
 
 
 def main():
     validate_sprite(ROOT)
     validate_manifest(ROOT)
-    validate_archives(ROOT)
+    validate_sources(ROOT)
     print("Structural validation passed; live client and visual acceptance are separate.")
 
 
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, OSError, KeyError, TypeError, struct.error, zlib.error, zipfile.BadZipFile) as exc:
+    except (ValueError, OSError, KeyError, TypeError, struct.error, zlib.error) as exc:
         print(f"Validation failed: {exc}", file=sys.stderr)
         sys.exit(1)
