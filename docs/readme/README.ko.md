@@ -47,7 +47,12 @@ Mudaqqiq는 정확성, 호기심, 세부 사항에 대한 관심에서 영감을
 
 ### ChatGPT 데스크톱 앱
 
-데스크톱 앱에는 Settings → Pets에 별도 선택기가 있습니다. 맞춤형 V2 펫을 지원하는 버전이라면 가져오기 절차를 따라 Mudaqqiq를 선택하고 /pet으로 떠 있는 동반자를 표시하거나 숨깁니다. 웹 업로드와 로컬 설치가 동기화되지 않을 수 있습니다. 현재 옵션은 공식 가이드를 참고하세요. [공식 펫 가이드](https://learn.chatgpt.com/docs/pets).
+데스크톱에서는 로컬 설치를 권장합니다. 유지 관리자가 Windows에서 로컬 로딩 성공을 확인했으며 새 설치 스크립트는 같은 방식을 사용합니다. macOS 앱 로딩은 아직 테스트하지 않았습니다. 운영 체제에 맞는 스크립트를 다운로드하고 검토한 뒤 다운로드 폴더에서 PowerShell 또는 Terminal을 열어 해당 명령을 실행합니다. 앱을 다시 시작하고 Settings → Pets를 사용할 수 있으면 Mudaqqiq를 선택한 뒤 /pet을 사용합니다. 기존 펫은 덮어쓰지 않습니다. 웹과 데스크톱 설치는 동기화되지 않을 수 있습니다.
+
+- [Windows 설치 스크립트](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [macOS 설치 스크립트](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[상세 설치 및 문제 해결](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## 미리보기
 

@@ -47,7 +47,12 @@ Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 
 ### ChatGPT masaüstü uygulaması
 
-Masaüstü uygulamasında Settings → Pets altında ayrı bir evcil dost seçicisi vardır. Sürümünüz özel V2 dostları destekliyorsa içe aktarma adımlarını izleyin, Mudaqqiq'yi seçin ve yüzen yoldaşı göstermek ya da gizlemek için /pet kullanın. Web yüklemeleri ile yerel kurulumlar eşitlenmeyebilir. Güncel seçenekler için resmî kılavuza bakın. [Resmî evcil dost kılavuzu](https://learn.chatgpt.com/docs/pets).
+Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Mudaqqiq'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
+
+- [Windows kurucusu](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [macOS kurucusu](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Ayrıntılı kurulum ve sorun giderme](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## Önizlemeler
 

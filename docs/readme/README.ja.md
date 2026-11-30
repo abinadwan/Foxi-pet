@@ -47,7 +47,12 @@ Mudaqqiq は正確さ、好奇心、細部への配慮をテーマにした Chat
 
 ### ChatGPT デスクトップアプリ
 
-デスクトップアプリには Settings → Pets に別のペット選択画面があります。お使いのバージョンがカスタム V2 ペットに対応していれば、インポート手順に従って Mudaqqiq を選び、/pet でフローティングコンパニオンを表示・非表示にできます。ウェブでのアップロードとローカルインストールは同期されない場合があります。現在の選択肢は公式ガイドを参照してください。 [公式ペットガイド](https://learn.chatgpt.com/docs/pets).
+デスクトップではローカルインストールを推奨します。メンテナーは Windows でのローカル読み込み成功を確認しており、新しいインストーラーは同じ方法を使用します。macOS アプリでの読み込みは未検証です。OS に合ったスクリプトをダウンロードして内容を確認し、ダウンロード先で PowerShell または Terminal を開き、対応するコマンドを実行します。アプリを再起動し、Settings → Pets が利用可能なら Mudaqqiq を選択して /pet を使用します。既存のペットは上書きされません。Web とデスクトップは同期されない場合があります。
+
+- [Windows インストーラー](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [macOS インストーラー](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[詳細なインストールとトラブルシューティング](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## プレビュー
 

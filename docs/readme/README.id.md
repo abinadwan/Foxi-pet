@@ -47,7 +47,12 @@ Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah
 
 ### Aplikasi desktop ChatGPT
 
-Aplikasi desktop memiliki pemilih terpisah di Settings → Pets. Jika versi Anda mendukung peliharaan V2 khusus, ikuti proses impor, pilih Mudaqqiq, dan gunakan /pet untuk menampilkan atau menyembunyikan pendamping mengambang. Unggahan web dan pemasangan lokal mungkin tidak tersinkronisasi. Lihat panduan resmi untuk opsi terkini. [Panduan resmi peliharaan](https://learn.chatgpt.com/docs/pets).
+Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Mudaqqiq di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
+
+- [Penginstal Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
+- [Penginstal macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
+
+[Instalasi terperinci dan pemecahan masalah](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
 
 ## Pratinjau
 
