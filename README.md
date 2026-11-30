@@ -8,7 +8,7 @@
 
 <img src="./mudaqqiq-idle-preview.gif" alt="Foxi idle animation" width="240">
 
-[![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 **English** · [العربية](./docs/readme/README.ar.md) · [简体中文](./docs/readme/README.zh-CN.md) · [Español](./docs/readme/README.es.md) · [Français](./docs/readme/README.fr.md) · [Deutsch](./docs/readme/README.de.md) · [Português](./docs/readme/README.pt.md) · [Русский](./docs/readme/README.ru.md) · [日本語](./docs/readme/README.ja.md) · [한국어](./docs/readme/README.ko.md) · [हिन्दी](./docs/readme/README.hi.md) · [Türkçe](./docs/readme/README.tr.md) · [Bahasa Indonesia](./docs/readme/README.id.md)
 
@@ -33,7 +33,7 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 
 ### ChatGPT Work on the web
 
-1. [Download mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png). Save the original PNG without resizing or converting it.
+1. [Download mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png). Save the original PNG without resizing or converting it.
 2. Open [ChatGPT](https://chatgpt.com/) and sign in.
 3. Go to **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Fill in the upload dialog:
@@ -66,7 +66,7 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 <div dir="rtl">
 
-1. حمّل [ملف الشخصية الأصلي mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) واحفظه دون تغيير أبعاده.
+1. حمّل [ملف الشخصية الأصلي mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) واحفظه دون تغيير أبعاده.
 2. افتح [ChatGPT](https://chatgpt.com/) وسجّل الدخول.
 3. من الإعدادات، اختر التخصيص ثم Pet ثم Select pet ثم Upload pet.
 4. اكتب اسم الشخصية **Foxi** أو **فوكسي**.
@@ -93,7 +93,7 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 ## Project files
 
-Foxi was originally called Mudaqqiq. Existing asset filenames, repository links and local pet IDs remain unchanged for compatibility.
+Foxi was originally called Mudaqqiq. The repository is now Foxi-pet; existing asset filenames and local pet IDs remain unchanged for compatibility.
 
 The seven original archives have been extracted into browsable folders. The original ZIP files remain available for download.
 
@@ -153,4 +153,4 @@ Created by [ABINADWAN](https://github.com/abinadwan).
 
 An independent custom pet project; not an official OpenAI product.
 
-[Official ChatGPT Pets documentation](https://learn.chatgpt.com/docs/pets) · [Report an issue](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[Official ChatGPT Pets documentation](https://learn.chatgpt.com/docs/pets) · [Report an issue](https://github.com/abinadwan/Foxi-pet/issues)

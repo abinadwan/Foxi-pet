@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Rename the public pet identity to Foxi (فوكسي), retaining the existing repository, asset paths and local pet ID for compatibility.
+- Rename the public pet identity to Foxi (فوكسي), retaining existing asset paths and local pet ID for compatibility; the repository was renamed to Foxi-pet.
 
 - Add local Windows and macOS installers and native-runner smoke tests. Windows local loading was confirmed by the maintainer; macOS live loading remains untested.
 

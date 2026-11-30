@@ -10,7 +10,7 @@ Maintainer approved option B: **conditional acceptance of existing V2 artwork**.
 
 ## Evidence and findings
 
-- [Structural CI](https://github.com/abinadwan/mudaqqiq-pet/actions/runs/46491512478) passed on the reviewed baseline.
+- [Structural CI](https://github.com/abinadwan/Foxi-pet/actions/runs/46491512478) passed on the reviewed baseline.
 - [Quality report](../mudaqqiq-quality.json) records zero errors and 16 warnings; the historical [extended validation](../extracted/mudaqqiq-project-05/work/pets/mudaqqiq/final/validation-extended.json) reports 73 used and 15 empty cells and zero chroma-key/fringe pixels.
 - The [contact sheet](../mudaqqiq-contact-sheet.png) and [direction sheet](../mudaqqiq-directions.png) were inspected as static images. No clear visual defect requiring regeneration was established.
 - Twelve alpha warnings occur near the top of look frames (0, 22.5, 45, 67.5, 90, 135, 157.5, 180, 202.5, 225, 247.5 and 270 degrees). The open space between ears is a plausible explanation, not a confirmed false positive. Full-resolution pixel connectivity analysis was blocked because the original binary could not be retrieved through the review connector.
