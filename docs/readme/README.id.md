@@ -14,7 +14,7 @@
 
 ## Tentang
 
-Foxi adalah peliharaan animasi khusus untuk ChatGPT Work yang terinspirasi oleh ketelitian, rasa ingin tahu, dan perhatian pada detail. Ini adalah pendamping visual, bukan model AI terpisah, plugin, atau mesin pelaksana tugas.
+Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. Ini adalah pendamping visual, bukan model AI terpisah, plugin, atau mesin pelaksana tugas.
 
 | Spesifikasi | Nilai |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi adalah peliharaan animasi khusus untuk ChatGPT Work yang terinspirasi oleh 
 4. Pada dialog unggah, isi nama Foxi, deskripsi opsional di bawah, dan pilih berkas sprite.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi adalah pendamping AI animasi yang terinspirasi oleh ketelitian, rasa ingin tahu, dan perhatian pada detail. Dirancang oleh ABINADWAN untuk ChatGPT Work, dengan sembilan status animasi dan enam belas arah pandangan.
+   - **Pet description (optional):** Foxi adalah rubah animasi ceria untuk ChatGPT Work karya ABINADWAN, dengan sembilan status animasi dan enam belas arah pandangan.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Klik Upload lalu pilih Foxi di pemilih peliharaan.
@@ -48,6 +48,8 @@ Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah
 ### Aplikasi desktop ChatGPT
 
 Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Foxi di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
+
+Nama Foxi sebelumnya adalah Mudaqqiq. Nama berkas dan ID peliharaan lokal dipertahankan demi kompatibilitas. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
 
 - [Penginstal Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Penginstal macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

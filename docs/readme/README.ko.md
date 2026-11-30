@@ -14,7 +14,7 @@
 
 ## 소개
 
-Foxi는 정확성, 호기심, 세부 사항에 대한 관심에서 영감을 받은 ChatGPT Work용 맞춤형 애니메이션 펫입니다. 시각적 동반자이며 별도의 AI 모델, 플러그인 또는 작업 실행 엔진이 아닙니다.
+Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입니다. 시각적 동반자이며 별도의 AI 모델, 플러그인 또는 작업 실행 엔진이 아닙니다.
 
 | 사양 | 값 |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi는 정확성, 호기심, 세부 사항에 대한 관심에서 영감을 받
 4. 업로드 창에서 이름 Foxi, 아래의 선택적 설명을 입력하고 스프라이트 파일을 선택합니다.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi는 정확성, 호기심, 세부 사항에 대한 관심에서 영감을 받은 애니메이션 AI 동반자입니다. ABINADWAN이 ChatGPT Work용으로 제작했으며 9개의 애니메이션 상태와 16개의 시선 방향을 제공합니다.
+   - **Pet description (optional):** Foxi는 ABINADWAN이 ChatGPT Work용으로 제작한 장난기 많은 애니메이션 여우이며, 9개의 애니메이션 상태와 16개의 시선 방향을 갖추고 있습니다.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Upload를 누르고 펫 선택기에서 Foxi를 선택합니다.
@@ -48,6 +48,8 @@ Foxi는 정확성, 호기심, 세부 사항에 대한 관심에서 영감을 받
 ### ChatGPT 데스크톱 앱
 
 데스크톱에서는 로컬 설치를 권장합니다. 유지 관리자가 Windows에서 로컬 로딩 성공을 확인했으며 새 설치 스크립트는 같은 방식을 사용합니다. macOS 앱 로딩은 아직 테스트하지 않았습니다. 운영 체제에 맞는 스크립트를 다운로드하고 검토한 뒤 다운로드 폴더에서 PowerShell 또는 Terminal을 열어 해당 명령을 실행합니다. 앱을 다시 시작하고 Settings → Pets를 사용할 수 있으면 Foxi를 선택한 뒤 /pet을 사용합니다. 기존 펫은 덮어쓰지 않습니다. 웹과 데스크톱 설치는 동기화되지 않을 수 있습니다.
+
+Foxi의 이전 이름은 Mudaqqiq입니다. 호환성을 위해 파일 이름과 로컬 펫 ID를 유지합니다. 기존 설치는 덮어쓰지 않으며 이전 표시 이름이 남을 수 있습니다.
 
 - [Windows 설치 스크립트](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS 설치 스크립트](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

@@ -14,7 +14,7 @@
 
 ## 简介
 
-Foxi 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精准、好奇心和对细节的关注。它是视觉伙伴，并非独立的 AI 模型、插件或任务执行引擎。
+Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉伙伴，并非独立的 AI 模型、插件或任务执行引擎。
 
 | 规格 | 数值 |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精准�
 4. 在上传窗口中填写名称 Foxi、下方的可选描述，并选择精灵图文件。
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi 是一个以精准、好奇心和细节为灵感的动态 AI 伙伴，由 ABINADWAN 为 ChatGPT Work 设计，包含九种动画状态和十六个视线方向。
+   - **Pet description (optional):** Foxi 是 ABINADWAN 为 ChatGPT Work 创作的活泼动画狐狸，包含九种动画状态和十六个视线方向。
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. 点击 Upload，然后在宠物选择器中选中 Foxi。
@@ -48,6 +48,8 @@ Foxi 是专为 ChatGPT Work 设计的自定义动态宠物，灵感来自精准�
 ### ChatGPT 桌面应用
 
 本项目推荐桌面端使用本地安装。维护者已确认 Windows 本地加载成功；新安装脚本采用相同方式。尚未测试 macOS 应用中的加载。下载并审查对应脚本，在下载目录打开 PowerShell 或终端，执行相应命令。重启应用，在 Settings → Pets（如可用）中选择 Foxi，然后使用 /pet。不会覆盖现有宠物。网页版与桌面端可能不同步。
+
+Foxi 原名 Mudaqqiq。为保持兼容性，现有文件名和本地宠物 ID 不变。安装脚本不会覆盖已有安装，已有宠物可能仍显示旧名称。
 
 - [Windows 安装脚本](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS 安装脚本](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

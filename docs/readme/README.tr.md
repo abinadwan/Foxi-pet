@@ -14,7 +14,7 @@
 
 ## Hakkında
 
-Foxi, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan, ChatGPT Work için özel tasarlanmış animasyonlu bir evcil dosttur. Görsel bir yoldaştır; ayrı bir yapay zekâ modeli, eklenti veya görev yürütme motoru değildir.
+Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel bir yoldaştır; ayrı bir yapay zekâ modeli, eklenti veya görev yürütme motoru değildir.
 
 | Özellik | Değer |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan, ChatGP
 4. Yükleme penceresinde Foxi adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan animasyonlu bir yapay zekâ yoldaşıdır. ABINADWAN tarafından ChatGPT Work için tasarlanmıştır; dokuz animasyon durumu ve on altı bakış yönü içerir.
+   - **Pet description (optional):** Foxi, ABINADWAN tarafından ChatGPT Work için oluşturulan, dokuz animasyon durumu ve on altı bakış yönü olan oyuncu bir animasyonlu tilkidir.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Upload düğmesine basın ve evcil dost seçicisinde Foxi'yi seçin.
@@ -48,6 +48,8 @@ Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 ### ChatGPT masaüstü uygulaması
 
 Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Foxi'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
+
+Foxi'nin eski adı Mudaqqiq idi. Uyumluluk için dosya adları ve yerel pet kimliği korunur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
 
 - [Windows kurucusu](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS kurucusu](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
