@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Bekleme" width="240">
 
-[V2 sprite indir](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[V2 sprite indir](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · **Türkçe** · [Bahasa Indonesia](./README.id.md)
 
@@ -29,7 +29,7 @@ Foxi, hassasiyet, merak ve ayrıntılara gösterilen özenden ilham alan, ChatGP
 
 ### Web üzerinde ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
+1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT'yi açıp oturum açın.
 3. Aşağıdaki ayarlara gidin. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Yükleme penceresinde Foxi adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
@@ -119,4 +119,4 @@ Tasarlayan [ABINADWAN](https://github.com/abinadwan).
 
 Bağımsız bir özel evcil dost projesidir; resmî OpenAI ürünü değildir.
 
-[Resmî evcil dost kılavuzu](https://learn.chatgpt.com/docs/pets) · [Sorun bildir](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[Resmî evcil dost kılavuzu](https://learn.chatgpt.com/docs/pets) · [Sorun bildir](https://github.com/abinadwan/Foxi-pet/issues)

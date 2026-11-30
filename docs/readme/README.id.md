@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Diam" width="240">
 
-[Unduh sprite V2](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[Unduh sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · **Bahasa Indonesia**
 
@@ -29,7 +29,7 @@ Foxi adalah peliharaan animasi khusus untuk ChatGPT Work yang terinspirasi oleh 
 
 ### ChatGPT Work di web
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
+1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
 2. [ChatGPT](https://chatgpt.com/) — Buka ChatGPT dan masuk ke akun.
 3. Buka pengaturan yang ditunjukkan di bawah. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Pada dialog unggah, isi nama Foxi, deskripsi opsional di bawah, dan pilih berkas sprite.
@@ -119,4 +119,4 @@ Dibuat oleh [ABINADWAN](https://github.com/abinadwan).
 
 Proyek peliharaan khusus independen, bukan produk resmi OpenAI.
 
-[Panduan resmi peliharaan](https://learn.chatgpt.com/docs/pets) · [Laporkan masalah](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[Panduan resmi peliharaan](https://learn.chatgpt.com/docs/pets) · [Laporkan masalah](https://github.com/abinadwan/Foxi-pet/issues)

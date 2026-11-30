@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="대기" width="240">
 
-[V2 스프라이트 다운로드](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[V2 스프라이트 다운로드](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · **한국어** · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,7 +29,7 @@ Foxi는 정확성, 호기심, 세부 사항에 대한 관심에서 영감을 받
 
 ### 웹 ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — 원본 PNG를 크기 변경이나 형식 변환 없이 다운로드합니다.
+1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — 원본 PNG를 크기 변경이나 형식 변환 없이 다운로드합니다.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT를 열고 로그인합니다.
 3. 아래 설정으로 이동합니다. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. 업로드 창에서 이름 Foxi, 아래의 선택적 설명을 입력하고 스프라이트 파일을 선택합니다.
@@ -119,4 +119,4 @@ python3 scripts/validate_project.py
 
 독립적인 맞춤형 펫 프로젝트이며 OpenAI 공식 제품이 아닙니다.
 
-[공식 펫 가이드](https://learn.chatgpt.com/docs/pets) · [문제 보고](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[공식 펫 가이드](https://learn.chatgpt.com/docs/pets) · [문제 보고](https://github.com/abinadwan/Foxi-pet/issues)

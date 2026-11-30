@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="待機" width="240">
 
-[V2 スプライトをダウンロード](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
+[V2 スプライトをダウンロード](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · **日本語** · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,7 +29,7 @@ Foxi は正確さ、好奇心、細部への配慮をテーマにした ChatGPT 
 
 ### ウェブ版 ChatGPT Work
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — 元の PNG をサイズ変更や形式変換せずダウンロードします。
+1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — 元の PNG をサイズ変更や形式変換せずダウンロードします。
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT を開き、サインインします。
 3. 下記の設定に移動します。 **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. アップロード画面で名前に Foxi、任意の説明に下記の文章を入力し、スプライトファイルを選択します。
@@ -119,4 +119,4 @@ python3 scripts/validate_project.py
 
 独立したカスタムペットプロジェクトで、OpenAI の公式製品ではありません。
 
-[公式ペットガイド](https://learn.chatgpt.com/docs/pets) · [問題を報告](https://github.com/abinadwan/mudaqqiq-pet/issues)
+[公式ペットガイド](https://learn.chatgpt.com/docs/pets) · [問題を報告](https://github.com/abinadwan/Foxi-pet/issues)
