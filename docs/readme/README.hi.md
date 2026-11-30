@@ -69,17 +69,17 @@ Foxi का पिछला नाम Mudaqqiq था। मुख्य स्�
 
 ## परियोजना फ़ाइलें
 
-सात मूल आर्काइव ब्राउज़ करने योग्य फ़ोल्डरों में निकाले गए हैं; मूल ZIP भी डाउनलोड के लिए उपलब्ध हैं। इनमें अंतिम एसेट, मूल चित्र, जनरेशन निर्देश, निकाले गए फ़्रेम, पूर्वावलोकन और सत्यापन रिपोर्ट शामिल हैं।
+संरक्षित 231 उत्पादन स्रोत फ़ाइलें सात फ़ोल्डरों में उपलब्ध हैं। अनावश्यक ZIP हटा दिए गए हैं और Git इतिहास से पुनर्प्राप्त किए जा सकते हैं।
 
-| भाग | निकाली गई फ़ाइलें | मूल आर्काइव |
-| --- | --- | --- |
-| 1 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| भाग | निकाली गई फ़ाइलें |
+| --- | --- |
+| 1 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-01/) |
+| 2 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-02/) |
+| 3 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-03/) |
+| 4 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-04/) |
+| 5 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-05/) |
+| 6 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-06/) |
+| 7 | [ब्राउज़ करें](../../extracted/mudaqqiq-project-07/) |
 
 ## गुणवत्ता और सत्यापन
 

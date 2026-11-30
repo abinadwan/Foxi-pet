@@ -69,17 +69,17 @@ Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; I
 
 ## Berkas proyek
 
-Tujuh arsip asli telah diekstrak ke folder yang dapat dijelajahi; ZIP asli tetap tersedia untuk diunduh. Arsip memuat aset akhir, karya seni sumber, instruksi generasi, bingkai hasil ekstraksi, pratinjau, dan laporan validasi.
+231 berkas sumber produksi dipertahankan dalam tujuh folder. ZIP yang berlebihan telah dihapus dan dapat dipulihkan dari riwayat Git.
 
-| Bagian | Berkas hasil ekstraksi | Arsip asli |
-| --- | --- | --- |
-| 1 | [Jelajahi](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [Jelajahi](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [Jelajahi](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [Jelajahi](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [Jelajahi](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [Jelajahi](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [Jelajahi](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| Bagian | Berkas hasil ekstraksi |
+| --- | --- |
+| 1 | [Jelajahi](../../extracted/mudaqqiq-project-01/) |
+| 2 | [Jelajahi](../../extracted/mudaqqiq-project-02/) |
+| 3 | [Jelajahi](../../extracted/mudaqqiq-project-03/) |
+| 4 | [Jelajahi](../../extracted/mudaqqiq-project-04/) |
+| 5 | [Jelajahi](../../extracted/mudaqqiq-project-05/) |
+| 6 | [Jelajahi](../../extracted/mudaqqiq-project-06/) |
+| 7 | [Jelajahi](../../extracted/mudaqqiq-project-07/) |
 
 ## Kualitas dan validasi
 

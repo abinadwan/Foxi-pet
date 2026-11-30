@@ -69,17 +69,17 @@ Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır
 
 ## Proje dosyaları
 
-Yedi orijinal arşiv gezilebilir klasörlere çıkarılmıştır; özgün ZIP dosyaları indirilebilir. Arşivler nihai varlıkları, kaynak çizimleri, üretim talimatlarını, çıkarılmış kareleri, önizlemeleri ve doğrulama raporlarını içerir.
+Korunan 231 üretim kaynak dosyası yedi klasörde bulunur. Yinelenen ZIP dosyaları kaldırılmıştır ve Git geçmişinden geri alınabilir.
 
-| Bölüm | Çıkarılmış dosyalar | Orijinal arşiv |
-| --- | --- | --- |
-| 1 | [Göz at](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [Göz at](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [Göz at](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [Göz at](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [Göz at](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [Göz at](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [Göz at](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| Bölüm | Çıkarılmış dosyalar |
+| --- | --- |
+| 1 | [Göz at](../../extracted/mudaqqiq-project-01/) |
+| 2 | [Göz at](../../extracted/mudaqqiq-project-02/) |
+| 3 | [Göz at](../../extracted/mudaqqiq-project-03/) |
+| 4 | [Göz at](../../extracted/mudaqqiq-project-04/) |
+| 5 | [Göz at](../../extracted/mudaqqiq-project-05/) |
+| 6 | [Göz at](../../extracted/mudaqqiq-project-06/) |
+| 7 | [Göz at](../../extracted/mudaqqiq-project-07/) |
 
 ## Kalite ve doğrulama
 

@@ -69,17 +69,17 @@ Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，为保持兼容性�
 
 ## 项目文件
 
-七个原始压缩包已解压为可浏览的目录，原始 ZIP 仍可下载。归档包含最终素材、源图、生成提示词、提取帧、预览和验证报告。
+231 个保留的制作源文件分布在七个可浏览目录中。冗余 ZIP 已删除，仍可从 Git 历史恢复。
 
-| 部分 | 浏览解压文件 | 原始压缩包 |
-| --- | --- | --- |
-| 1 | [浏览](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [浏览](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [浏览](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [浏览](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [浏览](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [浏览](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [浏览](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| 部分 | 浏览解压文件 |
+| --- | --- |
+| 1 | [浏览](../../extracted/mudaqqiq-project-01/) |
+| 2 | [浏览](../../extracted/mudaqqiq-project-02/) |
+| 3 | [浏览](../../extracted/mudaqqiq-project-03/) |
+| 4 | [浏览](../../extracted/mudaqqiq-project-04/) |
+| 5 | [浏览](../../extracted/mudaqqiq-project-05/) |
+| 6 | [浏览](../../extracted/mudaqqiq-project-06/) |
+| 7 | [浏览](../../extracted/mudaqqiq-project-07/) |
 
 ## 质量与验证
 

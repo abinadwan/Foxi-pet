@@ -69,17 +69,17 @@ Foxi의 이전 이름은 Mudaqqiq입니다. 기본 스프라이트 이름은 `fo
 
 ## 프로젝트 파일
 
-원본 압축 파일 7개는 탐색 가능한 폴더로 해제되어 있으며 원본 ZIP도 다운로드할 수 있습니다. 최종 에셋, 원본 그림, 생성 지시문, 추출 프레임, 미리보기와 검증 보고서가 포함됩니다.
+보존된 제작 원본 231개는 7개의 폴더에서 확인할 수 있습니다. 중복 ZIP은 삭제했으며 Git 기록에서 복원할 수 있습니다.
 
-| 파트 | 압축 해제 파일 | 원본 압축 파일 |
-| --- | --- | --- |
-| 1 | [둘러보기](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [둘러보기](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [둘러보기](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [둘러보기](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [둘러보기](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [둘러보기](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [둘러보기](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| 파트 | 압축 해제 파일 |
+| --- | --- |
+| 1 | [둘러보기](../../extracted/mudaqqiq-project-01/) |
+| 2 | [둘러보기](../../extracted/mudaqqiq-project-02/) |
+| 3 | [둘러보기](../../extracted/mudaqqiq-project-03/) |
+| 4 | [둘러보기](../../extracted/mudaqqiq-project-04/) |
+| 5 | [둘러보기](../../extracted/mudaqqiq-project-05/) |
+| 6 | [둘러보기](../../extracted/mudaqqiq-project-06/) |
+| 7 | [둘러보기](../../extracted/mudaqqiq-project-07/) |
 
 ## 품질 및 검증
 

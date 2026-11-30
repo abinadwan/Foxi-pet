@@ -69,17 +69,17 @@ Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.p
 
 ## プロジェクトファイル
 
-7 個の元アーカイブは閲覧可能なフォルダーに展開され、元の ZIP もダウンロードできます。完成素材、元の画像、生成指示、抽出フレーム、プレビュー、検証レポートが含まれます。
+制作時のソースファイル231点は7つの閲覧可能なフォルダーに保存されています。重複するZIPは削除され、Git履歴から復元できます。
 
-| パート | 展開済みファイル | 元のアーカイブ |
-| --- | --- | --- |
-| 1 | [閲覧](../../extracted/mudaqqiq-project-01/) | [ZIP](../../mudaqqiq-project-01.zip) |
-| 2 | [閲覧](../../extracted/mudaqqiq-project-02/) | [ZIP](../../mudaqqiq-project-02.zip) |
-| 3 | [閲覧](../../extracted/mudaqqiq-project-03/) | [ZIP](../../mudaqqiq-project-03.zip) |
-| 4 | [閲覧](../../extracted/mudaqqiq-project-04/) | [ZIP](../../mudaqqiq-project-04.zip) |
-| 5 | [閲覧](../../extracted/mudaqqiq-project-05/) | [ZIP](../../mudaqqiq-project-05.zip) |
-| 6 | [閲覧](../../extracted/mudaqqiq-project-06/) | [ZIP](../../mudaqqiq-project-06.zip) |
-| 7 | [閲覧](../../extracted/mudaqqiq-project-07/) | [ZIP](../../mudaqqiq-project-07.zip) |
+| パート | 展開済みファイル |
+| --- | --- |
+| 1 | [閲覧](../../extracted/mudaqqiq-project-01/) |
+| 2 | [閲覧](../../extracted/mudaqqiq-project-02/) |
+| 3 | [閲覧](../../extracted/mudaqqiq-project-03/) |
+| 4 | [閲覧](../../extracted/mudaqqiq-project-04/) |
+| 5 | [閲覧](../../extracted/mudaqqiq-project-05/) |
+| 6 | [閲覧](../../extracted/mudaqqiq-project-06/) |
+| 7 | [閲覧](../../extracted/mudaqqiq-project-07/) |
 
 ## 品質と検証
 
