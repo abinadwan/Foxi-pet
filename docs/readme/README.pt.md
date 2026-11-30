@@ -14,7 +14,7 @@
 
 ## Sobre
 
-Foxi é um mascote animado personalizado para o ChatGPT Work, inspirado na precisão, curiosidade e atenção aos detalhes. É um companheiro visual, não um modelo de IA independente, plugin ou mecanismo de execução de tarefas.
+Foxi é uma pequena raposa animada e curiosa para o ChatGPT Work. É um companheiro visual, não um modelo de IA independente, plugin ou mecanismo de execução de tarefas.
 
 | Especificação | Valor |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi é um mascote animado personalizado para o ChatGPT Work, inspirado na preci
 4. Na janela de envio, informe Foxi como nome, a descrição opcional abaixo e selecione o arquivo sprite.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi é um companheiro de IA animado inspirado na precisão, curiosidade e atenção aos detalhes. Criado por ABINADWAN para o ChatGPT Work, com nove estados de animação e dezesseis direções do olhar.
+   - **Pet description (optional):** Foxi é uma raposa animada e brincalhona para o ChatGPT Work, criada por ABINADWAN, com nove estados de animação e dezesseis direções do olhar.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Clique em Upload e selecione Foxi no seletor de mascotes.
@@ -48,6 +48,8 @@ Não é necessário extrair ZIP, programar ou instalar plugins para enviar o mas
 ### Aplicativo ChatGPT para desktop
 
 A instalação local é recomendada no desktop. O mantenedor confirmou o carregamento local no Windows; os novos instaladores usam esse método. O carregamento no aplicativo macOS ainda não foi testado. Baixe e revise o script do seu sistema, abra PowerShell ou Terminal na pasta de download e execute o comando correspondente. Reinicie o aplicativo, escolha Foxi em Settings → Pets, se disponível, e use /pet. Mascotes existentes não são sobrescritos. As instalações web e desktop podem não sincronizar.
+
+Foxi antes se chamava Mudaqqiq. Os nomes dos arquivos e o ID local são mantidos por compatibilidade. Instalações existentes não são sobrescritas e podem manter o nome de exibição anterior.
 
 - [Instalador para Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Instalador para macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

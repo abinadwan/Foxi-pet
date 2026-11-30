@@ -14,7 +14,7 @@
 
 ## Acerca del proyecto
 
-Foxi es una mascota animada personalizada para ChatGPT Work, inspirada en la precisión, la curiosidad y la atención al detalle. Es un compañero visual, no un modelo de IA independiente, un complemento ni un motor de ejecución de tareas.
+Foxi es un pequeño zorro animado y curioso para ChatGPT Work. Es un compañero visual, no un modelo de IA independiente, un complemento ni un motor de ejecución de tareas.
 
 | Especificación | Valor |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi es una mascota animada personalizada para ChatGPT Work, inspirada en la pre
 4. En el diálogo de carga, introduce Foxi como nombre, la descripción opcional de abajo y selecciona el archivo sprite.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi es un compañero de IA animado inspirado en la precisión, la curiosidad y la atención al detalle. Diseñado para ChatGPT Work por ABINADWAN, con nueve estados de animación y dieciséis direcciones de mirada.
+   - **Pet description (optional):** Foxi es un zorro animado y juguetón para ChatGPT Work, creado por ABINADWAN, con nueve estados de animación y dieciséis direcciones de mirada.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Pulsa Upload y selecciona Foxi en el selector de mascotas.
@@ -48,6 +48,8 @@ No necesitas descomprimir ZIP, programar ni instalar complementos para cargar la
 ### Aplicación de escritorio de ChatGPT
 
 Se recomienda la instalación local en escritorio. El mantenedor confirmó la carga local en Windows; los nuevos instaladores usan ese método. La carga en macOS aún no se ha probado. Descarga y revisa el script de tu sistema, abre PowerShell o Terminal en la carpeta de descarga y ejecuta el comando correspondiente. Reinicia la aplicación, selecciona Foxi en Settings → Pets si está disponible y usa /pet. No se sobrescriben mascotas existentes. Las instalaciones web y de escritorio pueden no sincronizarse.
+
+Foxi se llamaba antes Mudaqqiq. Los nombres de archivos y el ID local se conservan por compatibilidad. No se sobrescriben instalaciones existentes, que pueden mantener el nombre anterior.
 
 - [Instalador de Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Instalador de macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

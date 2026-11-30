@@ -14,7 +14,7 @@
 
 ## Über das Projekt
 
-Foxi ist ein individuell gestaltetes animiertes Haustier für ChatGPT Work, inspiriert von Präzision, Neugier und Liebe zum Detail. Es ist ein visueller Begleiter, kein eigenständiges KI-Modell, Plug-in oder System zur Aufgabenausführung.
+Foxi ist ein neugieriger kleiner animierter Fuchs für ChatGPT Work. Er ist ein visueller Begleiter, kein eigenständiges KI-Modell, Plugin oder System zur Aufgabenausführung.
 
 | Spezifikation | Wert |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi ist ein individuell gestaltetes animiertes Haustier für ChatGPT Work, insp
 4. Gib im Upload-Dialog Foxi als Namen und die optionale Beschreibung unten ein und wähle die Sprite-Datei.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi ist ein animierter KI-Begleiter, inspiriert von Präzision, Neugier und Liebe zum Detail. Von ABINADWAN für ChatGPT Work gestaltet, mit neun Animationszuständen und sechzehn Blickrichtungen.
+   - **Pet description (optional):** Foxi ist ein verspielter animierter Fuchs für ChatGPT Work von ABINADWAN, mit neun Animationszuständen und sechzehn Blickrichtungen.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Klicke auf Upload und wähle Foxi in der Haustierauswahl.
@@ -48,6 +48,8 @@ Zum Hochladen sind weder ZIP-Entpacken noch Programmierung oder Plug-in-Installa
 ### ChatGPT-Desktop-App
 
 Für den Desktop wird die lokale Installation empfohlen. Der Maintainer hat das lokale Laden unter Windows bestätigt; die neuen Installer verwenden dieses Verfahren. Das Laden in der macOS-App wurde noch nicht getestet. Lade das Skript für dein System herunter, prüfe es, öffne PowerShell oder Terminal im Downloadordner und führe den passenden Befehl aus. Starte die App neu, wähle Foxi unter Settings → Pets (falls verfügbar) und nutze /pet. Bestehende Haustiere werden nicht überschrieben. Web- und Desktop-Installationen werden möglicherweise nicht synchronisiert.
+
+Foxi hieß früher Mudaqqiq. Dateinamen und lokale Pet-ID bleiben aus Kompatibilitätsgründen erhalten. Bestehende Installationen werden nicht überschrieben und können den früheren Anzeigenamen behalten.
 
 - [Windows-Installer](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS-Installer](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

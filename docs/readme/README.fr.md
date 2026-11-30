@@ -14,7 +14,7 @@
 
 ## À propos
 
-Foxi est une mascotte animée personnalisée pour ChatGPT Work, inspirée par la précision, la curiosité et le souci du détail. C’est un compagnon visuel, et non un modèle IA indépendant, une extension ou un moteur d’exécution de tâches.
+Foxi est un petit renard animé et curieux pour ChatGPT Work. C’est un compagnon visuel, et non un modèle IA indépendant, une extension ou un moteur d’exécution de tâches.
 
 | Caractéristique | Valeur |
 | --- | --- |
@@ -35,7 +35,7 @@ Foxi est une mascotte animée personnalisée pour ChatGPT Work, inspirée par la
 4. Dans la fenêtre d’importation, saisissez Foxi, la description facultative ci-dessous et choisissez le fichier sprite.
 
    - **Pet name:** Foxi
-   - **Pet description (optional):** Foxi est un compagnon IA animé inspiré par la précision, la curiosité et le souci du détail. Conçu pour ChatGPT Work par ABINADWAN, avec neuf états d’animation et seize directions du regard.
+   - **Pet description (optional):** Foxi est un renard animé et enjoué pour ChatGPT Work, créé par ABINADWAN, avec neuf états d’animation et seize directions du regard.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
 5. Cliquez sur Upload, puis sélectionnez Foxi dans le sélecteur de mascottes.
@@ -48,6 +48,8 @@ Aucune extraction ZIP, programmation ni installation d’extension n’est néce
 ### Application ChatGPT pour ordinateur
 
 L’installation locale est recommandée sur ordinateur. Le mainteneur a confirmé le chargement local sous Windows ; les nouveaux scripts reprennent cette méthode. Le chargement dans l’application macOS n’a pas encore été testé. Téléchargez et vérifiez le script de votre système, ouvrez PowerShell ou Terminal dans le dossier de téléchargement et exécutez la commande correspondante. Redémarrez l’application, sélectionnez Foxi dans Settings → Pets si disponible, puis utilisez /pet. Aucune mascotte existante n’est écrasée. Les installations web et locales peuvent ne pas être synchronisées.
+
+Foxi s’appelait auparavant Mudaqqiq. Les noms des fichiers et l’identifiant local sont conservés pour la compatibilité. Les installations existantes ne sont pas écrasées et peuvent conserver l’ancien nom affiché.
 
 - [Installateur Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Installateur macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
