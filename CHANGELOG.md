@@ -1,0 +1,15 @@
+# Changelog
+
+## Unreleased
+
+- Add community standards and separate software/artwork licenses.
+- Document canonical assets, archive preservation and validation boundaries.
+- Replace one-time archive extraction automation with read-only validation and tests.
+- Normalize the root quality report path without changing historical archived reports.
+- Document release acceptance requirements.
+
+## Sprite V2 (existing asset)
+
+- Transparent PNG, 1536 × 2288 pixels; nine animation states and sixteen look directions.
+- Existing visual QA reports record no errors and reviewed warnings.
+- No live-client acceptance or formal versioned GitHub release is asserted.

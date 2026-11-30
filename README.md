@@ -110,6 +110,25 @@ The [local quality report](./mudaqqiq-quality.json) records a successful validat
 
 The report is not a guarantee of acceptance by every ChatGPT client.
 
+## Development and validation
+
+Run the read-only checks from the repository root with Python 3:
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 scripts/validate_project.py
+```
+
+The checks validate the published PNG, recorded checksum, alpha pixels, layout metadata, and the seven original archives against the browsable copies. They do not reproduce historical visual QA or test live installation.
+
+See [architecture](ARCHITECTURE.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md), [accessibility](ACCESSIBILITY.md), [security](SECURITY.md), and [release checklist](docs/release-checklist.md).
+
+## License
+
+Original software is MIT licensed; original artwork is CC BY 4.0 where the creator has authority to license it. See [licensing and attribution](LICENSING.md) for scope and third-party exclusions.
+
+الكود الأصلي بترخيص MIT والأصول الفنية الأصلية بترخيص CC BY 4.0 ضمن الحقوق التي يملكها صاحب المشروع، مع نسب العمل إليه. راجع [تفاصيل الترخيص](LICENSING.md).
+
 ## Troubleshooting
 
 | Issue | What to check |
