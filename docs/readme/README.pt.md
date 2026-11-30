@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **Um companheiro de IA animado para o ChatGPT Work**
 
@@ -14,7 +14,7 @@
 
 ## Sobre
 
-Mudaqqiq é um mascote animado personalizado para o ChatGPT Work, inspirado na precisão, curiosidade e atenção aos detalhes. É um companheiro visual, não um modelo de IA independente, plugin ou mecanismo de execução de tarefas.
+Foxi é um mascote animado personalizado para o ChatGPT Work, inspirado na precisão, curiosidade e atenção aos detalhes. É um companheiro visual, não um modelo de IA independente, plugin ou mecanismo de execução de tarefas.
 
 | Especificação | Valor |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq é um mascote animado personalizado para o ChatGPT Work, inspirado na p
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Baixe o PNG original sem redimensionar nem converter.
 2. [ChatGPT](https://chatgpt.com/) — Abra o ChatGPT e entre na sua conta.
 3. Acesse as configurações indicadas abaixo. **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. Na janela de envio, informe Mudaqqiq como nome, a descrição opcional abaixo e selecione o arquivo sprite.
+4. Na janela de envio, informe Foxi como nome, a descrição opcional abaixo e selecione o arquivo sprite.
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq é um companheiro de IA animado inspirado na precisão, curiosidade e atenção aos detalhes. Criado por ABINADWAN para o ChatGPT Work, com nove estados de animação e dezesseis direções do olhar.
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi é um companheiro de IA animado inspirado na precisão, curiosidade e atenção aos detalhes. Criado por ABINADWAN para o ChatGPT Work, com nove estados de animação e dezesseis direções do olhar.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. Clique em Upload e selecione Mudaqqiq no seletor de mascotes.
+5. Clique em Upload e selecione Foxi no seletor de mascotes.
 6. Abra uma conversa Work compatível para ver o mascote.
 
 > Compatibilidade: a janela observada durante o projeto aceita PNG ou WebP transparentes de 1536 × 1872 (V1) ou 1536 × 2288 (V2), até 20 MiB. Algumas versões da documentação oficial da web mencionam apenas V1. Confirme se a sua janela aceita explicitamente V2; caso contrário, o arquivo pode ser rejeitado. Não altere suas dimensões arbitrariamente. A disponibilidade depende da conta, do espaço de trabalho e da interface. A instalação bem-sucedida não foi testada de forma independente aqui.
@@ -47,7 +47,7 @@ Não é necessário extrair ZIP, programar ou instalar plugins para enviar o mas
 
 ### Aplicativo ChatGPT para desktop
 
-A instalação local é recomendada no desktop. O mantenedor confirmou o carregamento local no Windows; os novos instaladores usam esse método. O carregamento no aplicativo macOS ainda não foi testado. Baixe e revise o script do seu sistema, abra PowerShell ou Terminal na pasta de download e execute o comando correspondente. Reinicie o aplicativo, escolha Mudaqqiq em Settings → Pets, se disponível, e use /pet. Mascotes existentes não são sobrescritos. As instalações web e desktop podem não sincronizar.
+A instalação local é recomendada no desktop. O mantenedor confirmou o carregamento local no Windows; os novos instaladores usam esse método. O carregamento no aplicativo macOS ainda não foi testado. Baixe e revise o script do seu sistema, abra PowerShell ou Terminal na pasta de download e execute o comando correspondente. Reinicie o aplicativo, escolha Foxi em Settings → Pets, se disponível, e use /pet. Mascotes existentes não são sobrescritos. As instalações web e desktop podem não sincronizar.
 
 - [Instalador para Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Instalador para macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

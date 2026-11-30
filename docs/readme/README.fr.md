@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **Un compagnon IA animé pour ChatGPT Work**
 
@@ -14,7 +14,7 @@
 
 ## À propos
 
-Mudaqqiq est une mascotte animée personnalisée pour ChatGPT Work, inspirée par la précision, la curiosité et le souci du détail. C’est un compagnon visuel, et non un modèle IA indépendant, une extension ou un moteur d’exécution de tâches.
+Foxi est une mascotte animée personnalisée pour ChatGPT Work, inspirée par la précision, la curiosité et le souci du détail. C’est un compagnon visuel, et non un modèle IA indépendant, une extension ou un moteur d’exécution de tâches.
 
 | Caractéristique | Valeur |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq est une mascotte animée personnalisée pour ChatGPT Work, inspirée pa
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Téléchargez le PNG original sans le redimensionner ni le convertir.
 2. [ChatGPT](https://chatgpt.com/) — Ouvrez ChatGPT et connectez-vous.
 3. Accédez aux paramètres indiqués ci-dessous. **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. Dans la fenêtre d’importation, saisissez Mudaqqiq, la description facultative ci-dessous et choisissez le fichier sprite.
+4. Dans la fenêtre d’importation, saisissez Foxi, la description facultative ci-dessous et choisissez le fichier sprite.
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq est un compagnon IA animé inspiré par la précision, la curiosité et le souci du détail. Conçu pour ChatGPT Work par ABINADWAN, avec neuf états d’animation et seize directions du regard.
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi est un compagnon IA animé inspiré par la précision, la curiosité et le souci du détail. Conçu pour ChatGPT Work par ABINADWAN, avec neuf états d’animation et seize directions du regard.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. Cliquez sur Upload, puis sélectionnez Mudaqqiq dans le sélecteur de mascottes.
+5. Cliquez sur Upload, puis sélectionnez Foxi dans le sélecteur de mascottes.
 6. Ouvrez une conversation Work compatible pour voir la mascotte.
 
 > Compatibilité : la fenêtre observée durant le projet accepte les PNG ou WebP transparents de 1536 × 1872 (V1) ou 1536 × 2288 (V2), jusqu’à 20 Mio. Certaines versions de la documentation web officielle ne mentionnent que V1. Vérifiez que votre fenêtre accepte explicitement V2 ; sinon le fichier peut être refusé. Ne le redimensionnez pas arbitrairement. La disponibilité dépend du compte, de l’espace de travail et de l’interface. La réussite de l’installation n’a pas été vérifiée indépendamment ici.
@@ -47,7 +47,7 @@ Aucune extraction ZIP, programmation ni installation d’extension n’est néce
 
 ### Application ChatGPT pour ordinateur
 
-L’installation locale est recommandée sur ordinateur. Le mainteneur a confirmé le chargement local sous Windows ; les nouveaux scripts reprennent cette méthode. Le chargement dans l’application macOS n’a pas encore été testé. Téléchargez et vérifiez le script de votre système, ouvrez PowerShell ou Terminal dans le dossier de téléchargement et exécutez la commande correspondante. Redémarrez l’application, sélectionnez Mudaqqiq dans Settings → Pets si disponible, puis utilisez /pet. Aucune mascotte existante n’est écrasée. Les installations web et locales peuvent ne pas être synchronisées.
+L’installation locale est recommandée sur ordinateur. Le mainteneur a confirmé le chargement local sous Windows ; les nouveaux scripts reprennent cette méthode. Le chargement dans l’application macOS n’a pas encore été testé. Téléchargez et vérifiez le script de votre système, ouvrez PowerShell ou Terminal dans le dossier de téléchargement et exécutez la commande correspondante. Redémarrez l’application, sélectionnez Foxi dans Settings → Pets si disponible, puis utilisez /pet. Aucune mascotte existante n’est écrasée. Les installations web et locales peuvent ne pas être synchronisées.
 
 - [Installateur Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Installateur macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

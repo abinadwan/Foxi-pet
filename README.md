@@ -1,12 +1,12 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
-**An animated AI companion for ChatGPT Work**
+**Your curious little fox companion for ChatGPT Work**
 
-رفيق ذكاء اصطناعي متحرك مخصص لوضع Work في ChatGPT
+ثعلبك الصغير الفضولي ورفيقك المتحرك في ChatGPT Work
 
-<img src="./mudaqqiq-idle-preview.gif" alt="Mudaqqiq idle animation" width="240">
+<img src="./mudaqqiq-idle-preview.gif" alt="Foxi idle animation" width="240">
 
 [![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png)
 
@@ -18,7 +18,7 @@
 
 ## About
 
-Mudaqqiq is a custom animated pet designed for ChatGPT Work, inspired by precision, curiosity, and attention to detail. It is a visual companion, not a separate AI model, plugin, or task-execution engine.
+Foxi is a curious little animated fox companion for ChatGPT Work, with nine animation states and sixteen look directions. It is a visual companion, not a separate AI model, plugin, or task-execution engine.
 
 | Specification | Value |
 | --- | --- |
@@ -40,11 +40,11 @@ Mudaqqiq is a custom animated pet designed for ChatGPT Work, inspired by precisi
 
    | Field | Value |
    | --- | --- |
-   | Pet name | Mudaqqiq |
-   | Pet description (optional) | Mudaqqiq is an animated AI companion inspired by precision, curiosity, and attention to detail. Designed for ChatGPT Work by ABINADWAN, with nine animation states and sixteen look directions. |
+   | Pet name | Foxi |
+   | Pet description (optional) | Foxi is a playful animated fox companion for ChatGPT Work, created by ABINADWAN, with nine animation states and sixteen look directions. |
    | Sprite sheet | `mudaqqiq-v2.png` |
 
-5. Click **Upload**, then select Mudaqqiq in the pet picker.
+5. Click **Upload**, then select Foxi in the pet picker.
 6. Open a supported Work chat to see the pet.
 
 > **Compatibility:** The upload dialog observed during this project accepts transparent PNG or WebP files at 1536 × 1872 (V1) or 1536 × 2288 (V2), up to 20 MiB. Some versions of the official web documentation list V1 only. Check that your own upload dialog explicitly supports V2. If it does not, this V2 file may be rejected; do not resize it arbitrarily. Availability depends on your account, workspace, and interface. Successful installation has not been independently tested here.
@@ -53,7 +53,7 @@ No ZIP extraction, coding, or plugin installation is required to upload the pet.
 
 ### ChatGPT desktop app
 
-Local installation is recommended for desktop. The maintainer confirmed Windows local loading; the new installers use the same approach. macOS app loading is not yet tested. Download and review your system's script, open PowerShell or Terminal in the download folder and run the appropriate command. Restart the app, select Mudaqqiq under Settings → Pets if available, then use /pet. Existing pets are not overwritten. Web and desktop installations may not sync.
+Local installation is recommended for desktop. The maintainer confirmed Windows local loading; the new installers use the same approach. macOS app loading is not yet tested. Download and review your system's script, open PowerShell or Terminal in the download folder and run the appropriate command. Restart the app, select Foxi under Settings → Pets if available, then use /pet. Existing pets are not overwritten. Web and desktop installations may not sync.
 
 - [Windows installer](./scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS installer](./scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -69,14 +69,14 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 1. حمّل [ملف الشخصية الأصلي mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) واحفظه دون تغيير أبعاده.
 2. افتح [ChatGPT](https://chatgpt.com/) وسجّل الدخول.
 3. من الإعدادات، اختر التخصيص ثم Pet ثم Select pet ثم Upload pet.
-4. اكتب اسم الشخصية **Mudaqqiq** أو **مدقّق**.
-5. أضف الوصف الاختياري التالي: «مدقّق رفيق متحرك لوضع Work، مستوحى من الدقة والفضول والاهتمام بالتفاصيل. يضم تسع حالات حركة وستة عشر اتجاهًا للنظر، من تصميم ABINADWAN».
+4. اكتب اسم الشخصية **Foxi** أو **فوكسي**.
+5. أضف الوصف الاختياري التالي: «فوكسي رفيق متحرك لوضع Work، مستوحى من الدقة والفضول والاهتمام بالتفاصيل. يضم تسع حالات حركة وستة عشر اتجاهًا للنظر، من تصميم ABINADWAN».
 6. في خانة Sprite sheet اختر ملف `mudaqqiq-v2.png`.
 7. اضغط Upload ثم اختر الشخصية وافتح محادثة Work مدعومة.
 
 **ملاحظة التوافق:** تأكد من أن نافذة الرفع تدعم V2 بأبعاد 1536 × 2288 بكسل. الحد الأقصى الظاهر في نافذة الرفع هو 20 MiB. بعض الواجهات قد تدعم V1 فقط. لا تحتاج إلى تحميل الأرشيفات أو فك ضغطها لتثبيت الشخصية.
 
-التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Mudaqqiq من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب. [تفاصيل التثبيت واستكشاف الأخطاء](./docs/readme/README.ar.md).
+التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Foxi من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب. [تفاصيل التثبيت واستكشاف الأخطاء](./docs/readme/README.ar.md).
 
 </div>
 
@@ -92,6 +92,8 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 - [Full V2 sprite sheet](./mudaqqiq-v2.png)
 
 ## Project files
+
+Foxi was originally called Mudaqqiq. Existing asset filenames, repository links and local pet IDs remain unchanged for compatibility.
 
 The seven original archives have been extracted into browsable folders. The original ZIP files remain available for download.
 

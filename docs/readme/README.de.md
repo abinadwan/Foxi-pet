@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mudaqqiq · مدقّق
+# Foxi · فوكسي
 
 **Ein animierter KI-Begleiter für ChatGPT Work**
 
@@ -14,7 +14,7 @@
 
 ## Über das Projekt
 
-Mudaqqiq ist ein individuell gestaltetes animiertes Haustier für ChatGPT Work, inspiriert von Präzision, Neugier und Liebe zum Detail. Es ist ein visueller Begleiter, kein eigenständiges KI-Modell, Plug-in oder System zur Aufgabenausführung.
+Foxi ist ein individuell gestaltetes animiertes Haustier für ChatGPT Work, inspiriert von Präzision, Neugier und Liebe zum Detail. Es ist ein visueller Begleiter, kein eigenständiges KI-Modell, Plug-in oder System zur Aufgabenausführung.
 
 | Spezifikation | Wert |
 | --- | --- |
@@ -32,13 +32,13 @@ Mudaqqiq ist ein individuell gestaltetes animiertes Haustier für ChatGPT Work, 
 1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/mudaqqiq-pet/main/mudaqqiq-v2.png) — Lade das Original-PNG herunter, ohne es zu skalieren oder zu konvertieren.
 2. [ChatGPT](https://chatgpt.com/) — Öffne ChatGPT und melde dich an.
 3. Öffne die unten angegebenen Einstellungen. **Settings → Personalization → Pet → Select pet → Upload pet**.
-4. Gib im Upload-Dialog Mudaqqiq als Namen und die optionale Beschreibung unten ein und wähle die Sprite-Datei.
+4. Gib im Upload-Dialog Foxi als Namen und die optionale Beschreibung unten ein und wähle die Sprite-Datei.
 
-   - **Pet name:** Mudaqqiq
-   - **Pet description (optional):** Mudaqqiq ist ein animierter KI-Begleiter, inspiriert von Präzision, Neugier und Liebe zum Detail. Von ABINADWAN für ChatGPT Work gestaltet, mit neun Animationszuständen und sechzehn Blickrichtungen.
+   - **Pet name:** Foxi
+   - **Pet description (optional):** Foxi ist ein animierter KI-Begleiter, inspiriert von Präzision, Neugier und Liebe zum Detail. Von ABINADWAN für ChatGPT Work gestaltet, mit neun Animationszuständen und sechzehn Blickrichtungen.
    - **Sprite sheet:** `mudaqqiq-v2.png`
 
-5. Klicke auf Upload und wähle Mudaqqiq in der Haustierauswahl.
+5. Klicke auf Upload und wähle Foxi in der Haustierauswahl.
 6. Öffne einen unterstützten Work-Chat, um das Haustier zu sehen.
 
 > Kompatibilität: Der während des Projekts beobachtete Upload-Dialog akzeptiert transparente PNG- oder WebP-Dateien mit 1536 × 1872 (V1) oder 1536 × 2288 (V2) bis 20 MiB. Einige Versionen der offiziellen Web-Dokumentation nennen nur V1. Prüfe, ob dein Dialog ausdrücklich V2 unterstützt; andernfalls kann die Datei abgelehnt werden. Skaliere sie nicht beliebig. Die Verfügbarkeit hängt von Konto, Arbeitsbereich und Oberfläche ab. Eine erfolgreiche Installation wurde hier nicht unabhängig getestet.
@@ -47,7 +47,7 @@ Zum Hochladen sind weder ZIP-Entpacken noch Programmierung oder Plug-in-Installa
 
 ### ChatGPT-Desktop-App
 
-Für den Desktop wird die lokale Installation empfohlen. Der Maintainer hat das lokale Laden unter Windows bestätigt; die neuen Installer verwenden dieses Verfahren. Das Laden in der macOS-App wurde noch nicht getestet. Lade das Skript für dein System herunter, prüfe es, öffne PowerShell oder Terminal im Downloadordner und führe den passenden Befehl aus. Starte die App neu, wähle Mudaqqiq unter Settings → Pets (falls verfügbar) und nutze /pet. Bestehende Haustiere werden nicht überschrieben. Web- und Desktop-Installationen werden möglicherweise nicht synchronisiert.
+Für den Desktop wird die lokale Installation empfohlen. Der Maintainer hat das lokale Laden unter Windows bestätigt; die neuen Installer verwenden dieses Verfahren. Das Laden in der macOS-App wurde noch nicht getestet. Lade das Skript für dein System herunter, prüfe es, öffne PowerShell oder Terminal im Downloadordner und führe den passenden Befehl aus. Starte die App neu, wähle Foxi unter Settings → Pets (falls verfügbar) und nutze /pet. Bestehende Haustiere werden nicht überschrieben. Web- und Desktop-Installationen werden möglicherweise nicht synchronisiert.
 
 - [Windows-Installer](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS-Installer](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
