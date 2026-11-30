@@ -1,6 +1,6 @@
 # Project architecture
 
-Mudaqqiq is an animated asset package for ChatGPT Work, not an application or plugin. The host owns installation, rendering, animation timing and accessibility controls.
+Foxi is an animated asset package for ChatGPT Work, not an application or plugin. The host owns installation, rendering, animation timing and accessibility controls.
 
 ## Canonical layout
 
