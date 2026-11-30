@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="السكون" width="240">
 
-[تنزيل Sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[تنزيل Sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · **العربية** · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -31,14 +31,14 @@
 
 ### ChatGPT Work على الويب
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — حمّل ملف PNG الأصلي دون تغيير أبعاده أو تحويل صيغته.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — حمّل ملف PNG الأصلي دون تغيير أبعاده أو تحويل صيغته.
 2. [ChatGPT](https://chatgpt.com/) — افتح ChatGPT وسجّل الدخول.
 3. انتقل إلى الإعدادات الموضحة أدناه. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. املأ نافذة الرفع بالاسم Foxi أو فوكسي، والوصف الاختياري أدناه، واختر ملف الشخصية.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** فوكسي ثعلب متحرك مرح من تصميم ABINADWAN لـ ChatGPT Work، بتسع حالات حركة وستة عشر اتجاهًا للنظر.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. اضغط Upload ثم اختر فوكسي في قائمة الشخصيات.
 6. افتح محادثة Work مدعومة لرؤية الشخصية.
@@ -67,7 +67,7 @@
 - [لوحة إطارات الحركة](../../mudaqqiq-contact-sheet.png)
 - [اتجاهات النظر الستة عشر](../../mudaqqiq-directions.png)
 - [إطارات ثابتة](../../mudaqqiq-stills.png)
-- [ملف V2 الكامل](../../mudaqqiq-v2.png)
+- [ملف V2 الكامل](../../foxi-v2.png)
 
 ## ملفات المشروع
 

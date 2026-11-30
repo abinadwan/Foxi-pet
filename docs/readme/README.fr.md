@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Repos" width="240">
 
-[Télécharger le sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[Télécharger le sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · **Français** · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi est un petit renard animé et curieux pour ChatGPT Work. C’est un compagn
 
 ### ChatGPT Work sur le web
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Téléchargez le PNG original sans le redimensionner ni le convertir.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Téléchargez le PNG original sans le redimensionner ni le convertir.
 2. [ChatGPT](https://chatgpt.com/) — Ouvrez ChatGPT et connectez-vous.
 3. Accédez aux paramètres indiqués ci-dessous. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Dans la fenêtre d’importation, saisissez Foxi, la description facultative ci-dessous et choisissez le fichier sprite.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi est un renard animé et enjoué pour ChatGPT Work, créé par ABINADWAN, avec neuf états d’animation et seize directions du regard.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Cliquez sur Upload, puis sélectionnez Foxi dans le sélecteur de mascottes.
 6. Ouvrez une conversation Work compatible pour voir la mascotte.
@@ -65,7 +65,7 @@ Foxi s’appelait auparavant Mudaqqiq. Les noms des fichiers et l’identifiant 
 - [Planche des images d’animation](../../mudaqqiq-contact-sheet.png)
 - [Seize directions du regard](../../mudaqqiq-directions.png)
 - [Images fixes](../../mudaqqiq-stills.png)
-- [Planche V2 complète](../../mudaqqiq-v2.png)
+- [Planche V2 complète](../../foxi-v2.png)
 
 ## Fichiers du projet
 

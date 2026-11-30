@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Repouso" width="240">
 
-[Baixar sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[Baixar sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · **Português** · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi é uma pequena raposa animada e curiosa para o ChatGPT Work. É um companhe
 
 ### ChatGPT Work na web
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Baixe o PNG original sem redimensionar nem converter.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Baixe o PNG original sem redimensionar nem converter.
 2. [ChatGPT](https://chatgpt.com/) — Abra o ChatGPT e entre na sua conta.
 3. Acesse as configurações indicadas abaixo. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Na janela de envio, informe Foxi como nome, a descrição opcional abaixo e selecione o arquivo sprite.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi é uma raposa animada e brincalhona para o ChatGPT Work, criada por ABINADWAN, com nove estados de animação e dezesseis direções do olhar.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Clique em Upload e selecione Foxi no seletor de mascotes.
 6. Abra uma conversa Work compatível para ver o mascote.
@@ -65,7 +65,7 @@ Foxi antes se chamava Mudaqqiq. Os nomes dos arquivos e o ID local são mantidos
 - [Painel de quadros de animação](../../mudaqqiq-contact-sheet.png)
 - [Dezesseis direções do olhar](../../mudaqqiq-directions.png)
 - [Quadros estáticos](../../mudaqqiq-stills.png)
-- [Folha de sprites V2 completa](../../mudaqqiq-v2.png)
+- [Folha de sprites V2 completa](../../foxi-v2.png)
 
 ## Arquivos do projeto
 

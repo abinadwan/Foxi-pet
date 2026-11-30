@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Покой" width="240">
 
-[Скачать спрайт V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[Скачать спрайт V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · **Русский** · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi — маленький любознательный анимированн�
 
 ### ChatGPT Work в браузере
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Скачайте исходный PNG без изменения размера и формата.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Скачайте исходный PNG без изменения размера и формата.
 2. [ChatGPT](https://chatgpt.com/) — Откройте ChatGPT и войдите в аккаунт.
 3. Перейдите в указанные ниже настройки. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. В окне загрузки укажите имя Foxi, необязательное описание ниже и выберите файл спрайта.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi — игривый анимированный лисёнок для ChatGPT Work, созданный ABINADWAN, с девятью состояниями анимации и шестнадцатью направлениями взгляда.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Нажмите Upload, затем выберите Foxi в списке питомцев.
 6. Откройте поддерживаемый чат Work, чтобы увидеть питомца.
@@ -65,7 +65,7 @@ Foxi — маленький любознательный анимированн�
 - [Таблица кадров анимации](../../mudaqqiq-contact-sheet.png)
 - [Шестнадцать направлений взгляда](../../mudaqqiq-directions.png)
 - [Статичные кадры](../../mudaqqiq-stills.png)
-- [Полный лист спрайтов V2](../../mudaqqiq-v2.png)
+- [Полный лист спрайтов V2](../../foxi-v2.png)
 
 ## Файлы проекта
 

@@ -6,7 +6,7 @@
 
 <img src="../../mudaqqiq-idle-preview.gif" alt="Ruhezustand" width="240">
 
-[V2-Sprite herunterladen](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png)
+[V2-Sprite herunterladen](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · **Deutsch** · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -29,14 +29,14 @@ Foxi ist ein neugieriger kleiner animierter Fuchs für ChatGPT Work. Er ist ein 
 
 ### ChatGPT Work im Web
 
-1. [mudaqqiq-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/mudaqqiq-v2.png) — Lade das Original-PNG herunter, ohne es zu skalieren oder zu konvertieren.
+1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Lade das Original-PNG herunter, ohne es zu skalieren oder zu konvertieren.
 2. [ChatGPT](https://chatgpt.com/) — Öffne ChatGPT und melde dich an.
 3. Öffne die unten angegebenen Einstellungen. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Gib im Upload-Dialog Foxi als Namen und die optionale Beschreibung unten ein und wähle die Sprite-Datei.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi ist ein verspielter animierter Fuchs für ChatGPT Work von ABINADWAN, mit neun Animationszuständen und sechzehn Blickrichtungen.
-   - **Sprite sheet:** `mudaqqiq-v2.png`
+   - **Sprite sheet:** `foxi-v2.png`
 
 5. Klicke auf Upload und wähle Foxi in der Haustierauswahl.
 6. Öffne einen unterstützten Work-Chat, um das Haustier zu sehen.
@@ -65,7 +65,7 @@ Foxi hieß früher Mudaqqiq. Dateinamen und lokale Pet-ID bleiben aus Kompatibil
 - [Übersicht der Animationsbilder](../../mudaqqiq-contact-sheet.png)
 - [Sechzehn Blickrichtungen](../../mudaqqiq-directions.png)
 - [Standbilder](../../mudaqqiq-stills.png)
-- [Vollständiges V2-Sprite-Sheet](../../mudaqqiq-v2.png)
+- [Vollständiges V2-Sprite-Sheet](../../foxi-v2.png)
 
 ## Projektdateien
 
