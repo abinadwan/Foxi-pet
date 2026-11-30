@@ -49,7 +49,7 @@ Não é necessário extrair ZIP, programar ou instalar plugins para enviar o mas
 
 A instalação local é recomendada no desktop. O mantenedor confirmou o carregamento local no Windows; os novos instaladores usam esse método. O carregamento no aplicativo macOS ainda não foi testado. Baixe e revise o script do seu sistema, abra PowerShell ou Terminal na pasta de download e execute o comando correspondente. Reinicie o aplicativo, escolha Foxi em Settings → Pets, se disponível, e use /pet. Mascotes existentes não são sobrescritos. As instalações web e desktop podem não sincronizar.
 
-Foxi antes se chamava Mudaqqiq. Os nomes dos arquivos e o ID local são mantidos por compatibilidade. Instalações existentes não são sobrescritas e podem manter o nome de exibição anterior.
+Foxi antes se chamava Mudaqqiq. O sprite principal agora se chama `foxi-v2.png`; o ID local é mantido por compatibilidade. Instalações existentes não são sobrescritas e podem manter o nome de exibição anterior.
 
 - [Instalador para Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Instalador para macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

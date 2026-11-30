@@ -49,7 +49,7 @@ Zum Hochladen sind weder ZIP-Entpacken noch Programmierung oder Plug-in-Installa
 
 Für den Desktop wird die lokale Installation empfohlen. Der Maintainer hat das lokale Laden unter Windows bestätigt; die neuen Installer verwenden dieses Verfahren. Das Laden in der macOS-App wurde noch nicht getestet. Lade das Skript für dein System herunter, prüfe es, öffne PowerShell oder Terminal im Downloadordner und führe den passenden Befehl aus. Starte die App neu, wähle Foxi unter Settings → Pets (falls verfügbar) und nutze /pet. Bestehende Haustiere werden nicht überschrieben. Web- und Desktop-Installationen werden möglicherweise nicht synchronisiert.
 
-Foxi hieß früher Mudaqqiq. Dateinamen und lokale Pet-ID bleiben aus Kompatibilitätsgründen erhalten. Bestehende Installationen werden nicht überschrieben und können den früheren Anzeigenamen behalten.
+Foxi hieß früher Mudaqqiq. Der Hauptsprite heißt jetzt `foxi-v2.png`; die lokale Pet-ID bleibt aus Kompatibilitätsgründen erhalten. Bestehende Installationen werden nicht überschrieben und können den früheren Anzeigenamen behalten.
 
 - [Windows-Installer](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS-Installer](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

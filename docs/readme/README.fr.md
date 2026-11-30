@@ -49,7 +49,7 @@ Aucune extraction ZIP, programmation ni installation d’extension n’est néce
 
 L’installation locale est recommandée sur ordinateur. Le mainteneur a confirmé le chargement local sous Windows ; les nouveaux scripts reprennent cette méthode. Le chargement dans l’application macOS n’a pas encore été testé. Téléchargez et vérifiez le script de votre système, ouvrez PowerShell ou Terminal dans le dossier de téléchargement et exécutez la commande correspondante. Redémarrez l’application, sélectionnez Foxi dans Settings → Pets si disponible, puis utilisez /pet. Aucune mascotte existante n’est écrasée. Les installations web et locales peuvent ne pas être synchronisées.
 
-Foxi s’appelait auparavant Mudaqqiq. Les noms des fichiers et l’identifiant local sont conservés pour la compatibilité. Les installations existantes ne sont pas écrasées et peuvent conserver l’ancien nom affiché.
+Foxi s’appelait auparavant Mudaqqiq. Le sprite principal s’appelle désormais `foxi-v2.png` ; l’identifiant local est conservé pour la compatibilité. Les installations existantes ne sont pas écrasées et peuvent conserver l’ancien nom affiché.
 
 - [Installateur Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Installateur macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`

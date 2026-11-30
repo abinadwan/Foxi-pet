@@ -49,7 +49,7 @@ No necesitas descomprimir ZIP, programar ni instalar complementos para cargar la
 
 Se recomienda la instalación local en escritorio. El mantenedor confirmó la carga local en Windows; los nuevos instaladores usan ese método. La carga en macOS aún no se ha probado. Descarga y revisa el script de tu sistema, abre PowerShell o Terminal en la carpeta de descarga y ejecuta el comando correspondiente. Reinicia la aplicación, selecciona Foxi en Settings → Pets si está disponible y usa /pet. No se sobrescriben mascotas existentes. Las instalaciones web y de escritorio pueden no sincronizarse.
 
-Foxi se llamaba antes Mudaqqiq. Los nombres de archivos y el ID local se conservan por compatibilidad. No se sobrescriben instalaciones existentes, que pueden mantener el nombre anterior.
+Foxi se llamaba antes Mudaqqiq. El sprite principal ahora se llama `foxi-v2.png`; el ID local se conserva por compatibilidad. No se sobrescriben instalaciones existentes, que pueden mantener el nombre anterior.
 
 - [Instalador de Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [Instalador de macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
