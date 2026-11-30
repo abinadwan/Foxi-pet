@@ -55,7 +55,7 @@ No ZIP extraction, coding, or plugin installation is required to upload the pet.
 
 ### ChatGPT desktop app
 
-Local installation is recommended for desktop. The maintainer confirmed Windows local loading; the new installers use the same approach. macOS app loading is not yet tested. Download and review your system's script, open PowerShell or Terminal in the download folder and run the appropriate command. Restart the app, select Foxi under Settings → Pets if available, then use /pet. Existing pets are not overwritten. Web and desktop installations may not sync.
+Local installation is recommended for desktop. The maintainer confirmed Windows local loading; the new installers use the same approach. macOS app loading is not yet tested; its installer is provided without ongoing native macOS CI. Download and review your system's script, open PowerShell or Terminal in the download folder and run the appropriate command. Restart the app, select Foxi under Settings → Pets if available, then use /pet. Existing pets are not overwritten. Web and desktop installations may not sync.
 
 - [Windows installer](./scripts/install-windows.ps1) — `.\install-windows.ps1`
 - [macOS installer](./scripts/install-macos.sh) — `bash ./install-macos.sh`
@@ -78,7 +78,7 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 **ملاحظة التوافق:** تأكد من أن نافذة الرفع تدعم V2 بأبعاد 1536 × 2288 بكسل. الحد الأقصى الظاهر في نافذة الرفع هو 20 MiB. بعض الواجهات قد تدعم V1 فقط. لا تحتاج إلى تحميل الأرشيفات أو فك ضغطها لتثبيت الشخصية.
 
-التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Foxi من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب. [تفاصيل التثبيت واستكشاف الأخطاء](./docs/readme/README.ar.md).
+التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد، ولا يخضع مثبته لفحص CI دوري على macOS. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Foxi من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب. [تفاصيل التثبيت واستكشاف الأخطاء](./docs/readme/README.ar.md).
 
 </div>
 
