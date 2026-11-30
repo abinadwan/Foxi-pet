@@ -2,7 +2,7 @@
 
 ## Desktop: local installation (V2)
 
-The maintainer reported successful Windows local loading on 2026-11-30 using PowerShell and the SHA-256-verified V2 sprite in a separate `mudaqqiq-test` directory. The earlier deep link did not work on that device. The successful test used the former display name Mudaqqiq; the new display name Foxi does not change the asset or local ID. Existing installations keep their stored display name unless updated separately. The exact app version was not recorded.
+The maintainer reported successful Windows local loading on 2026-11-30 using PowerShell and the SHA-256-verified V2 sprite in a separate `mudaqqiq-test` directory. The earlier deep link did not work on that device. The successful test used the former display name Mudaqqiq; the new display name Foxi does not change the asset bytes or local ID. Existing installations keep their stored display name unless updated separately. The exact app version was not recorded.
 
 Do not remove a working pet. The new scripts package the same approach under `mudaqqiq` and refuse to overwrite existing installations.
 
@@ -24,7 +24,7 @@ Download and review [install-macos.sh](../scripts/install-macos.sh). In Terminal
 bash ./install-macos.sh
 ```
 
-Restart the desktop app, select Foxi under Settings → Pets if supported, and use `/pet`. File installation alone does not guarantee client compatibility. Both scripts verify SHA-256 against the approved sprite before writing `pet.json` and `spritesheet.png` under `CODEX_HOME` or the default home-directory `.codex`. No administrator/root access required. Advanced users may supply a local sprite with `-SpritePath <path>` (Windows) or a positional path (macOS). Inspect a partially created directory before retrying; existing pets are never automatically removed.
+Restart the desktop app, select Foxi under Settings → Pets if supported, and use `/pet`. File installation alone does not guarantee client compatibility. Both scripts retrieve the canonical `foxi-v2.png` from an immutable commit and verify SHA-256 against the approved sprite before writing `pet.json` and `spritesheet.png` under `CODEX_HOME` or the default home-directory `.codex`. No administrator/root access required. Advanced users may supply a local sprite with `-SpritePath <path>` (Windows) or a positional path (macOS). Inspect a partially created directory before retrying; existing pets are never automatically removed.
 
 ## Web
 

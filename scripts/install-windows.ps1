@@ -10,7 +10,7 @@ try {
     if ($SpritePath) {
         Copy-Item -LiteralPath $SpritePath -Destination $temp
     } else {
-        Invoke-WebRequest -UseBasicParsing -Uri 'https://raw.githubusercontent.com/abinadwan/Foxi-pet/cf821064b87c6c0cfa699b6970a2a3d616d5c620/mudaqqiq-v2.png' -OutFile $temp
+        Invoke-WebRequest -UseBasicParsing -Uri 'https://raw.githubusercontent.com/abinadwan/Foxi-pet/5e63b5a0a13e07eeebf23826094cc74a2f8c51ec/foxi-v2.png' -OutFile $temp
     }
     # Use the framework hash API; Get-FileHash is unavailable on some runners.
     $sha256 = [System.Security.Cryptography.SHA256]::Create()

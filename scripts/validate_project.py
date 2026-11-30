@@ -86,7 +86,7 @@ def validate_png(data, expected_size=EXPECTED_SIZE):
 
 
 def validate_sprite(root):
-    data = (root / "mudaqqiq-v2.png").read_bytes()
+    data = (root / "foxi-v2.png").read_bytes()
     require(len(data) <= 20 * 1024 * 1024, "Sprite exceeds documented upload limit")
     validate_png(data)
     digest = hashlib.sha256(data).hexdigest()
@@ -94,7 +94,7 @@ def validate_sprite(root):
     require(digest == EXPECTED_HASH == report["sha256"], "Sprite checksum mismatch")
     require(report["encoded_bytes"] == len(data), "Report size mismatch")
     require(report["ok"] is True and report["errors"] == [], "Quality report records failure")
-    require(report["atlas"] == "mudaqqiq-v2.png", "Report must use portable asset path")
+    require(report["atlas"] == "foxi-v2.png", "Report must use portable asset path")
     print(f"V2 sprite: {len(data)} bytes, SHA-256 {digest}")
     print(f"Historical visual QA warnings: {len(report['warnings'])}")
 

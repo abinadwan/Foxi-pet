@@ -9,7 +9,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SPRITE = ROOT / "mudaqqiq-v2.png"
+SPRITE = ROOT / "foxi-v2.png"
 SHA256 = "88d37e41fc4d77cc957d77679b05da3fc44a14b9fc2f02c3c338b454b3ff7aee"
 
 def install(home, source):
