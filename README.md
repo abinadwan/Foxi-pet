@@ -24,8 +24,7 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 
 | Specification | Value |
 | --- | --- |
-| Sprite sheet format | V2 |
-| Format | Transparent PNG |
+| Sprite sheet | Transparent PNG |
 | Dimensions | 1536 × 2288 px |
 | File size | 3,117,916 bytes (approximately 2.97 MiB) |
 | Animation states | 9 |
