@@ -10,7 +10,7 @@
 
 <img src="./foxi-idle-preview.gif" alt="Foxi idle animation" width="240">
 
-[![Download Sprite V2](https://img.shields.io/badge/Download-Sprite%20V2-2563eb?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Download Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 **English** · [العربية](./docs/readme/README.ar.md) · [简体中文](./docs/readme/README.zh-CN.md) · [Español](./docs/readme/README.es.md) · [Français](./docs/readme/README.fr.md) · [Deutsch](./docs/readme/README.de.md) · [Português](./docs/readme/README.pt.md) · [Русский](./docs/readme/README.ru.md) · [日本語](./docs/readme/README.ja.md) · [한국어](./docs/readme/README.ko.md) · [हिन्दी](./docs/readme/README.hi.md) · [Türkçe](./docs/readme/README.tr.md) · [Bahasa Indonesia](./docs/readme/README.id.md)
 
@@ -24,7 +24,7 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 
 | Specification | Value |
 | --- | --- |
-| Sprite version | V2 |
+| Sprite sheet format | V2 |
 | Format | Transparent PNG |
 | Dimensions | 1536 × 2288 px |
 | File size | 3,117,916 bytes (approximately 2.97 MiB) |
@@ -33,9 +33,9 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 
 ## Installation
 
-### ChatGPT Work on the web
+### Upload in ChatGPT Work
 
-1. [Download foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png). Save the original PNG without resizing or converting it.
+1. [Download foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png). Save the original PNG without resizing or converting it.
 2. Open [ChatGPT](https://chatgpt.com/) and sign in.
 3. Go to **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Fill in the upload dialog:
@@ -49,18 +49,11 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 5. Click **Upload**, then select Foxi in the pet picker.
 6. Open a supported Work chat to see the pet.
 
-> **Compatibility:** The upload dialog observed during this project accepts transparent PNG or WebP files at 1536 × 1872 (V1) or 1536 × 2288 (V2), up to 20 MiB. Some versions of the official web documentation list V1 only. Check that your own upload dialog explicitly supports V2. If it does not, this V2 file may be rejected; do not resize it arbitrarily. Availability depends on your account, workspace, and interface. A fresh web upload has not been independently verified; Windows local loading is documented separately below.
+> **Compatibility:** The upload dialog observed during this project accepts transparent PNG or WebP files at 1536 × 1872 (V1) or 1536 × 2288 (V2), up to 20 MiB. Some versions of the official web documentation list V1 only. V2 is the sprite sheet format, not the Foxi release number. Check that your own upload dialog explicitly supports V2. If it does not, this V2 file may be rejected; do not resize it arbitrarily. Availability depends on your account, workspace, and interface. A fresh web upload has not been independently verified.
 
 No ZIP extraction, coding, or plugin installation is required to upload the pet.
 
-### ChatGPT desktop app
-
-Local installation is recommended for desktop. The maintainer confirmed Windows local loading; the new installers use the same approach. macOS app loading is not yet tested; its installer is provided without ongoing native macOS CI. Download and review your system's script, open PowerShell or Terminal in the download folder and run the appropriate command. Restart the app, select Foxi under Settings → Pets if available, then use /pet. Existing pets are not overwritten. Web and desktop installations may not sync.
-
-- [Windows installer](./scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [macOS installer](./scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[Detailed installation and troubleshooting](./docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+Optional local desktop setup is documented separately in the [installation and troubleshooting guide](./docs/installation.md). See also the [OpenAI Pets guide](https://learn.chatgpt.com/docs/pets).
 
 <a id="arabic-installation"></a>
 
@@ -68,7 +61,7 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 <div dir="rtl">
 
-1. حمّل [ملف الشخصية الأصلي foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) واحفظه دون تغيير أبعاده.
+1. حمّل [ملف الشخصية الأصلي foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) واحفظه دون تغيير أبعاده.
 2. افتح [ChatGPT](https://chatgpt.com/) وسجّل الدخول.
 3. من الإعدادات، اختر التخصيص ثم Pet ثم Select pet ثم Upload pet.
 4. اكتب اسم الشخصية **Foxi** أو **فوكسي**.
@@ -78,7 +71,7 @@ Local installation is recommended for desktop. The maintainer confirmed Windows 
 
 **ملاحظة التوافق:** تأكد من أن نافذة الرفع تدعم V2 بأبعاد 1536 × 2288 بكسل. الحد الأقصى الظاهر في نافذة الرفع هو 20 MiB. بعض الواجهات قد تدعم V1 فقط. لا تحتاج إلى تحميل الأرشيفات أو فك ضغطها لتثبيت الشخصية.
 
-التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد، ولا يخضع مثبته لفحص CI دوري على macOS. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Foxi من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب. [تفاصيل التثبيت واستكشاف الأخطاء](./docs/readme/README.ar.md).
+V2 هو تنسيق ملف الشخصية، مو رقم إصدار فوكسي. للتثبيت المحلي الاختياري على سطح المكتب، راجع [دليل التثبيت](./docs/installation.md).
 
 </div>
 
