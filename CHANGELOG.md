@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## v2.0.0 — Saudi edition
+
+- Redesigned Foxi as an upright bipedal plush fox wearing a white Saudi thobe, red-and-white shemagh and black agal.
+- Added a complete new V2-format transparent PNG (9 animation states, 16 look directions, 73 required frames plus neutral), with versioned previews, checksum, quality and Pets validation reports.
+- Preserved all Classic v1.0.0 files and archives; the README now lets readers choose either edition.
+
+## v1.0.0 — Classic edition
 
 - Rename all remaining legacy-named asset and production-source paths to `foxi`, and use `foxi` as the local ID for new installations. Preserve the original production source bytes; legacy installations are not modified.
 
@@ -22,4 +28,4 @@
 
 - Transparent PNG, 1536 × 2288 pixels; nine animation states and sixteen look directions.
 - Existing visual QA reports record no errors and reviewed warnings.
-- No live-client acceptance or formal versioned GitHub release is asserted.
+- At the time of this historical asset assessment, no independently verified live-client acceptance or formal versioned GitHub release was asserted.

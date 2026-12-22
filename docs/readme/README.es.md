@@ -4,9 +4,14 @@
 
 **Tu pequeño zorro animado y curioso para ChatGPT Work**
 
-<img src="../../foxi-idle-preview.gif" alt="Reposo" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![Versión v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Descargar Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| Edición saudí · v2.0.0 | Edición clásica · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![Versión v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![Descargar](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![Versión v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Descargar](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [Detalles y vistas previas](../../editions/saudi-v2.0.0/README.md) | [Detalles y vistas previas](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · **Español** · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +25,7 @@ Foxi es un pequeño zorro animado y curioso para ChatGPT Work. Es un compañero 
 | --- | --- |
 | Formato | PNG transparente |
 | Dimensiones | 1536 × 2288 píxeles |
-| Tamaño del archivo | 3,117,916 bytes (aprox. 2,97 MiB) |
+| Tamaño del archivo | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | Estados de animación | 9 |
 | Direcciones de mirada | 16 |
 
@@ -28,14 +33,14 @@ Foxi es un pequeño zorro animado y curioso para ChatGPT Work. Es un compañero 
 
 ### Subir a ChatGPT Work
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Descarga el PNG original sin cambiar su tamaño ni convertirlo.
+1. [Edición saudí v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [Edición clásica v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Descarga el PNG original sin cambiar su tamaño ni convertirlo.
 2. [ChatGPT](https://chatgpt.com/) — Abre ChatGPT e inicia sesión.
 3. Ve a los ajustes indicados abajo. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. En el diálogo de carga, introduce Foxi como nombre, la descripción opcional de abajo y selecciona el archivo sprite.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi es un zorro animado y juguetón para ChatGPT Work, creado por ABINADWAN, con nueve estados de animación y dieciséis direcciones de mirada.
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. Pulsa Upload y selecciona Foxi en el selector de mascotas.
 6. Abre un chat de Work compatible para ver la mascota.
@@ -44,9 +49,13 @@ Foxi es un pequeño zorro animado y curioso para ChatGPT Work. Es un compañero 
 
 No necesitas descomprimir ZIP, programar ni instalar complementos para cargar la mascota.
 
-Para la instalación local opcional en escritorio, consulta [Instalación detallada y solución de problemas](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+La instalación local opcional siguiente solo corresponde a la edición clásica. Para la instalación local opcional en escritorio, consulta [Instalación detallada y solución de problemas](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Vistas previas
+
+Las vistas previas y los datos históricos de abajo corresponden a v1.0.0 clásica; consulta arriba los detalles saudíes.
+[Edición saudí v2.0.0 — Detalles y vistas previas](../../editions/saudi-v2.0.0/README.md)
+
 
 | Movimiento | Reposo |
 | --- | --- |

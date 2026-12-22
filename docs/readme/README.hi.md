@@ -4,9 +4,14 @@
 
 **ChatGPT Work के लिए आपकी छोटी जिज्ञासु एनिमेटेड लोमड़ी**
 
-<img src="../../foxi-idle-preview.gif" alt="विश्राम" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![रिलीज़ v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Foxi डाउनलोड करें](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| सऊदी संस्करण · v2.0.0 | क्लासिक संस्करण · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![रिलीज़ v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![डाउनलोड](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![रिलीज़ v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![डाउनलोड](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [विवरण और पूर्वावलोकन](../../editions/saudi-v2.0.0/README.md) | [विवरण और पूर्वावलोकन](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · **हिन्दी** · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +25,7 @@ Foxi, ChatGPT Work के लिए एक जिज्ञासु छोटी
 | --- | --- |
 | फ़ॉर्मेट | पारदर्शी PNG |
 | आयाम | 1536 × 2288 पिक्सेल |
-| फ़ाइल का आकार | 3,117,916 बाइट (लगभग 2.97 MiB) |
+| फ़ाइल का आकार | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | एनिमेशन अवस्थाएँ | 9 |
 | देखने की दिशाएँ | 16 |
 
@@ -28,14 +33,14 @@ Foxi, ChatGPT Work के लिए एक जिज्ञासु छोटी
 
 ### ChatGPT Work में अपलोड करें
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — मूल PNG का आकार या फ़ॉर्मेट बदले बिना डाउनलोड करें।
+1. [सऊदी संस्करण v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [क्लासिक संस्करण v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — मूल PNG का आकार या फ़ॉर्मेट बदले बिना डाउनलोड करें।
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT खोलें और साइन इन करें।
 3. नीचे बताए गए सेटिंग विकल्प पर जाएँ। **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. अपलोड विंडो में नाम Foxi, नीचे दिया वैकल्पिक विवरण और स्प्राइट फ़ाइल चुनें।
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi, ABINADWAN द्वारा ChatGPT Work के लिए बनाई गई एक चंचल एनिमेटेड लोमड़ी है, जिसमें नौ एनिमेशन अवस्थाएँ और देखने की सोलह दिशाएँ हैं।
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. Upload दबाएँ और पेट चयन सूची में Foxi चुनें।
 6. पेट देखने के लिए समर्थित Work चैट खोलें।
@@ -44,9 +49,13 @@ Foxi, ChatGPT Work के लिए एक जिज्ञासु छोटी
 
 पेट अपलोड करने के लिए ZIP खोलने, कोड लिखने या प्लगइन इंस्टॉल करने की आवश्यकता नहीं है।
 
-वैकल्पिक स्थानीय डेस्कटॉप इंस्टॉलेशन के लिए देखें [विस्तृत इंस्टॉलेशन और समस्या निवारण](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+नीचे दिया वैकल्पिक स्थानीय डेस्कटॉप इंस्टॉलेशन केवल क्लासिक संस्करण के लिए है। वैकल्पिक स्थानीय डेस्कटॉप इंस्टॉलेशन के लिए देखें [विस्तृत इंस्टॉलेशन और समस्या निवारण](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## पूर्वावलोकन
+
+नीचे के ऐतिहासिक विवरण और पूर्वावलोकन क्लासिक v1.0.0 के हैं; सऊदी संस्करण का विवरण ऊपर देखें।
+[सऊदी संस्करण v2.0.0 — विवरण और पूर्वावलोकन](../../editions/saudi-v2.0.0/README.md)
+
 
 | गति | विश्राम |
 | --- | --- |

@@ -4,9 +4,14 @@
 
 **Ваш маленький любопытный анимированный лисёнок для ChatGPT Work**
 
-<img src="../../foxi-idle-preview.gif" alt="Покой" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![Релиз v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Скачать Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| Саудовская версия · v2.0.0 | Классическая версия · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![Релиз v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![Скачать](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![Релиз v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Скачать](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [Подробности и превью](../../editions/saudi-v2.0.0/README.md) | [Подробности и превью](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · **Русский** · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +25,7 @@ Foxi — маленький любознательный анимированн�
 | --- | --- |
 | Формат | PNG с прозрачностью |
 | Размеры | 1536 × 2288 пикселей |
-| Размер файла | 3,117,916 байт (около 2,97 МиБ) |
+| Размер файла | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | Состояния анимации | 9 |
 | Направления взгляда | 16 |
 
@@ -28,14 +33,14 @@ Foxi — маленький любознательный анимированн�
 
 ### Загрузка в ChatGPT Work
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Скачайте исходный PNG без изменения размера и формата.
+1. [Саудовская версия v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [Классическая версия v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Скачайте исходный PNG без изменения размера и формата.
 2. [ChatGPT](https://chatgpt.com/) — Откройте ChatGPT и войдите в аккаунт.
 3. Перейдите в указанные ниже настройки. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. В окне загрузки укажите имя Foxi, необязательное описание ниже и выберите файл спрайта.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi — игривый анимированный лисёнок для ChatGPT Work, созданный ABINADWAN, с девятью состояниями анимации и шестнадцатью направлениями взгляда.
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. Нажмите Upload, затем выберите Foxi в списке питомцев.
 6. Откройте поддерживаемый чат Work, чтобы увидеть питомца.
@@ -44,9 +49,13 @@ Foxi — маленький любознательный анимированн�
 
 Для загрузки питомца не требуется распаковывать ZIP, писать код или устанавливать плагины.
 
-Для необязательной локальной установки на компьютере см. [Подробная установка и устранение неполадок](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+Необязательная локальная установка ниже относится только к классической версии. Для необязательной локальной установки на компьютере см. [Подробная установка и устранение неполадок](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Предпросмотр
+
+Исторические материалы и превью ниже относятся к классической v1.0.0; подробности саудовской версии приведены выше.
+[Саудовская версия v2.0.0 — Подробности и превью](../../editions/saudi-v2.0.0/README.md)
+
 
 | Движение | Покой |
 | --- | --- |

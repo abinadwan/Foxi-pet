@@ -4,9 +4,14 @@
 
 **Rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work**
 
-<img src="../../foxi-idle-preview.gif" alt="Diam" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![Rilis v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Unduh Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| Edisi Saudi · v2.0.0 | Edisi klasik · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![Rilis v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![Unduh](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![Rilis v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Unduh](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [Detail dan pratinjau](../../editions/saudi-v2.0.0/README.md) | [Detail dan pratinjau](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · **Bahasa Indonesia**
 
@@ -20,7 +25,7 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 | --- | --- |
 | Format | PNG transparan |
 | Dimensi | 1536 × 2288 piksel |
-| Ukuran berkas | 3,117,916 byte (sekitar 2,97 MiB) |
+| Ukuran berkas | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | Status animasi | 9 |
 | Arah pandangan | 16 |
 
@@ -28,14 +33,14 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 
 ### Unggah di ChatGPT Work
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
+1. [Edisi Saudi v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [Edisi klasik v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
 2. [ChatGPT](https://chatgpt.com/) — Buka ChatGPT dan masuk ke akun.
 3. Buka pengaturan yang ditunjukkan di bawah. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Pada dialog unggah, isi nama Foxi, deskripsi opsional di bawah, dan pilih berkas sprite.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi adalah rubah animasi ceria untuk ChatGPT Work karya ABINADWAN, dengan sembilan status animasi dan enam belas arah pandangan.
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. Klik Upload lalu pilih Foxi di pemilih peliharaan.
 6. Buka percakapan Work yang didukung untuk melihat peliharaan.
@@ -44,9 +49,13 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 
 Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah peliharaan.
 
-Untuk pemasangan lokal desktop yang opsional, lihat [Instalasi terperinci dan pemecahan masalah](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+Pemasangan desktop lokal opsional di bawah ini hanya untuk edisi klasik. Untuk pemasangan lokal desktop yang opsional, lihat [Instalasi terperinci dan pemecahan masalah](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Pratinjau
+
+Data historis dan pratinjau di bawah ini adalah milik edisi klasik v1.0.0; lihat detail edisi Saudi di atas.
+[Edisi Saudi v2.0.0 — Detail dan pratinjau](../../editions/saudi-v2.0.0/README.md)
+
 
 | Gerakan | Diam |
 | --- | --- |
