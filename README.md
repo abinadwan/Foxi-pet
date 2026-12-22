@@ -6,11 +6,14 @@
 
 ثعلبك الصغير الفضولي ورفيقك المتحرك في ChatGPT Work
 
-<img src="./Foxi-pet-social-preview.jpg" alt="Foxi-pet project banner" width="100%">
+<img src="./editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi-pet Saudi Edition v2.0.0 project banner" width="100%">
 
-<img src="./foxi-idle-preview.gif" alt="Foxi idle animation" width="240">
-
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Download Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| Saudi edition · النسخة السعودية · v2.0.0 | Classic edition · النسخة الكلاسيكية · v1.0.0 |
+| :---: | :---: |
+| <img src="./editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="./foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![Release v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![Download](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Download](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [Edition details & previews](./editions/saudi-v2.0.0/README.md) | [Edition details & previews](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 **English** · [العربية](./docs/readme/README.ar.md) · [简体中文](./docs/readme/README.zh-CN.md) · [Español](./docs/readme/README.es.md) · [Français](./docs/readme/README.fr.md) · [Deutsch](./docs/readme/README.de.md) · [Português](./docs/readme/README.pt.md) · [Русский](./docs/readme/README.ru.md) · [日本語](./docs/readme/README.ja.md) · [한국어](./docs/readme/README.ko.md) · [हिन्दी](./docs/readme/README.hi.md) · [Türkçe](./docs/readme/README.tr.md) · [Bahasa Indonesia](./docs/readme/README.id.md)
 
@@ -26,7 +29,8 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 | --- | --- |
 | Sprite sheet | Transparent PNG |
 | Dimensions | 1536 × 2288 px |
-| File size | 3,117,916 bytes (approximately 2.97 MiB) |
+| Saudi edition file size | 2,098,113 bytes (approximately 2.00 MiB) |
+| Classic edition file size | 3,117,916 bytes (approximately 2.97 MiB) |
 | Animation states | 9 |
 | Look directions | 16 |
 
@@ -34,16 +38,16 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 
 ### Upload in ChatGPT Work
 
-1. [Download foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png). Save the original PNG without resizing or converting it.
+1. Choose [Saudi v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) or [Classic v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png). Save the original PNG without resizing or converting it.
 2. Open [ChatGPT](https://chatgpt.com/) and sign in.
 3. Go to **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Fill in the upload dialog:
 
    | Field | Value |
    | --- | --- |
-   | Pet name | Foxi |
+   | Pet name | Foxi Saudi or Foxi Classic |
    | Pet description (optional) | Foxi is a playful animated fox companion for ChatGPT Work, created by ABINADWAN, with nine animation states and sixteen look directions. |
-   | Sprite sheet | `foxi-v2.png` |
+   | Sprite sheet | `foxi-saudi-v2.0.0.png` or `foxi-v2.png` |
 
 5. Click **Upload**, then select Foxi in the pet picker.
 6. Open a supported Work chat to see the pet.
@@ -52,7 +56,7 @@ Foxi is a curious little animated fox companion for ChatGPT Work, with nine anim
 
 No ZIP extraction, coding, or plugin installation is required to upload the pet.
 
-Optional local desktop setup is documented separately in the [installation and troubleshooting guide](./docs/installation.md). See also the [OpenAI Pets guide](https://learn.chatgpt.com/docs/pets).
+Optional local desktop setup for the **classic edition (v1.0.0) only** is documented separately in the [installation and troubleshooting guide](./docs/installation.md). See also the [OpenAI Pets guide](https://learn.chatgpt.com/docs/pets).
 
 <a id="arabic-installation"></a>
 
@@ -60,21 +64,32 @@ Optional local desktop setup is documented separately in the [installation and t
 
 <div dir="rtl">
 
-1. حمّل [ملف الشخصية الأصلي foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) واحفظه دون تغيير أبعاده.
+1. اختر [النسخة السعودية v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) أو [النسخة الكلاسيكية v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) واحفظ ملف PNG الأصلي دون تغيير أبعاده.
 2. افتح [ChatGPT](https://chatgpt.com/) وسجّل الدخول.
 3. من الإعدادات، اختر التخصيص ثم Pet ثم Select pet ثم Upload pet.
-4. اكتب اسم الشخصية **Foxi** أو **فوكسي**.
+4. اكتب اسم الشخصية **Foxi Saudi** أو **Foxi Classic**.
 5. أضف الوصف الاختياري التالي: «فوكسي ثعلب متحرك مرح ورفيق بصري لوضع Work. يضم تسع حالات حركة وستة عشر اتجاهًا للنظر، من تصميم ABINADWAN».
-6. في خانة Sprite sheet اختر ملف `foxi-v2.png`.
+6. في خانة Sprite sheet اختر `foxi-saudi-v2.0.0.png` أو `foxi-v2.png` حسب النسخة.
 7. اضغط Upload ثم اختر الشخصية وافتح محادثة Work مدعومة.
 
 **ملاحظة التوافق:** تأكد من أن نافذة الرفع تدعم V2 بأبعاد 1536 × 2288 بكسل. الحد الأقصى الظاهر في نافذة الرفع هو 20 MiB. بعض الواجهات قد تدعم V1 فقط. لا تحتاج إلى تحميل الأرشيفات أو فك ضغطها لتثبيت الشخصية.
 
-V2 هو تنسيق ملف الشخصية، مو رقم إصدار فوكسي. للتثبيت المحلي الاختياري على سطح المكتب، راجع [دليل التثبيت](./docs/installation.md).
+V2 هو تنسيق ملف الشخصية، مو رقم إصدار فوكسي. للتثبيت المحلي الاختياري للنسخة الكلاسيكية فقط، راجع [دليل التثبيت](./docs/installation.md).
 
 </div>
 
 ## Previews
+
+### Saudi v2.0.0
+
+- [Motion preview](./editions/saudi-v2.0.0/foxi-motion.gif)
+- [Sixteen look directions](./editions/saudi-v2.0.0/look-directions.png)
+- [New Saudi banner](./editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg)
+- [Full sprite sheet](./editions/saudi-v2.0.0/foxi-saudi-v2.0.0.png)
+
+### Classic v1.0.0
+
+- [Original classic banner](./Foxi-pet-social-preview.jpg)
 
 | Motion | Idle |
 | --- | --- |
@@ -87,7 +102,7 @@ V2 هو تنسيق ملف الشخصية، مو رقم إصدار فوكسي. ل
 
 ## Project files
 
-Foxi was originally called Mudaqqiq. The repository is now Foxi-pet; the canonical sprite is now `foxi-v2.png`; all current asset paths and the new local pet ID now use Foxi. Older installed pets are not automatically migrated. Existing installations may retain the former display name.
+Foxi was originally called Mudaqqiq. The repository is now Foxi-pet; the classic edition sprite is `foxi-v2.png`; all current asset paths and the new local pet ID now use Foxi. Older installed pets are not automatically migrated. Existing installations may retain the former display name.
 
 The 231 preserved production source files are available in seven browsable folders. The redundant ZIPs were removed; original compressed files remain recoverable from [the historical commit](https://github.com/abinadwan/Foxi-pet/tree/16ea53107b59c912054abdcf43a7b221c6ce96ce).
 
@@ -104,6 +119,13 @@ The 231 preserved production source files are available in seven browsable folde
 The project archive includes final assets, source artwork, generation prompts, extracted frames, previews, and validation reports.
 
 ## Quality and validation
+
+### Saudi v2.0.0
+
+- [Quality report](./editions/saudi-v2.0.0/QUALITY.json) and [Pets structural validation](./editions/saudi-v2.0.0/PETS-VALIDATION.json) passed for the exact new sprite. Live-client behavior has not been independently tested.
+- [SHA-256 checksum](./editions/saudi-v2.0.0/SHA256SUMS.txt)
+
+### Classic v1.0.0 historical quality
 
 The [local quality report](./foxi-quality.json) records a successful validation (`ok: true`) with no errors and several warnings related to look-direction transitions and transparency. It records the following SHA-256 for the validated sprite:
 
@@ -122,7 +144,7 @@ python3 -m unittest discover -s tests -v
 python3 scripts/validate_project.py
 ```
 
-The checks validate the published PNG, recorded checksum, alpha pixels, layout metadata, and the preserved source inventory against recorded Git blob identities. They do not reproduce historical visual QA or test live installation.
+The existing checks validate the classic PNG, recorded checksum, alpha pixels, layout metadata, and preserved source inventory against recorded Git blob identities. The Saudi release test separately validates its pinned sprite and evidence. They do not reproduce historical visual QA or test live installation.
 
 See [architecture](ARCHITECTURE.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md), [accessibility](ACCESSIBILITY.md), [security](SECURITY.md), and [release checklist](docs/release-checklist.md).
 

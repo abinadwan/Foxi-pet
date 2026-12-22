@@ -4,9 +4,14 @@
 
 **رفيقك المتحرك الفضولي في ChatGPT Work**
 
-<img src="../../foxi-idle-preview.gif" alt="السكون" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![إصدار v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![تحميل فوكسي](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| النسخة السعودية · v2.0.0 | النسخة الكلاسيكية · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![الإصدار v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![تحميل](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![الإصدار v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![تحميل](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [التفاصيل والمعاينات](../../editions/saudi-v2.0.0/README.md) | [التفاصيل والمعاينات](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · **العربية** · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -22,7 +27,7 @@
 | --- | --- |
 | الصيغة | PNG شفاف |
 | الأبعاد | 1536 × 2288 بكسل |
-| حجم الملف | 3,117,916 بايت (نحو 2.97 MiB) |
+| حجم الملف | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | حالات الحركة | 9 |
 | اتجاهات النظر | 16 |
 
@@ -30,14 +35,14 @@
 
 ### الرفع داخل ChatGPT Work
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — حمّل ملف PNG الأصلي دون تغيير أبعاده أو تحويل صيغته.
+1. [النسخة السعودية v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [النسخة الكلاسيكية v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — حمّل ملف PNG الأصلي دون تغيير أبعاده أو تحويل صيغته.
 2. [ChatGPT](https://chatgpt.com/) — افتح ChatGPT وسجّل الدخول.
 3. انتقل إلى الإعدادات الموضحة أدناه. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. املأ نافذة الرفع بالاسم Foxi أو فوكسي، والوصف الاختياري أدناه، واختر ملف الشخصية.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** فوكسي ثعلب متحرك مرح من تصميم ABINADWAN لـ ChatGPT Work، بتسع حالات حركة وستة عشر اتجاهًا للنظر.
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. اضغط Upload ثم اختر فوكسي في قائمة الشخصيات.
 6. افتح محادثة Work مدعومة لرؤية الشخصية.
@@ -46,9 +51,13 @@
 
 لا يتطلب رفع الشخصية فك ZIP أو كتابة كود أو تثبيت إضافة.
 
-للتثبيت المحلي الاختياري على سطح المكتب، راجع [تفاصيل التثبيت واستكشاف الأخطاء](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+التثبيت المحلي الاختياري أدناه يخص النسخة الكلاسيكية فقط. للتثبيت المحلي الاختياري على سطح المكتب، راجع [تفاصيل التثبيت واستكشاف الأخطاء](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## المعاينات
+
+المعلومات والمعاينات التاريخية التالية تخص النسخة الكلاسيكية v1.0.0. للنسخة السعودية، راجع تفاصيلها أعلاه.
+[النسخة السعودية v2.0.0 — التفاصيل والمعاينات](../../editions/saudi-v2.0.0/README.md)
+
 
 | الحركة | السكون |
 | --- | --- |

@@ -4,9 +4,14 @@
 
 **ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우 친구**
 
-<img src="../../foxi-idle-preview.gif" alt="대기" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![릴리스 v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Foxi 다운로드](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| 사우디 에디션 · v2.0.0 | 클래식 에디션 · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![릴리스 v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![다운로드](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![릴리스 v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![다운로드](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [세부 정보 및 미리보기](../../editions/saudi-v2.0.0/README.md) | [세부 정보 및 미리보기](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · **한국어** · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +25,7 @@ Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입
 | --- | --- |
 | 형식 | 투명 PNG |
 | 크기 | 1536 × 2288 픽셀 |
-| 파일 크기 | 3,117,916 바이트 (약 2.97 MiB) |
+| 파일 크기 | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | 애니메이션 상태 | 9 |
 | 시선 방향 | 16 |
 
@@ -28,14 +33,14 @@ Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입
 
 ### ChatGPT Work에 업로드
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — 원본 PNG를 크기 변경이나 형식 변환 없이 다운로드합니다.
+1. [사우디 에디션 v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [클래식 에디션 v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — 원본 PNG를 크기 변경이나 형식 변환 없이 다운로드합니다.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT를 열고 로그인합니다.
 3. 아래 설정으로 이동합니다. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. 업로드 창에서 이름 Foxi, 아래의 선택적 설명을 입력하고 스프라이트 파일을 선택합니다.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi는 ABINADWAN이 ChatGPT Work용으로 제작한 장난기 많은 애니메이션 여우이며, 9개의 애니메이션 상태와 16개의 시선 방향을 갖추고 있습니다.
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. Upload를 누르고 펫 선택기에서 Foxi를 선택합니다.
 6. 지원되는 Work 채팅을 열어 펫을 확인합니다.
@@ -44,9 +49,13 @@ Foxi는 ChatGPT Work를 위한 호기심 많은 작은 애니메이션 여우입
 
 펫을 업로드하는 데 ZIP 압축 해제, 코딩, 플러그인 설치가 필요하지 않습니다.
 
-선택적 데스크톱 로컬 설치는 다음을 참조하세요: [상세 설치 및 문제 해결](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+아래의 선택적 로컬 데스크톱 설치는 클래식 에디션에만 해당합니다. 선택적 데스크톱 로컬 설치는 다음을 참조하세요: [상세 설치 및 문제 해결](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## 미리보기
+
+아래의 과거 자료와 미리보기는 클래식 v1.0.0에 해당합니다. 사우디 에디션의 세부 정보는 위를 참조하세요.
+[사우디 에디션 v2.0.0 — 세부 정보 및 미리보기](../../editions/saudi-v2.0.0/README.md)
+
 
 | 움직임 | 대기 |
 | --- | --- |

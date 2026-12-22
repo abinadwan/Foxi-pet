@@ -4,9 +4,14 @@
 
 **ChatGPT Work için meraklı, küçük animasyonlu tilki dostunuz**
 
-<img src="../../foxi-idle-preview.gif" alt="Bekleme" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![Sürüm v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Foxi indir](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| Suudi sürümü · v2.0.0 | Klasik sürüm · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![Sürüm v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![İndir](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![Sürüm v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![İndir](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [Ayrıntılar ve önizlemeler](../../editions/saudi-v2.0.0/README.md) | [Ayrıntılar ve önizlemeler](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · **Türkçe** · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +25,7 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 | --- | --- |
 | Biçim | Saydam PNG |
 | Boyutlar | 1536 × 2288 piksel |
-| Dosya boyutu | 3,117,916 bayt (yaklaşık 2,97 MiB) |
+| Dosya boyutu | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | Animasyon durumları | 9 |
 | Bakış yönleri | 16 |
 
@@ -28,14 +33,14 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 
 ### ChatGPT Work'e yükle
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
+1. [Suudi sürümü v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [Klasik sürüm v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT'yi açıp oturum açın.
 3. Aşağıdaki ayarlara gidin. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Yükleme penceresinde Foxi adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi, ABINADWAN tarafından ChatGPT Work için oluşturulan, dokuz animasyon durumu ve on altı bakış yönü olan oyuncu bir animasyonlu tilkidir.
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. Upload düğmesine basın ve evcil dost seçicisinde Foxi'yi seçin.
 6. Dostu görmek için desteklenen bir Work sohbeti açın.
@@ -44,9 +49,13 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 
 Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 
-İsteğe bağlı yerel masaüstü kurulumu için bkz. [Ayrıntılı kurulum ve sorun giderme](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+Aşağıdaki isteğe bağlı yerel masaüstü kurulumu yalnızca klasik sürüm içindir. İsteğe bağlı yerel masaüstü kurulumu için bkz. [Ayrıntılı kurulum ve sorun giderme](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Önizlemeler
+
+Aşağıdaki tarihsel bilgiler ve önizlemeler klasik v1.0.0'a aittir; Suudi sürümünün ayrıntıları yukarıdadır.
+[Suudi sürümü v2.0.0 — Ayrıntılar ve önizlemeler](../../editions/saudi-v2.0.0/README.md)
+
 
 | Hareket | Bekleme |
 | --- | --- |

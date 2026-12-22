@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "atlas": "foxi-saudi-v2.0.0.png",
+  "encoded_bytes": 2098113,
+  "sha256": "da71275db2e4a49d36fde42a7f0b6a3d2b42bf245b2fd6fa70d8f14227893e70",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      188,
+      165,
+      185,
+      202
+    ],
+    "airborne_lift_pixels": 37,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 95.0,
+    "look_centers_x": [
+      96.0,
+      96.0,
+      96.5,
+      96.0,
+      96.0,
+      95.0,
+      94.5,
+      94.5,
+      96.5,
+      96.0,
+      97.0,
+      96.5,
+      95.5,
+      96.5,
+      96.0,
+      96.5
+    ],
+    "look_widths": [
+      78,
+      78,
+      77,
+      76,
+      76,
+      76,
+      77,
+      77,
+      77,
+      76,
+      76,
+      77,
+      79,
+      77,
+      76,
+      77
+    ],
+    "maximum_center_drift_pixels": 2.0,
+    "maximum_width_ratio": 1.0394736842105263
+  },
+  "errors": [],
+  "warnings": [
+    "180 has transparent interior hole rows (y=51, y=52)",
+    "157.5->180 diff is a local outlier (1636 pixels vs neighbor average 990)"
+  ],
+  "warnings_review": "Natural open notch between ears and expected stronger down-facing transition; inspected against light/dark backgrounds. No structural issues. Full live-client behavior not independently tested."
+}

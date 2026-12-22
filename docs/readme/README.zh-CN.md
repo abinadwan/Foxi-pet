@@ -4,9 +4,14 @@
 
 **ChatGPT Work 中好奇的动画小狐狸伙伴**
 
-<img src="../../foxi-idle-preview.gif" alt="待机" width="240">
+<img src="../../editions/saudi-v2.0.0/foxi-saudi-social-preview.jpg" alt="Foxi Saudi v2.0.0" width="100%">
 
-[![版本 v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![下载 Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
+| 沙特版 · v2.0.0 | 经典版 · v1.0.0 |
+| :---: | :---: |
+| <img src="../../editions/saudi-v2.0.0/idle.gif" alt="Foxi Saudi v2.0.0" width="160"> | <img src="../../foxi-idle-preview.gif" alt="Foxi Classic v1.0.0" width="160"> |
+| `foxi-saudi-v2.0.0.png` · 2,098,113 B | `foxi-v2.png` · 3,117,916 B |
+| [![发行版 v2.0.0](https://img.shields.io/badge/Release-v2.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v2.0.0) [![下载](https://img.shields.io/badge/Download-Saudi%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) | [![发行版 v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![下载](https://img.shields.io/badge/Download-Classic%20Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) |
+| [详情与预览](../../editions/saudi-v2.0.0/README.md) | [详情与预览](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) |
 
 [English](../../README.md) · [العربية](./README.ar.md) · **简体中文** · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +25,7 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 | --- | --- |
 | 格式 | 透明 PNG |
 | 尺寸 | 1536 × 2288 像素 |
-| 文件大小 | 3,117,916 字节（约 2.97 MiB） |
+| 文件大小 | v2.0.0: 2,098,113 B · v1.0.0: 3,117,916 B |
 | 动画状态 | 9 |
 | 视线方向 | 16 |
 
@@ -28,14 +33,14 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 
 ### 在 ChatGPT Work 中上传
 
-1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
+1. [沙特版 v2.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v2.0.0/foxi-saudi-v2.0.0.png) / [经典版 v1.0.0](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
 2. [ChatGPT](https://chatgpt.com/) — 打开 ChatGPT 并登录。
 3. 进入下方所示的设置。 **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. 在上传窗口中填写名称 Foxi、下方的可选描述，并选择精灵图文件。
 
    - **Pet name:** Foxi
    - **Pet description (optional):** Foxi 是 ABINADWAN 为 ChatGPT Work 创作的活泼动画狐狸，包含九种动画状态和十六个视线方向。
-   - **Sprite sheet:** `foxi-v2.png`
+   - **Sprite sheet:** `foxi-saudi-v2.0.0.png` / `foxi-v2.png`
 
 5. 点击 Upload，然后在宠物选择器中选中 Foxi。
 6. 打开支持宠物的 Work 对话即可查看。
@@ -44,9 +49,13 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 
 上传宠物无需解压 ZIP、编写代码或安装插件。
 
-可选的桌面端本地安装请参阅 [详细安装与故障排查](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
+下方可选的本地桌面安装仅适用于经典版。 可选的桌面端本地安装请参阅 [详细安装与故障排查](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## 预览
+
+以下历史资料与预览适用于经典版 v1.0.0；沙特版详情见上方。
+[沙特版 v2.0.0 — 详情与预览](../../editions/saudi-v2.0.0/README.md)
+
 
 | 动作 | 待机 |
 | --- | --- |
