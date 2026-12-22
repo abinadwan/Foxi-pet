@@ -2,11 +2,11 @@
 
 # Foxi · فوكسي
 
-**ChatGPT Work için animasyonlu bir yapay zekâ yoldaşı**
+**ChatGPT Work için meraklı, küçük animasyonlu tilki dostunuz**
 
 <img src="../../foxi-idle-preview.gif" alt="Bekleme" width="240">
 
-[V2 sprite indir](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![Sürüm v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Foxi indir](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · **Türkçe** · [Bahasa Indonesia](./README.id.md)
 
@@ -18,7 +18,6 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 
 | Özellik | Değer |
 | --- | --- |
-| Sprite sürümü | V2 |
 | Biçim | Saydam PNG |
 | Boyutlar | 1536 × 2288 piksel |
 | Dosya boyutu | 3,117,916 bayt (yaklaşık 2,97 MiB) |
@@ -27,9 +26,9 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 
 ## Kurulum
 
-### Web üzerinde ChatGPT Work
+### ChatGPT Work'e yükle
 
-1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
+1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Orijinal PNG'yi boyutunu veya biçimini değiştirmeden indirin.
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT'yi açıp oturum açın.
 3. Aşağıdaki ayarlara gidin. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Yükleme penceresinde Foxi adını, aşağıdaki isteğe bağlı açıklamayı ve sprite dosyasını seçin.
@@ -41,20 +40,11 @@ Foxi, ChatGPT Work için meraklı, küçük ve animasyonlu bir tilkidir. Görsel
 5. Upload düğmesine basın ve evcil dost seçicisinde Foxi'yi seçin.
 6. Dostu görmek için desteklenen bir Work sohbeti açın.
 
-> Uyumluluk: Proje sırasında gözlemlenen yükleme penceresi 1536 × 1872 (V1) veya 1536 × 2288 (V2) boyutlarında, 20 MiB'ye kadar saydam PNG ya da WebP kabul eder. Resmî web belgelerinin bazı sürümlerinde yalnızca V1 belirtilir. Kendi pencerenizin V2'yi açıkça desteklediğini doğrulayın; aksi hâlde dosya reddedilebilir. Boyutunu keyfî olarak değiştirmeyin. Kullanılabilirlik hesabınıza, çalışma alanınıza ve arayüzünüze bağlıdır. Başarılı kurulum burada bağımsız olarak test edilmemiştir.
+> Uyumluluk: Proje sırasında gözlemlenen yükleme penceresi 1536 × 1872 (V1) veya 1536 × 2288 (V2) boyutlarında, 20 MiB'ye kadar saydam PNG ya da WebP kabul eder. Resmî web belgelerinin bazı sürümlerinde yalnızca V1 belirtilir. Kendi pencerenizin V2'yi açıkça desteklediğini doğrulayın; aksi hâlde dosya reddedilebilir. Boyutunu keyfî olarak değiştirmeyin. Kullanılabilirlik hesabınıza, çalışma alanınıza ve arayüzünüze bağlıdır. V2, Foxi sürüm numarası değil, sprite sayfası biçimidir. Yeni bir web yüklemesi bağımsız olarak doğrulanmamıştır.
 
 Yüklemek için ZIP açmak, kod yazmak veya eklenti kurmak gerekmez.
 
-### ChatGPT masaüstü uygulaması
-
-Masaüstünde yerel kurulum önerilir. Proje bakımcısı Windows'ta yerel yüklemeyi doğruladı; yeni kurucular aynı yöntemi kullanır. macOS uygulamasında yükleme henüz test edilmedi. Sisteminize uygun betiği indirip inceleyin, indirme klasöründe PowerShell veya Terminal açın ve ilgili komutu çalıştırın. Uygulamayı yeniden başlatın, varsa Settings → Pets altında Foxi'yi seçin ve /pet kullanın. Mevcut evcil dostların üzerine yazılmaz. Web ve masaüstü kurulumları eşitlenmeyebilir.
-
-Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır; yeni yerel pet kimliği `foxi` olur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
-
-- [Windows kurucusu](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [macOS kurucusu](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[Ayrıntılı kurulum ve sorun giderme](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+İsteğe bağlı yerel masaüstü kurulumu için bkz. [Ayrıntılı kurulum ve sorun giderme](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Önizlemeler
 
@@ -68,6 +58,8 @@ Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır
 - [Tam V2 sprite sayfası](../../foxi-v2.png)
 
 ## Proje dosyaları
+
+Foxi'nin eski adı Mudaqqiq idi. Ana sprite artık `foxi-v2.png` adını taşır; yeni yerel pet kimliği `foxi` olur. Mevcut kurulumların üzerine yazılmaz ve eski görünen ad kalabilir.
 
 Korunan 231 üretim kaynak dosyası yedi klasörde bulunur. Yinelenen ZIP dosyaları kaldırılmıştır ve Git geçmişinden geri alınabilir.
 

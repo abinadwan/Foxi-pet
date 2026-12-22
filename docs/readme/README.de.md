@@ -2,11 +2,11 @@
 
 # Foxi · فوكسي
 
-**Ein animierter KI-Begleiter für ChatGPT Work**
+**Dein kleiner neugieriger animierter Fuchs für ChatGPT Work**
 
 <img src="../../foxi-idle-preview.gif" alt="Ruhezustand" width="240">
 
-[V2-Sprite herunterladen](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![Version v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Foxi herunterladen](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · **Deutsch** · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -18,7 +18,6 @@ Foxi ist ein neugieriger kleiner animierter Fuchs für ChatGPT Work. Er ist ein 
 
 | Spezifikation | Wert |
 | --- | --- |
-| Sprite-Version | V2 |
 | Format | Transparentes PNG |
 | Abmessungen | 1536 × 2288 Pixel |
 | Dateigröße | 3,117,916 Byte (ca. 2,97 MiB) |
@@ -27,9 +26,9 @@ Foxi ist ein neugieriger kleiner animierter Fuchs für ChatGPT Work. Er ist ein 
 
 ## Installation
 
-### ChatGPT Work im Web
+### In ChatGPT Work hochladen
 
-1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Lade das Original-PNG herunter, ohne es zu skalieren oder zu konvertieren.
+1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Lade das Original-PNG herunter, ohne es zu skalieren oder zu konvertieren.
 2. [ChatGPT](https://chatgpt.com/) — Öffne ChatGPT und melde dich an.
 3. Öffne die unten angegebenen Einstellungen. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Gib im Upload-Dialog Foxi als Namen und die optionale Beschreibung unten ein und wähle die Sprite-Datei.
@@ -41,20 +40,11 @@ Foxi ist ein neugieriger kleiner animierter Fuchs für ChatGPT Work. Er ist ein 
 5. Klicke auf Upload und wähle Foxi in der Haustierauswahl.
 6. Öffne einen unterstützten Work-Chat, um das Haustier zu sehen.
 
-> Kompatibilität: Der während des Projekts beobachtete Upload-Dialog akzeptiert transparente PNG- oder WebP-Dateien mit 1536 × 1872 (V1) oder 1536 × 2288 (V2) bis 20 MiB. Einige Versionen der offiziellen Web-Dokumentation nennen nur V1. Prüfe, ob dein Dialog ausdrücklich V2 unterstützt; andernfalls kann die Datei abgelehnt werden. Skaliere sie nicht beliebig. Die Verfügbarkeit hängt von Konto, Arbeitsbereich und Oberfläche ab. Eine erfolgreiche Installation wurde hier nicht unabhängig getestet.
+> Kompatibilität: Der während des Projekts beobachtete Upload-Dialog akzeptiert transparente PNG- oder WebP-Dateien mit 1536 × 1872 (V1) oder 1536 × 2288 (V2) bis 20 MiB. Einige Versionen der offiziellen Web-Dokumentation nennen nur V1. Prüfe, ob dein Dialog ausdrücklich V2 unterstützt; andernfalls kann die Datei abgelehnt werden. Skaliere sie nicht beliebig. Die Verfügbarkeit hängt von Konto, Arbeitsbereich und Oberfläche ab. V2 bezeichnet das Sprite-Sheet-Format, nicht die Foxi-Versionsnummer. Ein erneuter Web-Upload wurde nicht unabhängig verifiziert.
 
 Zum Hochladen sind weder ZIP-Entpacken noch Programmierung oder Plug-in-Installation erforderlich.
 
-### ChatGPT-Desktop-App
-
-Für den Desktop wird die lokale Installation empfohlen. Der Maintainer hat das lokale Laden unter Windows bestätigt; die neuen Installer verwenden dieses Verfahren. Das Laden in der macOS-App wurde noch nicht getestet. Lade das Skript für dein System herunter, prüfe es, öffne PowerShell oder Terminal im Downloadordner und führe den passenden Befehl aus. Starte die App neu, wähle Foxi unter Settings → Pets (falls verfügbar) und nutze /pet. Bestehende Haustiere werden nicht überschrieben. Web- und Desktop-Installationen werden möglicherweise nicht synchronisiert.
-
-Foxi hieß früher Mudaqqiq. Der Hauptsprite heißt jetzt `foxi-v2.png`; die neue lokale Pet-ID ist `foxi`. Bestehende Installationen werden nicht überschrieben und können den früheren Anzeigenamen behalten.
-
-- [Windows-Installer](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [macOS-Installer](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[Detaillierte Installation und Fehlerbehebung](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+Für die optionale lokale Desktop-Installation siehe [Detaillierte Installation und Fehlerbehebung](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Vorschau
 
@@ -68,6 +58,8 @@ Foxi hieß früher Mudaqqiq. Der Hauptsprite heißt jetzt `foxi-v2.png`; die neu
 - [Vollständiges V2-Sprite-Sheet](../../foxi-v2.png)
 
 ## Projektdateien
+
+Foxi hieß früher Mudaqqiq. Der Hauptsprite heißt jetzt `foxi-v2.png`; die neue lokale Pet-ID ist `foxi`. Bestehende Installationen werden nicht überschrieben und können den früheren Anzeigenamen behalten.
 
 Die 231 erhaltenen Produktionsdateien sind in sieben durchsuchbaren Ordnern verfügbar. Redundante ZIP-Dateien wurden entfernt und bleiben im Git-Verlauf wiederherstellbar.
 

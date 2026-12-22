@@ -2,11 +2,11 @@
 
 # Foxi · فوكسي
 
-**ChatGPT Work のためのアニメーション AI コンパニオン**
+**ChatGPT Work のための好奇心旺盛な小さなアニメーションのキツネ**
 
 <img src="../../foxi-idle-preview.gif" alt="待機" width="240">
 
-[V2 スプライトをダウンロード](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![リリース v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Foxi をダウンロード](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · **日本語** · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -18,7 +18,6 @@ Foxi は ChatGPT Work のための好奇心旺盛な小さなアニメーショ�
 
 | 仕様 | 値 |
 | --- | --- |
-| スプライトのバージョン | V2 |
 | 形式 | 透過 PNG |
 | 寸法 | 1536 × 2288 ピクセル |
 | ファイルサイズ | 3,117,916 バイト（約 2.97 MiB） |
@@ -27,9 +26,9 @@ Foxi は ChatGPT Work のための好奇心旺盛な小さなアニメーショ�
 
 ## インストール
 
-### ウェブ版 ChatGPT Work
+### ChatGPT Work にアップロード
 
-1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — 元の PNG をサイズ変更や形式変換せずダウンロードします。
+1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — 元の PNG をサイズ変更や形式変換せずダウンロードします。
 2. [ChatGPT](https://chatgpt.com/) — ChatGPT を開き、サインインします。
 3. 下記の設定に移動します。 **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. アップロード画面で名前に Foxi、任意の説明に下記の文章を入力し、スプライトファイルを選択します。
@@ -41,20 +40,11 @@ Foxi は ChatGPT Work のための好奇心旺盛な小さなアニメーショ�
 5. Upload を押し、ペット選択画面で Foxi を選びます。
 6. 対応する Work チャットを開いてペットを確認します。
 
-> 互換性：本プロジェクトで確認されたアップロード画面では、1536 × 1872（V1）または 1536 × 2288（V2）の透過 PNG または WebP（最大 20 MiB）を受け付けます。公式ウェブ文書には V1 のみを記載している版もあります。お使いの画面が V2 に明示的に対応していることを確認してください。非対応の場合は拒否されることがあります。任意にリサイズしないでください。利用可否はアカウント、ワークスペース、インターフェースによります。インストール成功の独立した検証は行っていません。
+> 互換性：本プロジェクトで確認されたアップロード画面では、1536 × 1872（V1）または 1536 × 2288（V2）の透過 PNG または WebP（最大 20 MiB）を受け付けます。公式ウェブ文書には V1 のみを記載している版もあります。お使いの画面が V2 に明示的に対応していることを確認してください。非対応の場合は拒否されることがあります。任意にリサイズしないでください。利用可否はアカウント、ワークスペース、インターフェースによります。 V2 はスプライトシートの形式であり、Foxi のリリース番号ではありません。 新規のウェブアップロードは独立して検証されていません。
 
 ペットのアップロードに ZIP の解凍、コーディング、プラグインのインストールは不要です。
 
-### ChatGPT デスクトップアプリ
-
-デスクトップではローカルインストールを推奨します。メンテナーは Windows でのローカル読み込み成功を確認しており、新しいインストーラーは同じ方法を使用します。macOS アプリでの読み込みは未検証です。OS に合ったスクリプトをダウンロードして内容を確認し、ダウンロード先で PowerShell または Terminal を開き、対応するコマンドを実行します。アプリを再起動し、Settings → Pets が利用可能なら Foxi を選択して /pet を使用します。既存のペットは上書きされません。Web とデスクトップは同期されない場合があります。
-
-Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.png` に改名し、新しいローカルペット ID は `foxi` です。既存のインストールは上書きされず、以前の表示名が残る場合があります。
-
-- [Windows インストーラー](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [macOS インストーラー](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[詳細なインストールとトラブルシューティング](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+任意のデスクトップへのローカルインストールについては、次を参照してください： [詳細なインストールとトラブルシューティング](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## プレビュー
 
@@ -68,6 +58,8 @@ Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.p
 - [完全な V2 スプライトシート](../../foxi-v2.png)
 
 ## プロジェクトファイル
+
+Foxi の旧名称は Mudaqqiq です。メインのスプライトは `foxi-v2.png` に改名し、新しいローカルペット ID は `foxi` です。既存のインストールは上書きされず、以前の表示名が残る場合があります。
 
 制作時のソースファイル231点は7つの閲覧可能なフォルダーに保存されています。重複するZIPは削除され、Git履歴から復元できます。
 
