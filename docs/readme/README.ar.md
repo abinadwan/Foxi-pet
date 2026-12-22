@@ -2,11 +2,11 @@
 
 # Foxi · فوكسي
 
-**رفيق ذكاء اصطناعي متحرك لـ ChatGPT Work**
+**رفيقك المتحرك الفضولي في ChatGPT Work**
 
 <img src="../../foxi-idle-preview.gif" alt="السكون" width="240">
 
-[تنزيل Sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![إصدار v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![تحميل فوكسي](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 [English](../../README.md) · **العربية** · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -20,7 +20,6 @@
 
 | المواصفات | القيمة |
 | --- | --- |
-| إصدار الشخصية | V2 |
 | الصيغة | PNG شفاف |
 | الأبعاد | 1536 × 2288 بكسل |
 | حجم الملف | 3,117,916 بايت (نحو 2.97 MiB) |
@@ -29,9 +28,9 @@
 
 ## التثبيت
 
-### ChatGPT Work على الويب
+### الرفع داخل ChatGPT Work
 
-1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — حمّل ملف PNG الأصلي دون تغيير أبعاده أو تحويل صيغته.
+1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — حمّل ملف PNG الأصلي دون تغيير أبعاده أو تحويل صيغته.
 2. [ChatGPT](https://chatgpt.com/) — افتح ChatGPT وسجّل الدخول.
 3. انتقل إلى الإعدادات الموضحة أدناه. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. املأ نافذة الرفع بالاسم Foxi أو فوكسي، والوصف الاختياري أدناه، واختر ملف الشخصية.
@@ -43,20 +42,11 @@
 5. اضغط Upload ثم اختر فوكسي في قائمة الشخصيات.
 6. افتح محادثة Work مدعومة لرؤية الشخصية.
 
-> التوافق: نافذة الرفع التي رُصدت أثناء المشروع تقبل PNG أو WebP شفافًا بأبعاد 1536 × 1872 (V1) أو 1536 × 2288 (V2)، حتى 20 MiB. بعض نسخ الوثائق الرسمية للويب تذكر V1 فقط. تأكد من أن نافذة الرفع لديك تدعم V2 صراحةً؛ وإلا فقد يُرفض الملف. لا تغيّر أبعاده عشوائيًا. يتوقف التوفر على الحساب ومساحة العمل والواجهة. لم يُختبر نجاح التثبيت بصورة مستقلة هنا.
+> التوافق: نافذة الرفع التي رُصدت أثناء المشروع تقبل PNG أو WebP شفافًا بأبعاد 1536 × 1872 (V1) أو 1536 × 2288 (V2)، حتى 20 MiB. بعض نسخ الوثائق الرسمية للويب تذكر V1 فقط. تأكد من أن نافذة الرفع لديك تدعم V2 صراحةً؛ وإلا فقد يُرفض الملف. لا تغيّر أبعاده عشوائيًا. يتوقف التوفر على الحساب ومساحة العمل والواجهة. V2 هو تنسيق ملف الشخصية، وليس رقم إصدار فوكسي. لم يُختبر نجاح الرفع على الويب بصورة مستقلة هنا.
 
 لا يتطلب رفع الشخصية فك ZIP أو كتابة كود أو تثبيت إضافة.
 
-### تطبيق ChatGPT لسطح المكتب
-
-التثبيت المحلي هو الطريقة الموصى بها لسطح المكتب. أكد صاحب المشروع نجاح التحميل محليًا على Windows؛ والمثبتات الجديدة تعتمد الطريقة نفسها. لم يُختبر تحميل الشخصية داخل تطبيق macOS بعد. حمّل سكربت نظامك وراجعه، وافتح PowerShell أو Terminal في مجلد التنزيل، ونفّذ الأمر المناسب. أعد تشغيل التطبيق واختر Foxi من Settings → Pets إن توفر، ثم استخدم /pet. لا تُستبدل الشخصيات الحالية. قد لا تتزامن نسختا الويب وسطح المكتب.
-
-كان اسم فوكسي سابقًا Mudaqqiq؛ أصبح اسم ملف الرسومات الرئيسي `foxi-v2.png`، ومعرّف التثبيت الجديد `foxi`. لا تستبدل المثبتات الشخصيات الموجودة، وقد تحتفظ التثبيتات القديمة باسم العرض السابق.
-
-- [مثبت Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [مثبت macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[تفاصيل التثبيت واستكشاف الأخطاء](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+للتثبيت المحلي الاختياري على سطح المكتب، راجع [تفاصيل التثبيت واستكشاف الأخطاء](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## المعاينات
 
@@ -70,6 +60,8 @@
 - [ملف V2 الكامل](../../foxi-v2.png)
 
 ## ملفات المشروع
+
+كان اسم فوكسي سابقًا Mudaqqiq؛ أصبح اسم ملف الرسومات الرئيسي `foxi-v2.png`، ومعرّف التثبيت الجديد `foxi`. لا تستبدل المثبتات الشخصيات الموجودة، وقد تحتفظ التثبيتات القديمة باسم العرض السابق.
 
 ملفات الإنتاج الأصلية الـ231 محفوظة في سبعة مجلدات قابلة للتصفح. حُذفت نسخ ZIP المكررة، ويمكن استرجاعها من سجل Git.
 

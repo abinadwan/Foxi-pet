@@ -2,11 +2,11 @@
 
 # Foxi · فوكسي
 
-**ChatGPT Work 的动态 AI 伙伴**
+**ChatGPT Work 中好奇的动画小狐狸伙伴**
 
 <img src="../../foxi-idle-preview.gif" alt="待机" width="240">
 
-[下载 V2 精灵图](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![版本 v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![下载 Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · **简体中文** · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · [Bahasa Indonesia](./README.id.md)
 
@@ -18,7 +18,6 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 
 | 规格 | 数值 |
 | --- | --- |
-| 精灵图版本 | V2 |
 | 格式 | 透明 PNG |
 | 尺寸 | 1536 × 2288 像素 |
 | 文件大小 | 3,117,916 字节（约 2.97 MiB） |
@@ -27,9 +26,9 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 
 ## 安装
 
-### 网页版 ChatGPT Work
+### 在 ChatGPT Work 中上传
 
-1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
+1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — 下载原始 PNG，不要调整尺寸或转换格式。
 2. [ChatGPT](https://chatgpt.com/) — 打开 ChatGPT 并登录。
 3. 进入下方所示的设置。 **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. 在上传窗口中填写名称 Foxi、下方的可选描述，并选择精灵图文件。
@@ -41,20 +40,11 @@ Foxi 是 ChatGPT Work 中一只好奇、活泼的动画小狐狸。它是视觉�
 5. 点击 Upload，然后在宠物选择器中选中 Foxi。
 6. 打开支持宠物的 Work 对话即可查看。
 
-> 兼容性：本项目观察到的上传窗口支持透明 PNG 或 WebP，尺寸为 1536 × 1872（V1）或 1536 × 2288（V2），最大 20 MiB。部分官方网页文档版本仅列出 V1。请确认你的上传窗口明确支持 V2，否则可能拒绝此文件；不要随意缩放。可用性取决于账户、工作区和界面。此处尚未独立验证安装成功。
+> 兼容性：本项目观察到的上传窗口支持透明 PNG 或 WebP，尺寸为 1536 × 1872（V1）或 1536 × 2288（V2），最大 20 MiB。部分官方网页文档版本仅列出 V1。请确认你的上传窗口明确支持 V2，否则可能拒绝此文件；不要随意缩放。可用性取决于账户、工作区和界面。 V2 指精灵图格式，而非 Foxi 的发行版本号。 尚未独立验证新的网页端上传。
 
 上传宠物无需解压 ZIP、编写代码或安装插件。
 
-### ChatGPT 桌面应用
-
-本项目推荐桌面端使用本地安装。维护者已确认 Windows 本地加载成功；新安装脚本采用相同方式。尚未测试 macOS 应用中的加载。下载并审查对应脚本，在下载目录打开 PowerShell 或终端，执行相应命令。重启应用，在 Settings → Pets（如可用）中选择 Foxi，然后使用 /pet。不会覆盖现有宠物。网页版与桌面端可能不同步。
-
-Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，新的本地宠物 ID 为 `foxi`。安装脚本不会覆盖已有安装，已有宠物可能仍显示旧名称。
-
-- [Windows 安装脚本](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [macOS 安装脚本](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[详细安装与故障排查](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+可选的桌面端本地安装请参阅 [详细安装与故障排查](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## 预览
 
@@ -68,6 +58,8 @@ Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，新的本地宠物 
 - [完整 V2 精灵图](../../foxi-v2.png)
 
 ## 项目文件
+
+Foxi 原名 Mudaqqiq。主精灵图现名为 `foxi-v2.png`，新的本地宠物 ID 为 `foxi`。安装脚本不会覆盖已有安装，已有宠物可能仍显示旧名称。
 
 231 个保留的制作源文件分布在七个可浏览目录中。冗余 ZIP 已删除，仍可从 Git 历史恢复。
 

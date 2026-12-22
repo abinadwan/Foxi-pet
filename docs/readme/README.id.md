@@ -2,11 +2,11 @@
 
 # Foxi · فوكسي
 
-**Pendamping AI animasi untuk ChatGPT Work**
+**Rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work**
 
 <img src="../../foxi-idle-preview.gif" alt="Diam" width="240">
 
-[Unduh sprite V2](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png)
+[![Rilis v1.0.0](https://img.shields.io/badge/Release-v1.0.0-238636?style=for-the-badge&logo=github)](https://github.com/abinadwan/Foxi-pet/releases/tag/v1.0.0) [![Unduh Foxi](https://img.shields.io/badge/Download-Foxi-2563eb?style=for-the-badge)](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png)
 
 [English](../../README.md) · [العربية](./README.ar.md) · [简体中文](./README.zh-CN.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Português](./README.pt.md) · [Русский](./README.ru.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [हिन्दी](./README.hi.md) · [Türkçe](./README.tr.md) · **Bahasa Indonesia**
 
@@ -18,7 +18,6 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 
 | Spesifikasi | Nilai |
 | --- | --- |
-| Versi sprite | V2 |
 | Format | PNG transparan |
 | Dimensi | 1536 × 2288 piksel |
 | Ukuran berkas | 3,117,916 byte (sekitar 2,97 MiB) |
@@ -27,9 +26,9 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 
 ## Pemasangan
 
-### ChatGPT Work di web
+### Unggah di ChatGPT Work
 
-1. [foxi-v2.png](https://raw.githubusercontent.com/abinadwan/Foxi-pet/main/foxi-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
+1. [foxi-v2.png](https://github.com/abinadwan/Foxi-pet/releases/download/v1.0.0/foxi-v2.png) — Unduh PNG asli tanpa mengubah ukuran atau formatnya.
 2. [ChatGPT](https://chatgpt.com/) — Buka ChatGPT dan masuk ke akun.
 3. Buka pengaturan yang ditunjukkan di bawah. **Settings → Personalization → Pet → Select pet → Upload pet**.
 4. Pada dialog unggah, isi nama Foxi, deskripsi opsional di bawah, dan pilih berkas sprite.
@@ -41,20 +40,11 @@ Foxi adalah rubah animasi kecil yang penuh rasa ingin tahu untuk ChatGPT Work. I
 5. Klik Upload lalu pilih Foxi di pemilih peliharaan.
 6. Buka percakapan Work yang didukung untuk melihat peliharaan.
 
-> Kompatibilitas: dialog unggah yang diamati selama proyek menerima PNG atau WebP transparan berukuran 1536 × 1872 (V1) atau 1536 × 2288 (V2), hingga 20 MiB. Beberapa versi dokumentasi web resmi hanya mencantumkan V1. Pastikan dialog Anda secara eksplisit mendukung V2; jika tidak, berkas dapat ditolak. Jangan mengubah ukurannya sembarangan. Ketersediaan bergantung pada akun, ruang kerja, dan antarmuka. Keberhasilan pemasangan belum diuji secara independen di sini.
+> Kompatibilitas: dialog unggah yang diamati selama proyek menerima PNG atau WebP transparan berukuran 1536 × 1872 (V1) atau 1536 × 2288 (V2), hingga 20 MiB. Beberapa versi dokumentasi web resmi hanya mencantumkan V1. Pastikan dialog Anda secara eksplisit mendukung V2; jika tidak, berkas dapat ditolak. Jangan mengubah ukurannya sembarangan. Ketersediaan bergantung pada akun, ruang kerja, dan antarmuka. V2 adalah format lembar sprite, bukan nomor rilis Foxi. Unggahan web baru belum diverifikasi secara independen.
 
 Tidak perlu mengekstrak ZIP, menulis kode, atau memasang plugin untuk mengunggah peliharaan.
 
-### Aplikasi desktop ChatGPT
-
-Instalasi lokal direkomendasikan untuk desktop. Pemelihara proyek telah mengonfirmasi pemuatan lokal pada Windows; skrip baru menggunakan metode yang sama. Pemuatan di aplikasi macOS belum diuji. Unduh dan tinjau skrip sesuai sistem Anda, buka PowerShell atau Terminal di folder unduhan, lalu jalankan perintah yang sesuai. Mulai ulang aplikasi, pilih Foxi di Settings → Pets jika tersedia, lalu gunakan /pet. Peliharaan yang sudah ada tidak ditimpa. Instalasi web dan desktop mungkin tidak tersinkronisasi.
-
-Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; ID peliharaan lokal yang baru adalah `foxi`. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
-
-- [Penginstal Windows](../../scripts/install-windows.ps1) — `.\install-windows.ps1`
-- [Penginstal macOS](../../scripts/install-macos.sh) — `bash ./install-macos.sh`
-
-[Instalasi terperinci dan pemecahan masalah](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets)
+Untuk pemasangan lokal desktop yang opsional, lihat [Instalasi terperinci dan pemecahan masalah](../../docs/installation.md) · [OpenAI Pets](https://learn.chatgpt.com/docs/pets).
 
 ## Pratinjau
 
@@ -68,6 +58,8 @@ Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; I
 - [Lembar sprite V2 lengkap](../../foxi-v2.png)
 
 ## Berkas proyek
+
+Nama Foxi sebelumnya adalah Mudaqqiq. Sprite utama kini bernama `foxi-v2.png`; ID peliharaan lokal yang baru adalah `foxi`. Instalasi yang sudah ada tidak ditimpa dan mungkin tetap menampilkan nama lama.
 
 231 berkas sumber produksi dipertahankan dalam tujuh folder. ZIP yang berlebihan telah dihapus dan dapat dipulihkan dari riwayat Git.
 
